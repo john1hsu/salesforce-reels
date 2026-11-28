@@ -1,0 +1,152 @@
+{
+ "id": "sr-000078",
+ "title": "The sandbox meter never quite stops",
+ "style": "fact",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "B2C Commerce sandboxes run on purchased credits. Here's the surprise.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 65,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "coin",
+     "x": 78,
+     "y": 48,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "A running medium sandbox burns one credit per minute.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "1 CREDIT/MIN",
+   "sfx": "zap"
+  },
+  {
+   "say": "Stop it, and it still uses zero point three credits a minute, until it's deleted.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70
+    },
+    {
+     "id": "coin",
+     "x": 70,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "sign": "STOPPED: 0.3/MIN",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Penny gasps. Ada sips. Luckily, the time to live defaults to twenty-four hours.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "faint"
+    },
+    {
+     "id": "ada",
+     "x": 68,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 30
+    },
+    {
+     "id": "coffee",
+     "x": 80,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sign": "TTL: 24 HRS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On-demand B2C Commerce sandboxes are paid for with purchased credits.",
+   "source": "articles/clouds-and-products/b2c-commerce.md",
+   "evidence": "They are paid for with purchased credits"
+  },
+  {
+   "claim": "A running medium sandbox uses 1 credit per minute.",
+   "source": "articles/clouds-and-products/b2c-commerce.md",
+   "evidence": "A running medium sandbox (1 CPU, 10 GB) uses 1 credit per minute"
+  },
+  {
+   "claim": "A stopped sandbox still uses 0.3 credits per minute until it is deleted.",
+   "source": "articles/clouds-and-products/b2c-commerce.md",
+   "evidence": "a stopped sandbox still uses 0.3 credits per minute until it is deleted"
+  },
+  {
+   "claim": "Each sandbox has a time to live that defaults to 24 hours.",
+   "source": "articles/clouds-and-products/b2c-commerce.md",
+   "evidence": "time to live that defaults to 24 hours"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/b2c-commerce.md",
+   "id": "kt:b2c-commerce",
+   "title": "B2C Commerce",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "c03c0dd06227224f87ab695d66aa08f7ff17e59e"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

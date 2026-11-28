@@ -1,0 +1,121 @@
+{
+ "id": "sr-000080",
+ "title": "The architect exam's biggest slice is listening",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Archie studies for the B2C Solution Architect exam. Diagrams everywhere.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 72,
+     "y": 40
+    },
+    {
+     "id": "scroll",
+     "x": 20
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Surprise: architecture design is not the biggest section.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 72,
+     "y": 42,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "boing"
+  },
+  {
+   "say": "The biggest slice is Discovery and Customer Success, at twenty-seven percent.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 68,
+     "y": 42,
+     "anim": "grow"
+    }
+   ],
+   "sign": "DISCOVERY: 27%",
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny beams. So the top topic is listening to people like me? Archie says it depends. Mostly yes.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Discovery and Customer Success, at 27%, is the largest single section of the B2C Solution Architect exam.",
+   "source": "articles/architecture-practice/b2c-solution-architect-certification.md",
+   "evidence": "27%, the largest single section"
+  },
+  {
+   "claim": "Discovery and customer success outweighs architecture design on the exam.",
+   "source": "articles/architecture-practice/b2c-solution-architect-certification.md",
+   "evidence": "Discovery and customer success outweighs architecture design"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/b2c-solution-architect-certification.md",
+   "id": "kt:b2c-solution-architect-certification",
+   "title": "B2C Solution Architect Certification",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "bc3cce9e8e7c51a18aba43c0a4795f66bbf8e41c"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

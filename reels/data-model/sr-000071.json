@@ -1,0 +1,143 @@
+{
+ "id": "sr-000071",
+ "title": "Ten fields on the list, seven on stage",
+ "style": "humor",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny lines up ten key fields. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 72,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "10 FIELDS",
+   "sfx": "blip"
+  },
+  {
+   "say": "The compact layout takes all ten. The highlights panel shows up to the first seven.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50,
+     "y": 56
+    }
+   ],
+   "sign": "SHOWS 7",
+   "sfx": "zap"
+  },
+  {
+   "say": "Hover over a lookup? Only the first five make the cut.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 42,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "HOVER: 5",
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada puts Name first, where it shows in bold. Order beats quantity.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 60,
+     "y": 50,
+     "scale": 2
+    },
+    {
+     "id": "trophy",
+     "x": 78
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A compact layout takes up to 10 fields, including the Name field.",
+   "source": "articles/data-model/compact-layouts.md",
+   "evidence": "Each object's compact layout takes up to 10 fields, including the Name field"
+  },
+  {
+   "claim": "The Lightning highlights panel shows up to the first seven compact layout fields.",
+   "source": "articles/data-model/compact-layouts.md",
+   "evidence": "the Lightning highlights panel shows up to the first seven fields"
+  },
+  {
+   "claim": "A hovered lookup card shows the first five fields.",
+   "source": "articles/data-model/compact-layouts.md",
+   "evidence": "a hovered lookup shows the first five"
+  },
+  {
+   "claim": "The first field shows in a bold or accented font, so Name should go first.",
+   "source": "articles/data-model/compact-layouts.md",
+   "evidence": "The first field is shown at the top in a bold or accented font"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/compact-layouts.md",
+   "id": "kt:compact-layouts",
+   "title": "Compact Layouts",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "bfadd34590b19dbb9ba034380244c2cb0b37ff69"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

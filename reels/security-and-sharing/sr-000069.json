@@ -1,0 +1,139 @@
+{
+ "id": "sr-000069",
+ "title": "Clickjacking without a single frame",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "Clickjacking on Salesforce always needs a hidden iframe.",
+ "beats": [
+  {
+   "say": "Dex insists clickjacking needs a hidden iframe. No frame, no problem.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 75
+    }
+   ],
+   "sign": "MYTH: NEEDS IFRAME",
+   "sfx": "blip"
+  },
+  {
+   "say": "Then his shiny shared component floats over someone else's Save button.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 65,
+     "y": 56
+    },
+    {
+     "id": "box",
+     "x": 65,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie explains that in Lightning, component CSS alone can overlay buttons it doesn't own.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45,
+     "y": 35
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "His tip: avoid absolute and fixed positioning. Dex sheepishly deletes his CSS.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "anim": "nod",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 45
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce adds a clickjacking-style risk that needs no iframe at all.",
+   "source": "articles/security-and-sharing/clickjacking.md",
+   "evidence": "Salesforce adds a platform-specific risk that needs no iframe at all"
+  },
+  {
+   "claim": "In Lightning Web Components and Aura, a component's CSS can let it float over buttons, links or forms.",
+   "source": "articles/security-and-sharing/clickjacking.md",
+   "evidence": "component's CSS can let it float over buttons, links or forms"
+  },
+  {
+   "claim": "For shared components, the guidance is to avoid absolute and fixed positioning.",
+   "source": "articles/security-and-sharing/clickjacking.md",
+   "evidence": "avoid `position: absolute` and `position: fixed`"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/clickjacking.md",
+   "id": "kt:clickjacking",
+   "title": "Clickjacking",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "22b7a1b003597d1b9436d7078da717e01ad5fdf7"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

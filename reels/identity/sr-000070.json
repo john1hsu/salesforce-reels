@@ -1,0 +1,139 @@
+{
+ "id": "sr-000070",
+ "title": "No human, no login, no refresh token",
+ "style": "fact",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "No login screen. No human. Just Bolt and two secrets.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "y": 45,
+     "anim": "bob"
+    },
+    {
+     "id": "lock",
+     "x": 82,
+     "y": 45
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Bolt trades the consumer key and secret for an access token.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 60,
+     "y": 45,
+     "anim": "fly-right"
+    },
+    {
+     "id": "coin",
+     "x": 75,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Each token runs as the assigned run-as user. Make that an admin, and Bolt is one.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 72,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "RUN AS ONE USER",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "No refresh token. When it expires, Bolt simply asks again.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 78,
+     "y": 40
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In the client credentials flow, the app's consumer key and secret are exchanged for an access token.",
+   "source": "articles/identity/client-credentials-flow.md",
+   "evidence": "consumer key and secret for an access token"
+  },
+  {
+   "claim": "Every token the flow issues carries the run-as user's permissions.",
+   "source": "articles/identity/client-credentials-flow.md",
+   "evidence": "every token the flow issues carries that user's permissions"
+  },
+  {
+   "claim": "Assigning a system administrator as run-as user gives every holder of the secret admin-level API access.",
+   "source": "articles/identity/client-credentials-flow.md",
+   "evidence": "Assigning a system administrator hands every holder of the secret admin-level API access"
+  },
+  {
+   "claim": "There is no refresh token; when the token expires, the client repeats the request.",
+   "source": "articles/identity/client-credentials-flow.md",
+   "evidence": "When a token expires, the client simply repeats the request"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/client-credentials-flow.md",
+   "id": "kt:client-credentials-flow",
+   "title": "OAuth 2.0 Client Credentials Flow",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "85f5207841053b324288322eba1b095ddd19312a"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

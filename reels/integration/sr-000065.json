@@ -1,0 +1,142 @@
+{
+ "id": "sr-000065",
+ "title": "Three layers is a starting point, not a law",
+ "style": "myth",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "API-led connectivity always needs all three layers: system, process and experience APIs.",
+ "beats": [
+  {
+   "say": "Dex believes every API-led design needs all three layers. Always.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "y": 66
+    },
+    {
+     "id": "box",
+     "x": 70,
+     "y": 52
+    },
+    {
+     "id": "box",
+     "x": 70,
+     "y": 38
+    }
+   ],
+   "sign": "MYTH: ALWAYS 3",
+   "sfx": "blip"
+  },
+  {
+   "say": "So his tiny one-way feed gets three layers and extra hops.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "shake"
+    },
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 30
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie says MuleSoft's own architects call it not strictly limited to three.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "y": 35
+    }
+   ],
+   "sign": "BUSTED",
+   "sfx": "zap"
+  },
+  {
+   "say": "No logic to orchestrate? One System API can do. How many layers, then? It depends.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 78
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "MuleSoft's architects state API-led connectivity is not strictly restricted to three layers.",
+   "source": "articles/integration/api-led-connectivity.md",
+   "evidence": "is not strictly restricted to three layers"
+  },
+  {
+   "claim": "A single System API can be valid when there is no business logic to orchestrate.",
+   "source": "articles/integration/api-led-connectivity.md",
+   "evidence": "use a single System API when there is no business logic to orchestrate"
+  },
+  {
+   "claim": "Adding layers by reflex adds SLA overhead from extra hops and raises maintenance costs.",
+   "source": "articles/integration/api-led-connectivity.md",
+   "evidence": "adds SLA overhead from extra hops"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/api-led-connectivity.md",
+   "id": "kt:api-led-connectivity",
+   "title": "API-led Connectivity",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "233bbeccdf04d1c3ff31b83a78c1a80956397e3e"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

@@ -1,0 +1,143 @@
+{
+ "id": "sr-000063",
+ "title": "The button that keeps you on the same screen",
+ "style": "humor",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a price check mid-flow. Dex sketches three new screens.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "y": 40,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada adds one Action Button. Click it, and an active autolaunched flow runs.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 56
+    },
+    {
+     "id": "gear",
+     "x": 68,
+     "y": 36,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "The price lands on the same screen. Nobody moves.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 70,
+     "y": 42,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex's flow won't appear in the picker. Ada sips. Only active flows do.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 80,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sign": "ACTIVE ONLY",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Clicking an Action Button triggers a screen action that runs an active autolaunched flow.",
+   "source": "articles/automation/action-button-screen-component.md",
+   "evidence": "triggers a screen action that runs an active autolaunched flow"
+  },
+  {
+   "claim": "The results of the flow can be shown on the same screen as the button.",
+   "source": "articles/automation/action-button-screen-component.md",
+   "evidence": "the results of that flow can be shown on the same screen as the button"
+  },
+  {
+   "claim": "Only an active flow appears in the Action Button's flow picker.",
+   "source": "articles/automation/action-button-screen-component.md",
+   "evidence": "only an active flow appears in the button's flow picker"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/action-button-screen-component.md",
+   "id": "kt:action-button-screen-component",
+   "title": "Action Button Screen Component",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "3e91467ace16e4ab9056c984ecc68d1243e8c8d8"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

@@ -1,0 +1,145 @@
+{
+ "id": "sr-000079",
+ "title": "The trigger that only read record one",
+ "style": "myth",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "myth": "A trigger only ever receives one record, because users save one record at a time.",
+ "beats": [
+  {
+   "say": "Dex's trigger reads only the first record. One save, one record, right?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: ONE RECORD",
+   "sfx": "blip"
+  },
+  {
+   "say": "Then Penny imports a thousand records with Data Loader.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 62
+    },
+    {
+     "id": "box",
+     "x": 74
+    },
+    {
+     "id": "box",
+     "x": 86
+    },
+    {
+     "id": "box",
+     "x": 74,
+     "y": 60
+    }
+   ],
+   "fx": "shake",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The trigger gets five batches of two hundred. Dex handles five records total.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED: 5 X 200",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada's fix: loop over every record in the batch, not just the first.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 25,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Triggers run in batches of 200 records.",
+   "source": "articles/platform-architecture/bulkification.md",
+   "evidence": "Triggers run in batches of 200 records"
+  },
+  {
+   "claim": "A 1,000-record insert through Data Loader reaches a before-insert trigger as five 200-record collections.",
+   "source": "articles/platform-architecture/bulkification.md",
+   "evidence": "a 1,000-record insert reaches a before-insert trigger as five 200-record collections"
+  },
+  {
+   "claim": "Reading only the first record of Trigger.new silently ignores the rest of the batch; loop over all of it.",
+   "source": "articles/platform-architecture/bulkification.md",
+   "evidence": "which silently ignores the rest of the batch"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/bulkification.md",
+   "id": "kt:bulkification",
+   "title": "Bulkification",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "3edbdf6e198217f668ea3e51df90003562f424a9"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

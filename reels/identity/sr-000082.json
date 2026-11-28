@@ -1,0 +1,137 @@
+{
+ "id": "sr-000082",
+ "title": "Admin approved, with one master key",
+ "style": "myth",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "ada",
+  "penny",
+  "dex"
+ ],
+ "myth": "Setting a connected app to admin-approved means no other user can ever reach it.",
+ "beats": [
+  {
+   "say": "Ada sets the connected app to admin approved. Penny relaxes: now only approved users get in.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30
+    },
+    {
+     "id": "penny",
+     "x": 68,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "sign": "MYTH: LOCKED TIGHT",
+   "sfx": "blip"
+  },
+  {
+   "say": "Not quite. One permission, Use Any API Client, reaches any connected app anyway.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "enter-left",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 65,
+     "y": 42,
+     "anim": "spin"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Even ones set to admin approved.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "So Ada audits who holds it, and sips her coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 45
+    },
+    {
+     "id": "coffee",
+     "x": 28,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With admin-approved users, access to the connected app is granted only through profiles or permission sets.",
+   "source": "articles/identity/connected-apps.md",
+   "evidence": "access is granted only through profiles or permission sets"
+  },
+  {
+   "claim": "The Use Any API Client permission lets a user reach any connected app, even one set to admin-approved.",
+   "source": "articles/identity/connected-apps.md",
+   "evidence": "lets a user reach any connected app, even one set to admin-approved"
+  },
+  {
+   "claim": "Admins should audit who holds the Use Any API Client permission.",
+   "source": "articles/identity/connected-apps.md",
+   "evidence": "so audit who holds it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/connected-apps.md",
+   "id": "kt:connected-apps",
+   "title": "Connected Apps",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "ddaa3025bf77af05d8debf5e5641bd30abe39f13"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

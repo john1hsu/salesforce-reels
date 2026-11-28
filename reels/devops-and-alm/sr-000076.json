@@ -1,0 +1,145 @@
+{
+ "id": "sr-000076",
+ "title": "Friday afternoon in production",
+ "style": "story",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Friday, four PM. Penny needs a quick one, so Dex edits production directly.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 62,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 82,
+     "y": 56
+    },
+    {
+     "id": "calendar",
+     "x": 45,
+     "y": 28
+    }
+   ],
+   "sign": "FRI 4PM",
+   "sfx": "blip"
+  },
+  {
+   "say": "Something breaks, and nobody can say what shipped, when, or who did it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie wheels out a whiteboard: plan, build, test, deploy, monitor.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 65,
+     "y": 40
+    }
+   ],
+   "sign": "5 PHASES",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Build in isolation. Deploy with an audit trail. Friday survives.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 65,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 85
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce frames every change as passing through five phases: plan, build, test, deploy and monitor.",
+   "source": "articles/devops-and-alm/application-lifecycle-management.md",
+   "evidence": "Salesforce frames every change as passing through five phases"
+  },
+  {
+   "claim": "Changes should be built in an isolated development environment rather than in production.",
+   "source": "articles/devops-and-alm/application-lifecycle-management.md",
+   "evidence": "Make the change in an isolated development environment rather than in production"
+  },
+  {
+   "claim": "A repeatable, tracked deploy process leaves an audit trail of what shipped, when and by whom.",
+   "source": "articles/devops-and-alm/application-lifecycle-management.md",
+   "evidence": "leaves an audit trail of what shipped, when and by whom"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/application-lifecycle-management.md",
+   "id": "kt:application-lifecycle-management",
+   "title": "Application Lifecycle Management",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "2a48e1af828a9b147034e9b12c8bc6b6500671b7"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

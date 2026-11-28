@@ -1,0 +1,150 @@
+{
+ "id": "sr-000074",
+ "title": "Batch job one hundred and one",
+ "style": "story",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex fires batch jobs from a loop. Each waits in the flex queue, Holding.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 60
+    },
+    {
+     "id": "box",
+     "x": 72
+    },
+    {
+     "id": "box",
+     "x": 84
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Five run at once. The rest line up, one hundred max.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 55,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "clock",
+     "x": 78,
+     "y": 40
+    }
+   ],
+   "sign": "5 ACTIVE / 100",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Job one hundred and one? Gus whistles. Limit exception.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada moves the urgent job to the front. Same five slots, smarter line.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 62,
+     "anim": "fly-left"
+    },
+    {
+     "id": "coffee",
+     "x": 25,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A submitted batch job lands in the flex queue with the status Holding.",
+   "source": "articles/development/apex-flex-queue.md",
+   "evidence": "it lands in the flex queue with the status Holding"
+  },
+  {
+   "claim": "An org processes at most five queued or active batch jobs at once.",
+   "source": "articles/development/apex-flex-queue.md",
+   "evidence": "an org processes at most five queued or active batch jobs at once"
+  },
+  {
+   "claim": "When the flex queue already holds 100 jobs, executeBatch throws a LimitException.",
+   "source": "articles/development/apex-flex-queue.md",
+   "evidence": "When the queue already holds 100 jobs"
+  },
+  {
+   "claim": "Reordering only changes which held job takes the next free slot; it does not add capacity.",
+   "source": "articles/development/apex-flex-queue.md",
+   "evidence": "reordering only changes which held job takes the next free slot"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-flex-queue.md",
+   "id": "kt:apex-flex-queue",
+   "title": "Apex Flex Queue",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "30890104ede7a12990e9251b21339ef4a520ed6f"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

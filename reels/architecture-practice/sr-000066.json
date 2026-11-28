@@ -1,0 +1,160 @@
+{
+ "id": "sr-000066",
+ "title": "The archive is not your backup",
+ "style": "story",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny's org groans under years of old cases.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 62
+    },
+    {
+     "id": "box",
+     "x": 74
+    },
+    {
+     "id": "box",
+     "x": 68,
+     "y": 58
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada archives old cases. Searches speed up.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Then Dex deletes this week's deals. Penny says, grab them from the archive!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 48
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips. Archived records left production. An archive isn't a backup.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 64,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sign": "NOT A BACKUP",
+   "sfx": "blip"
+  },
+  {
+   "say": "She restores from her separate backup instead.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 52
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Archiving is framed as delivering faster queries and searches.",
+   "source": "articles/architecture-practice/archiving-strategy.md",
+   "evidence": "faster queries and searches"
+  },
+  {
+   "claim": "Backup and archive solve different problems, and a strategy needs both.",
+   "source": "articles/architecture-practice/archiving-strategy.md",
+   "evidence": "Backup and archive solve different problems and a strategy needs both"
+  },
+  {
+   "claim": "Archived records leave production, so a separate backup is still needed for disaster recovery.",
+   "source": "articles/architecture-practice/archiving-strategy.md",
+   "evidence": "archived records leave production, so a separate backup remains necessary for disaster recovery"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/archiving-strategy.md",
+   "id": "kt:archiving-strategy",
+   "title": "Archiving Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "eb04e3d628c2b4b779c73a4765402b25edf9c476"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

@@ -1,0 +1,150 @@
+{
+ "id": "sr-000081",
+ "title": "The ethical wall and the open hierarchy",
+ "style": "story",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "ada",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs an ethical wall between the deal team and the markets desk.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70
+    },
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 45
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada builds it with Compliant Data Sharing. No sharing code needed.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "A manager peeks in via the role hierarchy, on by default for some objects.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 35,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada switches hierarchy access off for walled deals. Wall complete.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 25,
+     "y": 50,
+     "scale": 2
+    },
+    {
+     "id": "lock",
+     "x": 55,
+     "y": 45
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Compliant Data Sharing was built to keep material non-public information behind ethical walls.",
+   "source": "articles/security-and-sharing/compliant-data-sharing.md",
+   "evidence": "keep material non-public information behind ethical walls"
+  },
+  {
+   "claim": "Compliant Data Sharing lets admins configure fine-grained record access without writing sharing code.",
+   "source": "articles/security-and-sharing/compliant-data-sharing.md",
+   "evidence": "configure fine-grained record access without writing sharing code"
+  },
+  {
+   "claim": "Role-hierarchy access is on by default for some objects.",
+   "source": "articles/security-and-sharing/compliant-data-sharing.md",
+   "evidence": "Role-hierarchy access is on by default for some objects"
+  },
+  {
+   "claim": "Trailhead recommends disabling role-hierarchy access where managers must not see their reports' walled-off deals.",
+   "source": "articles/security-and-sharing/compliant-data-sharing.md",
+   "evidence": "recommends disabling it where managers must not see their reports' walled-off deals"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/compliant-data-sharing.md",
+   "id": "kt:compliant-data-sharing",
+   "title": "Compliant Data Sharing",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "dec0d78f5cbdf6c7ca7899ccc29f4d0cc3cf5bbc"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

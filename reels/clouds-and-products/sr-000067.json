@@ -1,0 +1,141 @@
+{
+ "id": "sr-000067",
+ "title": "The catalog was never broken",
+ "style": "story",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's B2B buyers can't see the new widgets. She needs it by Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 72,
+     "y": 40
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Dex rolls up his sleeves to rebuild the catalog.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65
+    },
+    {
+     "id": "box",
+     "x": 78
+    },
+    {
+     "id": "box",
+     "x": 71,
+     "y": 60
+    }
+   ],
+   "sfx": "jump"
+  },
+  {
+   "say": "Ada checks the buyer group. Its entitlement policy never included the widgets.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 45
+    },
+    {
+     "id": "scroll",
+     "x": 82
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "She adds them, and the buyers see them. The catalog was fine all along.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30
+    },
+    {
+     "id": "penny",
+     "x": 55,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 80,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 18,
+     "y": 52,
+     "scale": 2
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A product a B2B buyer cannot see is usually missing from the buyer group's entitlement policy or price book, not broken in the catalog.",
+   "source": "articles/clouds-and-products/b2b-commerce.md",
+   "evidence": "a product a buyer cannot see is usually missing from the buyer group's entitlement policy"
+  },
+  {
+   "claim": "The entitlement policy object links buyer groups to products and controls product visibility.",
+   "source": "articles/clouds-and-products/b2b-commerce.md",
+   "evidence": "CommerceEntitlementPolicy links buyer groups to products"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/b2b-commerce.md",
+   "id": "kt:b2b-commerce",
+   "title": "B2B Commerce",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "8fa88d2e013228ff598f6f9c5e4a12e267a6049d"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

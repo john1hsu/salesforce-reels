@@ -1,0 +1,148 @@
+{
+ "id": "sr-000068",
+ "title": "Pack the briefcase, not the whole office",
+ "style": "humor",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "bolt",
+  "ada",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Off-grid job today. Bolt announces: packing every record we own.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65
+    },
+    {
+     "id": "box",
+     "x": 78
+    },
+    {
+     "id": "box",
+     "x": 71,
+     "y": 60
+    },
+    {
+     "id": "box",
+     "x": 71,
+     "y": 48
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada writes a briefcase rule: only work orders that are New or In Progress.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "NEW / IN PROGRESS",
+   "sfx": "zap"
+  },
+  {
+   "say": "Leaner briefcase, faster sync, ready offline.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30
+    },
+    {
+     "id": "bolt",
+     "x": 65,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 82,
+     "scale": 2
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt crams in more anyway. Gus whistles. One rule caps at fifty thousand records.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    }
+   ],
+   "sign": "50,000 PER RULE",
+   "fx": "alarm",
+   "sfx": "error"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In the example, a briefcase rule on Work Order keeps only records with status New or In Progress.",
+   "source": "articles/platform-architecture/briefcase-builder.md",
+   "evidence": "a rule on Work Order keeps only records with status New or In Progress"
+  },
+  {
+   "claim": "Filtering keeps the briefcase lean and cuts sync time.",
+   "source": "articles/platform-architecture/briefcase-builder.md",
+   "evidence": "which keeps the briefcase lean and cuts sync time"
+  },
+  {
+   "claim": "Briefcase records are primed so they can be worked on without a connection.",
+   "source": "articles/platform-architecture/briefcase-builder.md",
+   "evidence": "so they can be viewed and worked on without a connection"
+  },
+  {
+   "claim": "A single briefcase rule is capped at 50,000 matching records.",
+   "source": "articles/platform-architecture/briefcase-builder.md",
+   "evidence": "caps one rule at 50,000 matching records"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/briefcase-builder.md",
+   "id": "kt:briefcase-builder",
+   "title": "Briefcase Builder",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "87c579cdb4500f342f55944b66e12855749d1375"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

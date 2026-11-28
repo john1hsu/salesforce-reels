@@ -1,0 +1,138 @@
+{
+ "id": "sr-000073",
+ "title": "One library, one source, no take-backs",
+ "style": "fact",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt needs answers from your own docs. Ada creates an Agentforce Data Library.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "emote": "?"
+    },
+    {
+     "id": "ada",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "She points it at one source: Knowledge articles. Choose carefully. That choice is permanent.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 72,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sign": "NO TAKE-BACKS",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "The platform builds the rest: a data stream, a search index, and a retriever.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 25
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50
+    },
+    {
+     "id": "magnifier",
+     "x": 66,
+     "y": 45
+    },
+    {
+     "id": "gear",
+     "x": 82,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt announces: answering from your articles now.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Each Agentforce Data Library has one source, chosen at creation.",
+   "source": "articles/data-cloud-and-ai/agentforce-data-library.md",
+   "evidence": "Each library has one source, chosen at creation"
+  },
+  {
+   "claim": "The source choice is permanent and cannot be changed later.",
+   "source": "articles/data-cloud-and-ai/agentforce-data-library.md",
+   "evidence": "the source choice is permanent and cannot be changed later"
+  },
+  {
+   "claim": "Saving a library creates a data stream that lands the content in Data 360.",
+   "source": "articles/data-cloud-and-ai/agentforce-data-library.md",
+   "evidence": "A data stream lands the content in Data 360"
+  },
+  {
+   "claim": "The content is chunked into a search index and a retriever is created on top of it.",
+   "source": "articles/data-cloud-and-ai/agentforce-data-library.md",
+   "evidence": "chunked into a search index, and a retriever is created"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-data-library.md",
+   "id": "kt:agentforce-data-library",
+   "title": "Agentforce Data Library",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "85d03669442afb7e8c5403582da9f1e6d406371e"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

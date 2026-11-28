@@ -1,0 +1,141 @@
+{
+ "id": "sr-000064",
+ "title": "Salesforce runs your tests twice before you upgrade",
+ "style": "fact",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Before each seasonal release, Salesforce runs your Apex tests. Twice.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 65,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "gear",
+     "x": 78,
+     "y": 52,
+     "anim": "spin"
+    }
+   ],
+   "sign": "RUN X2",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Once on today's production version, once on the release candidate.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 20
+    },
+    {
+     "id": "rocket",
+     "x": 82
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Results are compared. Any difference flags a possible regression.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 66,
+     "y": 45
+    },
+    {
+     "id": "bug",
+     "x": 78,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Engineers fix it before your org upgrades. Code with no tests? Invisible to it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Customers' existing Apex tests are executed twice before each seasonal release.",
+   "source": "articles/devops-and-alm/apex-hammer-test.md",
+   "evidence": "Customers' existing Apex tests are executed twice"
+  },
+  {
+   "claim": "The Hammer runs tests on the current production version and on the release candidate.",
+   "source": "articles/devops-and-alm/apex-hammer-test.md",
+   "evidence": "once on the version currently in production and once on the release candidate"
+  },
+  {
+   "claim": "Any difference between the two runs flags a possible regression to investigate before customers upgrade.",
+   "source": "articles/devops-and-alm/apex-hammer-test.md",
+   "evidence": "Any difference flags a possible platform regression for engineers to investigate"
+  },
+  {
+   "claim": "Code with no test coverage cannot be checked by the Hammer.",
+   "source": "articles/devops-and-alm/apex-hammer-test.md",
+   "evidence": "Code with no test coverage cannot be checked at all"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/apex-hammer-test.md",
+   "id": "kt:apex-hammer-test",
+   "title": "Apex Hammer Test",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "7543535203ba9c4c3a026068f20404142fa64fda"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

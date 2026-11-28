@@ -1,0 +1,143 @@
+{
+ "id": "sr-000072",
+ "title": "The ATO is where watching begins",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "myth": "Once the agency grants an Authority to Operate, security monitoring is finished.",
+ "beats": [
+  {
+   "say": "Penny plants a flag. Authority to Operate, granted! Security work, finished. Right?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 45,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72
+    }
+   ],
+   "sign": "MYTH: ATO = DONE",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie says continuous monitoring starts the very day the ATO is granted.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 45,
+     "y": 30
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Salesforce's own monitoring covers the platform, not your org's settings.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 68,
+     "y": 30
+    },
+    {
+     "id": "server",
+     "x": 70
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "So Ada watches the org with Event Monitoring. Archie draws a diagram. Naturally.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 45,
+     "y": 45
+    },
+    {
+     "id": "whiteboard",
+     "x": 55,
+     "y": 35
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Continuous monitoring is the phase that begins the day an agency grants an Authority to Operate.",
+   "source": "articles/public-sector-and-compliance/continuous-monitoring.md",
+   "evidence": "ConMon is the phase that begins the day an agency grants an Authority to Operate"
+  },
+  {
+   "claim": "Provider continuous monitoring covers the platform but not customer-controlled settings.",
+   "source": "articles/public-sector-and-compliance/continuous-monitoring.md",
+   "evidence": "Inheriting a provider's ConMon does not cover customer-controlled settings"
+  },
+  {
+   "claim": "Event Monitoring supplies the raw evidence for monitoring the customer's own org.",
+   "source": "articles/public-sector-and-compliance/continuous-monitoring.md",
+   "evidence": "Event Monitoring supplies the raw evidence"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/continuous-monitoring.md",
+   "id": "kt:continuous-monitoring",
+   "title": "Continuous Monitoring",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "0a38a9c22f301ee4690e5ed67aabb6011deb0841"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

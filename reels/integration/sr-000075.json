@@ -1,0 +1,137 @@
+{
+ "id": "sr-000075",
+ "title": "One shared pool of API calls",
+ "style": "myth",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "archie",
+  "penny",
+  "ada",
+  "gus"
+ ],
+ "myth": "Salesforce API request limits are counted separately for each user.",
+ "beats": [
+  {
+   "say": "Dex thinks API limits are per user. His sync job can't hurt anyone.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 70
+    }
+   ],
+   "sign": "MYTH: PER USER",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie says the limit counts every call to the org over twenty-four hours.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 62,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 45,
+     "y": 30
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "One noisy integration can drain it for everyone.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "ada",
+     "x": 55,
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 78,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Hit the hard cap, and Gus whistles. Error four oh three.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    }
+   ],
+   "sign": "403",
+   "fx": "alarm",
+   "sfx": "error"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "API request limits are enforced on the aggregate of every call to the org in a 24-hour period, not per user.",
+   "source": "articles/integration/api-request-limits.md",
+   "evidence": "aggregate of every call made to the org in a 24-hour period"
+  },
+  {
+   "claim": "One noisy integration can exhaust API capacity for every other client.",
+   "source": "articles/integration/api-request-limits.md",
+   "evidence": "one noisy integration can exhaust capacity for every other client"
+  },
+  {
+   "claim": "Once the protection limit is hit, calls fail with HTTP 403 and REQUEST_LIMIT_EXCEEDED.",
+   "source": "articles/integration/api-request-limits.md",
+   "evidence": "calls fail with HTTP 403 and `REQUEST_LIMIT_EXCEEDED`"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/api-request-limits.md",
+   "id": "kt:api-request-limits",
+   "title": "API Request Limits",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "4849d188a3db62e42dbe85acfe19c0ccf936d09e"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}

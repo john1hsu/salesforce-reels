@@ -1,0 +1,132 @@
+{
+ "id": "sr-000077",
+ "title": "Bolt waits until somebody calls",
+ "style": "humor",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Meet Bolt, playing an autolaunched flow. No trigger. No screens. Bolt waits.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 80
+    }
+   ],
+   "sfx": "none"
+  },
+  {
+   "say": "A parent flow calls it as a subflow. Bolt springs to life.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 75,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Then a custom button calls it. Same Bolt, same job.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 72
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada changes Bolt once. Parent flows? Untouched, no redeploy.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30
+    },
+    {
+     "id": "bolt",
+     "x": 65,
+     "anim": "spin",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 18,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An autolaunched flow has no trigger and no user interaction; it does nothing until something else starts it.",
+   "source": "articles/automation/autolaunched-flow.md",
+   "evidence": "it does nothing until something else starts it"
+  },
+  {
+   "claim": "Another flow can launch an autolaunched flow through a Subflow element.",
+   "source": "articles/automation/autolaunched-flow.md",
+   "evidence": "through a Subflow element in the parent"
+  },
+  {
+   "claim": "A custom button on a page layout can launch an autolaunched flow.",
+   "source": "articles/automation/autolaunched-flow.md",
+   "evidence": "a screenless flow needs a custom button instead"
+  },
+  {
+   "claim": "Change the subflow once, and the parent flows don't need editing or redeploying.",
+   "source": "articles/automation/autolaunched-flow.md",
+   "evidence": "the parents that use it don't need editing or redeploying"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/autolaunched-flow.md",
+   "id": "kt:autolaunched-flow",
+   "title": "Autolaunched Flow",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "ea98172e34e148609a13fd8ba0047c706771f289"
+  }
+ ],
+ "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "verified_release": "Winter '27",
+ "created": "2026-11-28",
+ "status": "active"
+}
