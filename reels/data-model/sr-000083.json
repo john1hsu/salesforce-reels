@@ -1,0 +1,141 @@
+{
+ "id": "sr-000083",
+ "title": "The consultant who vanished with the account",
+ "style": "myth",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "myth": "Deleting an account only unlinks contacts who also belong to other accounts.",
+ "beats": [
+  {
+   "say": "Penny's consultant works with three accounts. Penny deletes one. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 62,
+     "y": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 74,
+     "y": 48,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 86,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Myth: the consultant survives. She still belongs to two other accounts!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. Deleting an account deletes its direct contacts, other relationships or not.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 52
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips coffee. Check whose primary account it is before you delete.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 75,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "PRIMARY?",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Deleting an account deletes its direct contacts even when they have other account relationships.",
+   "source": "articles/data-model/contacts-to-multiple-accounts.md",
+   "evidence": "Deleting an account deletes its direct contacts even when they have other account relationships"
+  },
+  {
+   "claim": "A contact's primary account is its direct relationship.",
+   "source": "articles/data-model/contacts-to-multiple-accounts.md",
+   "evidence": "the contact's primary account is a direct relationship"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/contacts-to-multiple-accounts.md",
+   "id": "kt:contacts-to-multiple-accounts",
+   "title": "Contacts to Multiple Accounts",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "754451b02e5f70d65983da4e458fe4cf9ec85e0a"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

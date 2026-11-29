@@ -1,0 +1,151 @@
+{
+ "id": "sr-000084",
+ "title": "Public now, so it's fine?",
+ "style": "humor",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex accidentally posts a controlled report publicly.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 68,
+     "scale": 4
+    },
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 54
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Dex: Good news! It's public now, so it's not controlled anymore.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 72,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Whistle. Gus: an unauthorized disclosure does not decontrol anything.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "sign": "STILL CUI",
+   "fx": "alarm",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: and decontrol alone doesn't authorize public release either.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A spill doesn't change the label. Gus never explains twice.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 48,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Under 32 CFR Part 2002, an unauthorized disclosure does not decontrol CUI.",
+   "source": "articles/public-sector-and-compliance/controlled-unclassified-information.md",
+   "evidence": "an unauthorized disclosure does not decontrol the information"
+  },
+  {
+   "claim": "Decontrolling CUI does not by itself authorize public release.",
+   "source": "articles/public-sector-and-compliance/controlled-unclassified-information.md",
+   "evidence": "decontrol does not by itself authorize public release"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/controlled-unclassified-information.md",
+   "id": "kt:controlled-unclassified-information",
+   "title": "Controlled Unclassified Information",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "fd087622ae1d969ac1ec84940c7db584eb935658"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

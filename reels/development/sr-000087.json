@@ -1,0 +1,157 @@
+{
+ "id": "sr-000087",
+ "title": "One parent, many promises",
+ "style": "humor",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex's class wants to extend two parent classes.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 20,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "gear",
+     "x": 80,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Whistle! Gus: an Apex class extends only one.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "sign": "1 PARENT",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: but it can implement more than one interface.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Each one is a contract. Skip a method and it won't compile.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 46,
+     "anim": "bob"
+    },
+    {
+     "id": "scroll",
+     "x": 80,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ALL METHODS",
+   "sfx": "zap"
+  },
+  {
+   "say": "One parent, many promises.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "spin"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An Apex class can extend only one other class.",
+   "source": "articles/development/apex-interfaces.md",
+   "evidence": "a class can extend only one other class"
+  },
+  {
+   "claim": "An Apex class can implement more than one interface.",
+   "source": "articles/development/apex-interfaces.md",
+   "evidence": "it can implement more than one interface"
+  },
+  {
+   "claim": "A class that implements an interface must define all of its methods or it does not compile.",
+   "source": "articles/development/apex-interfaces.md",
+   "evidence": "must define all of its methods, or it does not compile"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-interfaces.md",
+   "id": "kt:apex-interfaces",
+   "title": "Apex Interfaces",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "3b2b5e1c5ea5e5f47e811c86075695b4f740d5a7"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

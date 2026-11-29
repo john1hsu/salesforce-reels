@@ -1,0 +1,155 @@
+{
+ "id": "sr-000100",
+ "title": "Wanted: business analyst, must write Apex",
+ "style": "myth",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "myth": "A Salesforce business analyst has to be highly technical and configure the org.",
+ "beats": [
+  {
+   "say": "Dex writes a business analyst job ad: must write Apex.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 42,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Myth: a business analyst has to be highly technical.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. Configuring the org is optional, not expected.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "A BA interprets between business and builders, from project day one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Dex's job ad lands in the recycle bin.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 68
+    },
+    {
+     "id": "scroll",
+     "x": 68,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce says a business analyst does not have to be highly technical.",
+   "source": "articles/architecture-practice/business-analyst.md",
+   "evidence": "a BA does not have to be highly technical"
+  },
+  {
+   "claim": "For a BA, configuring the org is optional rather than expected.",
+   "source": "articles/architecture-practice/business-analyst.md",
+   "evidence": "configuring the org is optional rather than expected"
+  },
+  {
+   "claim": "The BA serves as the interpreter between IT and business stakeholders.",
+   "source": "articles/architecture-practice/business-analyst.md",
+   "evidence": "serves as the interpreter between IT and business stakeholders"
+  },
+  {
+   "claim": "The BA should be involved from the start of a project rather than after kickoff.",
+   "source": "articles/architecture-practice/business-analyst.md",
+   "evidence": "the BA should be involved from the start of a project rather than after kickoff"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/business-analyst.md",
+   "id": "kt:business-analyst",
+   "title": "Salesforce Business Analyst",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "ab1f21bf9575189641deb79d15dd0e50ba3ce536"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

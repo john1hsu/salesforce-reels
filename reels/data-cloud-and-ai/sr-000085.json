@@ -1,0 +1,161 @@
+{
+ "id": "sr-000085",
+ "title": "Same robot, two keyrings",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "archie",
+  "bolt",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Archie and Penny ask one employee agent the same question.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 20
+    },
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "float"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces: I am now running as you. Each of you.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "spin",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 25,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "gear",
+     "x": 75,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie sees the full picture. Penny sees only what her access allows.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 22,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 42
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "No shared agent user. It inherits each person's permissions and sharing.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 55,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 25,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "YOUR ACCESS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Same robot, two keyrings.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 25,
+     "y": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "key",
+     "x": 75,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An employee agent runs as the currently logged-in user, not as a shared agent user.",
+   "source": "articles/data-cloud-and-ai/agentforce-employee-agents.md",
+   "evidence": "runs in the context of the currently logged-in user, not as a shared agent user"
+  },
+  {
+   "claim": "A manager and a direct report asking the same agent see only what their own access allows.",
+   "source": "articles/data-cloud-and-ai/agentforce-employee-agents.md",
+   "evidence": "see only what their own access allows"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-employee-agents.md",
+   "id": "kt:agentforce-employee-agents",
+   "title": "Agentforce Employee Agents",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "d141f11d337d8c291161e7be08bc7c337f0aacef"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

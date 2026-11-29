@@ -1,0 +1,146 @@
+{
+ "id": "sr-000097",
+ "title": "Not just an IT problem",
+ "style": "story",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "A breach hits the CRM. Dex: just an IT problem.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: if it's material, it's a governance event for the board.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Public companies report material cybersecurity incidents on a Form eight-K.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 68,
+     "y": 42,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "8-K ITEM 1.05",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Generally within four business days of deciding it's material.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "4 BUSINESS DAYS",
+   "sfx": "zap"
+  },
+  {
+   "say": "Penny: finally, a deadline tighter than mine.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "SEC rules require public companies to report material cybersecurity incidents under Form 8-K Item 1.05.",
+   "source": "articles/public-sector-and-compliance/corporate-governance.md",
+   "evidence": "requiring public companies to report material cybersecurity incidents under Form 8-K Item 1.05"
+  },
+  {
+   "claim": "The report is generally due within four business days of determining materiality.",
+   "source": "articles/public-sector-and-compliance/corporate-governance.md",
+   "evidence": "generally within four business days of determining materiality"
+  },
+  {
+   "claim": "A material breach in a CRM system becomes a governance and disclosure event for the board.",
+   "source": "articles/public-sector-and-compliance/corporate-governance.md",
+   "evidence": "if material, it becomes a governance and disclosure event for the company's board"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/corporate-governance.md",
+   "id": "kt:corporate-governance",
+   "title": "Corporate Governance",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "11a8728048fedcae950c4e97517d61b79c366278"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

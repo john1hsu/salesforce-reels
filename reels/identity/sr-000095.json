@@ -1,0 +1,140 @@
+{
+ "id": "sr-000095",
+ "title": "The OAuth relay race",
+ "style": "story",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "No built-in provider fits. Dex writes a custom one in Apex.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 68,
+     "scale": 4
+    },
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 54
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Relay leg one: initiate sends the browser to the provider's authorize page.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 78
+    }
+   ],
+   "sign": "INITIATE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Leg two: handle callback trades the returned code for tokens.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 72,
+     "y": 42,
+     "anim": "spin"
+    }
+   ],
+   "sign": "HANDLE CALLBACK",
+   "sfx": "coin"
+  },
+  {
+   "say": "Leg three: get user info brings back who signed in. Dex takes gold.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 45,
+     "anim": "cheer"
+    },
+    {
+     "id": "bolt",
+     "x": 75,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 20,
+     "y": 45,
+     "anim": "rise"
+    }
+   ],
+   "sign": "GET USER INFO",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A custom authentication provider has a developer write the OAuth handshake in Apex.",
+   "source": "articles/identity/custom-authentication-providers.md",
+   "evidence": "a developer writes the OAuth handshake in Apex"
+  },
+  {
+   "claim": "initiate builds the authorize URL and returns a PageReference that sends the user's browser there.",
+   "source": "articles/identity/custom-authentication-providers.md",
+   "evidence": "builds the provider's authorize URL and returns a PageReference that sends the user's browser there"
+  },
+  {
+   "claim": "handleCallback exchanges the returned code for tokens.",
+   "source": "articles/identity/custom-authentication-providers.md",
+   "evidence": "exchanges the code for tokens"
+  },
+  {
+   "claim": "getUserInfo calls the provider's user API with the access token and returns user data.",
+   "source": "articles/identity/custom-authentication-providers.md",
+   "evidence": "calls the provider's user API with the access token"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/custom-authentication-providers.md",
+   "id": "kt:custom-authentication-providers",
+   "title": "Custom Authentication Providers",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "12fcd61dadcb0602e20701c1ce73e3c74b1944c3"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

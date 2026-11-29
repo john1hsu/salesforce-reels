@@ -1,0 +1,140 @@
+{
+ "id": "sr-000092",
+ "title": "You can't create a ContentDocument",
+ "style": "fact",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex tries to insert a ContentDocument. The platform says no.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 72
+    }
+   ],
+   "sign": "NO CREATE",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "ContentDocument is the file's identity. It holds no bytes, and you can't create it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Insert a ContentVersion instead, and Salesforce builds the parent document for you.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 45,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 80,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Updating the file? Upload a new version. The old one isn't overwritten.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 40
+    }
+   ],
+   "sign": "V1 V2 V3",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "ContentDocument is the file's identity and holds no binary data.",
+   "source": "articles/data-model/content-document-model.md",
+   "evidence": "ContentDocument is the file's identity and holds no binary data"
+  },
+  {
+   "claim": "ContentDocument supports query, update and delete, but not create.",
+   "source": "articles/data-model/content-document-model.md",
+   "evidence": "the object supports query, update and delete, but not create"
+  },
+  {
+   "claim": "Inserting a ContentVersion without a ContentDocumentId makes Salesforce create the parent document automatically.",
+   "source": "articles/data-model/content-document-model.md",
+   "evidence": "Inserting a ContentVersion without a ContentDocumentId makes Salesforce create the parent document automatically"
+  },
+  {
+   "claim": "Updating a file means uploading a new version rather than overwriting the old one.",
+   "source": "articles/data-model/content-document-model.md",
+   "evidence": "uploading a new version rather than overwriting the old one"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/content-document-model.md",
+   "id": "kt:content-document-model",
+   "title": "Content Document Model",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "70414e11128ea19953ef6d35c5125d0617600137"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

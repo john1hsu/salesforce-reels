@@ -1,0 +1,145 @@
+{
+ "id": "sr-000093",
+ "title": "The bouncer only knows the org",
+ "style": "humor",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex brings a JavaScript library from a CDN to the party.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "anim": "bob"
+    },
+    {
+     "id": "door",
+     "x": 78
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The bouncer checks the list. Script source: self. Only the org's own.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 70
+    }
+   ],
+   "sign": "SCRIPT: SELF",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex adds a Trusted URL. Still not getting in.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 75,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada uploads it as a static resource. Waved right in.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 72,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Dex: so the trick was... clicks. Again.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "By default the Lightning CSP script-src directive is 'self'.",
+   "source": "articles/security-and-sharing/content-security-policy.md",
+   "evidence": "By default `script-src` is `'self'`"
+  },
+  {
+   "claim": "Third-party JavaScript libraries must be uploaded as static resources rather than loaded from a CDN.",
+   "source": "articles/security-and-sharing/content-security-policy.md",
+   "evidence": "must be uploaded to the org as static resources rather than loaded from a CDN"
+  },
+  {
+   "claim": "Trusting a script CDN doesn't help, because script-src stays locked to the org.",
+   "source": "articles/security-and-sharing/content-security-policy.md",
+   "evidence": "since `script-src` stays locked to the org"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/content-security-policy.md",
+   "id": "kt:content-security-policy",
+   "title": "Content Security Policy",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "5f2e142d6c151354bcad0b54d701511caaa72ffb"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

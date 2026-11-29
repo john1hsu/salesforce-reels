@@ -1,0 +1,119 @@
+{
+ "id": "sr-000098",
+ "title": "The label decides what ships",
+ "style": "humor",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "archie",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex packs a Dog object for shipping, in a box labeled Animal.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 68,
+     "anim": "drop"
+    }
+   ],
+   "sign": "ANIMAL",
+   "sfx": "blip"
+  },
+  {
+   "say": "A variable typed as the parent class serializes only the parent's fields.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The box arrives. Name: yes. Fetch, sit and roll over: gone.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 68,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Dex sulks. The label decides what ships.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "sulk"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 82,
+     "y": 55
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Apex JSON serialization, a variable typed as a parent class serializes only the parent's fields, so subtype data is lost.",
+   "source": "articles/development/apex-json-serialization.md",
+   "evidence": "serializes only the parent's fields, so subtype data is lost"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-json-serialization.md",
+   "id": "kt:apex-json-serialization",
+   "title": "Apex JSON Serialization",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "46c731cafcc6da38900c08c7f95367c6127a7502"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

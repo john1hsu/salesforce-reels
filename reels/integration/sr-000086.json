@@ -1,0 +1,133 @@
+{
+ "id": "sr-000086",
+ "title": "The downgrade tide",
+ "style": "fact",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants to save money. Just a quick downgrade, Advanced to Starter.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 70,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Surprise: the stored logs don't wait.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 72,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "MuleSoft clears that log data within an hour of the move.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "1 HOUR",
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex needed last week's errors. Dex now has sand.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 45,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 72
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada's rule: save what you need before you downgrade.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 78
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "MuleSoft clears stored Anypoint Monitoring log data within an hour of moving from Advanced to Starter.",
+   "source": "articles/integration/anypoint-monitoring.md",
+   "evidence": "MuleSoft clears the stored log data within an hour of moving from Advanced to Starter"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/anypoint-monitoring.md",
+   "id": "kt:anypoint-monitoring",
+   "title": "Anypoint Monitoring",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "85e6fa8e59a02f82fdd765930d5be64c594070ff"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

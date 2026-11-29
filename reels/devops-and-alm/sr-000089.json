@@ -1,0 +1,123 @@
+{
+ "id": "sr-000089",
+ "title": "The repo is not the backup",
+ "style": "myth",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "myth": "If your Salesforce metadata is in Git, you don't need a separate backup.",
+ "beats": [
+  {
+   "say": "Dex plants a Git repo and calls it the company backup.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 70,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Myth: if it's in Git, you're backed up.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. Version control doesn't replace a data and metadata backup solution.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 52,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips her coffee and sets up a real backup anyway.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 72,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Version control does not replace a data and metadata backup solution.",
+   "source": "articles/devops-and-alm/branching-strategy.md",
+   "evidence": "Version control does not replace a data and metadata backup solution"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/branching-strategy.md",
+   "id": "kt:branching-strategy",
+   "title": "Branching Strategy",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "14c3e9d7b224cd3b15e923bbcc05e9ad3abba86b"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

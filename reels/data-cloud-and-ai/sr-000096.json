@@ -1,0 +1,137 @@
+{
+ "id": "sr-000096",
+ "title": "Never means please, to a model",
+ "style": "myth",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie"
+ ],
+ "myth": "Writing a rule as an agent instruction guarantees the agent will obey it.",
+ "beats": [
+  {
+   "say": "Penny writes an instruction: never refund over a hundred dollars.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 42,
+     "anim": "bob"
+    }
+   ],
+   "sign": "NEVER > $100",
+   "sfx": "blip"
+  },
+  {
+   "say": "Myth: an instruction in plain language guarantees the agent obeys.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. Instructions guide a model. They don't enforce anything.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Must-happen logic goes in Agent Script, permissions or action design.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt announces: refund locked. Asking nicely won't help.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 72,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Natural-language instructions guide a model but don't enforce anything.",
+   "source": "articles/data-cloud-and-ai/agentforce-guardrails.md",
+   "evidence": "Natural-language instructions guide a model; they don't enforce anything"
+  },
+  {
+   "claim": "Must-happen logic belongs in Agent Script, permissions or action design.",
+   "source": "articles/data-cloud-and-ai/agentforce-guardrails.md",
+   "evidence": "Put must-happen logic in Agent Script, permissions or action design"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-guardrails.md",
+   "id": "kt:agentforce-guardrails",
+   "title": "Agentforce Guardrails",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "ec8b85a98ccb839fb8497a7f1d839bf0206a6f62"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

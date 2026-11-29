@@ -1,0 +1,128 @@
+{
+ "id": "sr-000099",
+ "title": "The integration that went off the map",
+ "style": "fact",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Archie opens API Visualizer to show off the whole application network.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 60,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "server",
+     "x": 80
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "But where's the quarterly batch job? It last ran in March.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "talk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 72,
+     "y": 40
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The graph only draws connections with traffic in the last seven days.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 42,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "LAST 7 DAYS",
+   "fx": "snow",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Quiet integrations simply vanish from the map. Archie: it depends... on traffic.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 52
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "API Visualizer draws a connection only if traffic crossed it in the last seven days.",
+   "source": "articles/integration/api-visualizer.md",
+   "evidence": "a connection appears only if traffic crossed it in the last seven days"
+  },
+  {
+   "claim": "Batch or seasonal integrations may be missing from the API Visualizer graph.",
+   "source": "articles/integration/api-visualizer.md",
+   "evidence": "batch or seasonal integrations may be missing from the graph"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/api-visualizer.md",
+   "id": "kt:api-visualizer",
+   "title": "API Visualizer",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "8db569848157bbba790496c409ecb3abdaa6822e"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

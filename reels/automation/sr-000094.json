@@ -1,0 +1,150 @@
+{
+ "id": "sr-000094",
+ "title": "The clock that waits for opening time",
+ "style": "fact",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "ada",
+  "bolt",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "A case lands Friday at closing. Penny: it'll escalate by Monday!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 72,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "error",
+   "fx": "alarm"
+  },
+  {
+   "say": "Ada: escalation rules only run during their business hours.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 62,
+     "y": 55
+    }
+   ],
+   "sign": "OPEN HOURS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Nights and weekends, the clock waits unless the hours say otherwise.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 40
+    }
+   ],
+   "fx": "dark",
+   "sfx": "none"
+  },
+  {
+   "say": "On a linked holiday, those hours and their escalation rules are suspended.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "HOLIDAY",
+   "fx": "snow",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Penny relaxes. Gus naps.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod",
+     "emote": "heart"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "emote": "zzz"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Escalation rules run only during the business hours associated with them.",
+   "source": "articles/automation/business-hours.md",
+   "evidence": "Escalation rules run only during the business hours associated with them"
+  },
+  {
+   "claim": "A case does not age toward escalation overnight or on weekends unless the hours say the team is working.",
+   "source": "articles/automation/business-hours.md",
+   "evidence": "a case does not age toward escalation overnight or on weekends"
+  },
+  {
+   "claim": "While a linked holiday is in effect, the business hours and the escalation rules that use them are suspended.",
+   "source": "articles/automation/business-hours.md",
+   "evidence": "those business hours, and the escalation rules that use them, are suspended"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/business-hours.md",
+   "id": "kt:business-hours",
+   "title": "Business Hours",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "bd7a639f0fc1442f4dc284ef3de80d188f794944"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

@@ -1,0 +1,128 @@
+{
+ "id": "sr-000090",
+ "title": "Own lunchbox, shared buffet",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny installs a shiny package. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 68,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "A certified package brings its own lunchbox: separate DML and SOQL allowances.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 68,
+     "anim": "bob"
+    }
+   ],
+   "sign": "OWN LIMITS",
+   "sfx": "blip"
+  },
+  {
+   "say": "But CPU, heap and execution time come from one shared buffet.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "SHARED: CPU",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The package eats the CPU. Dex's trigger gets crumbs. Whistle!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Code in a certified managed package gets its own per-namespace allowance for most per-transaction limits.",
+   "source": "articles/architecture-practice/build-vs-buy-decisions.md",
+   "evidence": "Code in a certified managed package gets its own per-namespace allowance for most per-transaction limits"
+  },
+  {
+   "claim": "Heap, CPU and execution time are shared by everything in the transaction, not given per namespace.",
+   "source": "articles/architecture-practice/build-vs-buy-decisions.md",
+   "evidence": "except for heap, CPU and execution time"
+  },
+  {
+   "claim": "A heavy third-party package can still exhaust CPU time that custom triggers on the same object need.",
+   "source": "articles/architecture-practice/build-vs-buy-decisions.md",
+   "evidence": "A heavy third-party package can therefore still exhaust CPU time"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/build-vs-buy-decisions.md",
+   "id": "kt:build-vs-buy-decisions",
+   "title": "Build vs. Buy Decisions",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "465595630be8129d39aef1ffe85bf6dcb98a910b"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

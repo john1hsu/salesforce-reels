@@ -1,0 +1,166 @@
+{
+ "id": "sr-000088",
+ "title": "Certified by Friday, closed since August",
+ "style": "story",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants Dex B2C Commerce Architect certified. By Friday.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex studies all weekend, then tries to register.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 68,
+     "scale": 4
+    },
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 54
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Too late. The last exam day was August thirty-first, twenty twenty-six.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 70
+    }
+   ],
+   "sign": "AUG 31 2026",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "The credential retires February first, twenty twenty-seven, with no successor named.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 72,
+     "y": 40
+    }
+   ],
+   "sign": "FEB 1 2027",
+   "fx": "snow",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: holders keep it. Dex keeps the flashcards.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The last day to sit the B2C Commerce Architect exam was August 31, 2026.",
+   "source": "articles/clouds-and-products/b2c-commerce-architect-certification.md",
+   "evidence": "the last day to sit the exam was August 31, 2026"
+  },
+  {
+   "claim": "The credential is among the certifications Salesforce retires on February 1, 2027.",
+   "source": "articles/clouds-and-products/b2c-commerce-architect-certification.md",
+   "evidence": "Salesforce retires on February 1, 2027"
+  },
+  {
+   "claim": "Salesforce names no successor certification for it.",
+   "source": "articles/clouds-and-products/b2c-commerce-architect-certification.md",
+   "evidence": "Salesforce names no successor certification for this one"
+  },
+  {
+   "claim": "Existing holders keep a valid credential.",
+   "source": "articles/clouds-and-products/b2c-commerce-architect-certification.md",
+   "evidence": "Holders keep a valid credential"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/b2c-commerce-architect-certification.md",
+   "id": "kt:b2c-commerce-architect-certification",
+   "title": "B2C Commerce Architect Certification",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "c96862a4f0e07cfe78008d752f6f1d3d92af23b8"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}

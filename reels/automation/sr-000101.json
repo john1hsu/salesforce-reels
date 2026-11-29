@@ -1,0 +1,149 @@
+{
+ "id": "sr-000101",
+ "title": "Nobody flips the fees at midnight",
+ "style": "story",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "ada",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny: new fees start January first. Someone must flip them at midnight!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips coffee and adds a new version.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 42,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Each version gets start and end dates and a rank.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 42
+    },
+    {
+     "id": "scroll",
+     "x": 78,
+     "y": 48
+    }
+   ],
+   "sign": "FROM JAN 1",
+   "sfx": "coin"
+  },
+  {
+   "say": "At runtime, the engine picks the version whose dates and rank apply.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "float"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 70,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "clock",
+     "x": 85,
+     "y": 30
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Midnight arrives. Nobody flips anything. Penny sleeps.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 45,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Each Business Rules Engine version carries start and end dates and a rank.",
+   "source": "articles/automation/business-rules-engine.md",
+   "evidence": "Each version carries start and end dates and a rank"
+  },
+  {
+   "claim": "At runtime the engine picks the version whose dates and priority apply.",
+   "source": "articles/automation/business-rules-engine.md",
+   "evidence": "the engine picks the version whose dates and priority apply"
+  },
+  {
+   "claim": "Dated, ranked versions let teams schedule rate or rule changes in advance.",
+   "source": "articles/automation/business-rules-engine.md",
+   "evidence": "which lets teams schedule rate or rule changes in advance"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/business-rules-engine.md",
+   "id": "kt:business-rules-engine",
+   "title": "Business Rules Engine",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "dd8ab3418803277f5083ebde436b3863330a1946"
+  }
+ ],
+ "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "verified_release": "Winter '27",
+ "created": "2026-11-29",
+ "status": "active"
+}
