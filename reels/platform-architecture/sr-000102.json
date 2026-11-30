@@ -1,0 +1,159 @@
+{
+ "id": "sr-000102",
+ "title": "Waiting is not a foul",
+ "style": "humor",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dex's callout dawdles. Fifteen seconds pass on the wall clock.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 65,
+     "y": 40,
+     "anim": "shake"
+    },
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 60
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus raises the whistle. Then slowly lowers it.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true,
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The CPU clock skips callout waits, and database time for SOQL and DML.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 30
+    },
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "NOT WALL TIME",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Only app server work counts toward the ten seconds.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 35
+    }
+   ],
+   "sign": "SYNC: 10,000 MS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Gus pockets the whistle. Waiting is not a foul.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 90
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Time spent waiting for Apex callouts to return does not count toward CPU time.",
+   "source": "articles/platform-architecture/apex-cpu-time-limit.md",
+   "evidence": "neither is time spent waiting for Apex callouts to return"
+  },
+  {
+   "claim": "Database time for DML, SOQL and SOSL is not counted toward CPU time.",
+   "source": "articles/platform-architecture/apex-cpu-time-limit.md",
+   "evidence": "Database time for DML, SOQL and SOSL is not counted"
+  },
+  {
+   "claim": "Synchronous transactions get 10,000 milliseconds of CPU time.",
+   "source": "articles/platform-architecture/apex-cpu-time-limit.md",
+   "evidence": "It allows 10,000 milliseconds for a synchronous transaction"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/apex-cpu-time-limit.md",
+   "id": "kt:apex-cpu-time-limit",
+   "title": "Apex CPU Time Limit",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "6e573b3217eb061b00a4fcee7782d02676a35496"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

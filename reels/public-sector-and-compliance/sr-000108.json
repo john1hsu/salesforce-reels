@@ -1,0 +1,170 @@
+{
+ "id": "sr-000108",
+ "title": "Bolt looks for the COSO checkbox",
+ "style": "humor",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants COSO switched on by Friday.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 35
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces: searching Setup for the COSO checkbox.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 65,
+     "y": 50,
+     "anim": "bob"
+    },
+    {
+     "id": "computer",
+     "x": 82
+    }
+   ],
+   "sign": "SEARCHING...",
+   "sfx": "zap"
+  },
+  {
+   "say": "There isn't one. Salesforce doesn't implement COSO as a product feature.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 82
+    }
+   ],
+   "sign": "NO CHECKBOX",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "COSO says what to cover, never which settings. Teams map their own controls.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "idle",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 80,
+     "y": 55
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "So Bolt maps all seventeen principles. Literally, onto a map.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 55,
+     "y": 45,
+     "anim": "grow"
+    }
+   ],
+   "sign": "17 PRINCIPLES",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce does not implement COSO as a product feature.",
+   "source": "articles/public-sector-and-compliance/coso-internal-control-framework.md",
+   "evidence": "Salesforce does not implement COSO as a product feature"
+  },
+  {
+   "claim": "COSO prescribes no Salesforce settings, so teams map their own org controls to its principles.",
+   "source": "articles/public-sector-and-compliance/coso-internal-control-framework.md",
+   "evidence": "prescribes no Salesforce settings, so teams map their own org controls to its principles"
+  },
+  {
+   "claim": "The 2013 COSO framework has 17 principles.",
+   "source": "articles/public-sector-and-compliance/coso-internal-control-framework.md",
+   "evidence": "The 2013 edition spread 17 principles across these five components"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/coso-internal-control-framework.md",
+   "id": "kt:coso-internal-control-framework",
+   "title": "COSO Internal Control Framework",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "860137b0a8400e2f930b91206808f192a6c41a25"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

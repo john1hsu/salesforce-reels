@@ -1,0 +1,148 @@
+{
+ "id": "sr-000109",
+ "title": "One address, nine parking spaces",
+ "style": "fact",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Ada adds a custom address field to the Warehouse object.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 50,
+     "anim": "bob"
+    },
+    {
+     "id": "box",
+     "x": 82
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The counter drops by nine. Each one eats nine custom field allocations.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 65,
+     "anim": "shake"
+    }
+   ],
+   "sign": "COST: 9 FIELDS",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex wants three more. That's twenty-seven.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true,
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "sign": "3 x 9 = 27",
+   "sfx": "boing"
+  },
+  {
+   "say": "Also, the switch that enables them can't be turned off.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 62,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "NO UNDO",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada sips her coffee. Dex gets one.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "anim": "sulk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 45,
+     "y": 55
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Each custom address field consumes nine custom field allocations on its object.",
+   "source": "articles/data-model/custom-address-fields.md",
+   "evidence": "each custom address field consumes nine custom field allocations on its object"
+  },
+  {
+   "claim": "The custom address fields setting can't be disabled once turned on.",
+   "source": "articles/data-model/custom-address-fields.md",
+   "evidence": "The setting can't be disabled"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/custom-address-fields.md",
+   "id": "kt:custom-address-fields",
+   "title": "Custom Address Fields",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "9eb4b6a809473e1757b360664567c6f17861602a"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

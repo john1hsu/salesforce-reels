@@ -1,0 +1,163 @@
+{
+ "id": "sr-000104",
+ "title": "Penny's quick one gets a plan first",
+ "style": "story",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "penny",
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny has a quick one. Dex hands it to Agentforce Vibes.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "In Plan mode, Bolt reviews the metadata and maps the dependencies first.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 65,
+     "y": 50,
+     "anim": "bob"
+    },
+    {
+     "id": "database",
+     "x": 80
+    }
+   ],
+   "sign": "PLAN MODE",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt announces: I will now change zero files.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 75,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FILES CHANGED: 0",
+   "sfx": "zap"
+  },
+  {
+   "say": "Nothing changes until Dex approves the plan.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "..."
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "anim": "none"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "For once, quick gets read before it reaches production.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 55,
+     "anim": "cheer"
+    },
+    {
+     "id": "bolt",
+     "x": 80,
+     "anim": "jump",
+     "flip": true
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Plan mode, Agentforce Vibes reviews metadata and maps dependencies before acting.",
+   "source": "articles/devops-and-alm/agentforce-vibes.md",
+   "evidence": "The agent reviews metadata and maps dependencies first"
+  },
+  {
+   "claim": "In Plan mode, no file changes until the developer approves the plan.",
+   "source": "articles/devops-and-alm/agentforce-vibes.md",
+   "evidence": "no file changes until the developer approves the plan"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/agentforce-vibes.md",
+   "id": "kt:agentforce-vibes",
+   "title": "Agentforce Vibes",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "c919ad5ae9ddfcc152aa16f6badf7713d85ebeb6"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

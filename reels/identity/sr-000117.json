@@ -1,0 +1,152 @@
+{
+ "id": "sr-000117",
+ "title": "Two hundred sites, or one hundred",
+ "style": "fact",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants every brand site on one custom domain.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Good news: a domain can serve up to two hundred sites.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "sign": "MAX: 200 SITES",
+   "sfx": "coin"
+  },
+  {
+   "say": "But each Experience Cloud site counts as two.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "1 SITE = 2",
+   "sfx": "boing"
+  },
+  {
+   "say": "So a domain serving only Experience Cloud sites tops out at one hundred.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sign": "EXP CLOUD: 100",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie shrugs. It depends, times two.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "idle",
+     "emote": "...",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 90
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A custom domain can serve up to 200 sites.",
+   "source": "articles/identity/custom-domains.md",
+   "evidence": "The documented ceilings are 200 sites per domain"
+  },
+  {
+   "claim": "An Experience Cloud site counts as two sites against the domain limit.",
+   "source": "articles/identity/custom-domains.md",
+   "evidence": "an Experience Cloud site counts as two sites"
+  },
+  {
+   "claim": "A domain serving only Experience Cloud sites tops out at 100.",
+   "source": "articles/identity/custom-domains.md",
+   "evidence": "a domain serving only Experience Cloud sites tops out at 100"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/custom-domains.md",
+   "id": "kt:custom-domains",
+   "title": "Custom Domains",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "f44fa4bcdc7d61de7784306194d00b032ca6cc05"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

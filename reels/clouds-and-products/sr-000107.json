@@ -1,0 +1,165 @@
+{
+ "id": "sr-000107",
+ "title": "Commerce Cloud is two islands",
+ "style": "fact",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny assumes Commerce Cloud is one product with one codebase.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie draws two islands on the whiteboard.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45,
+     "anim": "drop"
+    }
+   ],
+   "sign": "NOT ONE CODEBASE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "B2C Commerce runs on its own platform, with its own APIs.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 20
+    },
+    {
+     "id": "server",
+     "x": 38
+    }
+   ],
+   "sign": "B2C: OWN PLATFORM",
+   "sfx": "zap"
+  },
+  {
+   "say": "B2B Commerce lives on the Lightning Platform, beside the CRM data.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 85
+    },
+    {
+     "id": "database",
+     "x": 65
+    }
+   ],
+   "sign": "B2B: LIGHTNING",
+   "sfx": "coin"
+  },
+  {
+   "say": "So pick the platform before the features.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Commerce Cloud is not one codebase.",
+   "source": "articles/clouds-and-products/commerce-cloud.md",
+   "evidence": "most important architectural fact about Commerce Cloud: it is not one codebase"
+  },
+  {
+   "claim": "B2C Commerce runs on its own platform with its own APIs.",
+   "source": "articles/clouds-and-products/commerce-cloud.md",
+   "evidence": "B2C Commerce runs on its own platform with its own APIs"
+  },
+  {
+   "claim": "B2B Commerce runs on the Salesforce Lightning Platform alongside CRM data.",
+   "source": "articles/clouds-and-products/commerce-cloud.md",
+   "evidence": "B2B Commerce runs on the Salesforce Lightning Platform alongside CRM data"
+  },
+  {
+   "claim": "Choose the Commerce platform before the features.",
+   "source": "articles/clouds-and-products/commerce-cloud.md",
+   "evidence": "Pick the platform before the features"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/commerce-cloud.md",
+   "id": "kt:commerce-cloud",
+   "title": "Commerce Cloud",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "80e8816b5cc907d989144f28f7f4010f2b0cc735"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

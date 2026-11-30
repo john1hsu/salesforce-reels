@@ -1,0 +1,159 @@
+{
+ "id": "sr-000120",
+ "title": "The jar labelled sugar",
+ "style": "humor",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "ada",
+  "penny",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Ada labels the Description field Public. Very tidy.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 65
+    }
+   ],
+   "sign": "PUBLIC",
+   "sfx": "blip"
+  },
+  {
+   "say": "Meanwhile, users have been typing card numbers into it.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "anim": "talk",
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 45,
+     "y": 45,
+     "anim": "drop"
+    },
+    {
+     "id": "chest",
+     "x": 30
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Classification describes the field, not what's inside it. It won't notice.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 65,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Finding them is the job of Shield's Data Detect.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 60,
+     "y": 45,
+     "anim": "bob"
+    },
+    {
+     "id": "shield",
+     "x": 80
+    }
+   ],
+   "sign": "DATA DETECT",
+   "sfx": "zap"
+  },
+  {
+   "say": "Like a jar labelled sugar. Nobody tasted it.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle",
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "anim": "sulk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 55
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Data classification on the core platform describes the field, not its contents.",
+   "source": "articles/public-sector-and-compliance/data-classification.md",
+   "evidence": "Classification on the core platform describes the field, not its contents"
+  },
+  {
+   "claim": "Classification will not notice a Description field that users filled with card numbers.",
+   "source": "articles/public-sector-and-compliance/data-classification.md",
+   "evidence": "It will not notice a Description field that users have filled with card numbers"
+  },
+  {
+   "claim": "Finding sensitive values in actual data is the job of Shield's Data Detect.",
+   "source": "articles/public-sector-and-compliance/data-classification.md",
+   "evidence": "finding sensitive values in actual data is the job of Shield's Data Detect"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/data-classification.md",
+   "id": "kt:data-classification",
+   "title": "Data Classification",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "fc3d91080bf233d51f4cce74420d1b77b732f3b9"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

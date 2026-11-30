@@ -1,0 +1,168 @@
+{
+ "id": "sr-000116",
+ "title": "The script hiding in our own data",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "myth": "Data already inside the org is safe to render without encoding.",
+ "beats": [
+  {
+   "say": "Dex figures org data is safe to show. It's ours!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 65
+    }
+   ],
+   "sign": "MYTH: INSIDE=SAFE",
+   "sfx": "blip"
+  },
+  {
+   "say": "A low-privilege user hides a script in a record field.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 60,
+     "y": 55,
+     "anim": "bob"
+    },
+    {
+     "id": "scroll",
+     "x": 78
+    }
+   ],
+   "fx": "dark",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada opens the record. The script runs with her session.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "shake",
+     "emote": "!",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 40,
+     "anim": "spin"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Org data isn't trustworthy. Encode the output.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 48,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "sfx": "zap"
+  },
+  {
+   "say": "Now the script shows up as plain text. Ada sips, unbothered.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 80,
+     "y": 55
+    },
+    {
+     "id": "scroll",
+     "x": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce warns that data already inside the org is not trustworthy.",
+   "source": "articles/security-and-sharing/cross-site-scripting.md",
+   "evidence": "data already inside the org is not trustworthy"
+  },
+  {
+   "claim": "A low-privilege user can plant script that runs when an administrator views the record.",
+   "source": "articles/security-and-sharing/cross-site-scripting.md",
+   "evidence": "a low-privilege user can plant script that runs when an administrator views the record"
+  },
+  {
+   "claim": "An XSS script executes with the victim's session.",
+   "source": "articles/security-and-sharing/cross-site-scripting.md",
+   "evidence": "that script executes with the victim's session"
+  },
+  {
+   "claim": "The primary defence against XSS is context-aware output encoding.",
+   "source": "articles/security-and-sharing/cross-site-scripting.md",
+   "evidence": "The primary control is context-aware output encoding"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/cross-site-scripting.md",
+   "id": "kt:cross-site-scripting",
+   "title": "Cross-Site Scripting",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "236eae567cdecfb9158d356e4e12b322dcbc78ca"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

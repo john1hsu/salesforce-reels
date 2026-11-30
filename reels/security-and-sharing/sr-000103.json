@@ -1,0 +1,157 @@
+{
+ "id": "sr-000103",
+ "title": "The guest list behind an Allow All door",
+ "style": "story",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "ada",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Ada writes a careful guest list for her Data 360 party.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "anim": "bob"
+    },
+    {
+     "id": "door",
+     "x": 88
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Then Penny strolls in anyway. The door sign reads Allow All.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "anim": "enter-right",
+     "emote": "heart",
+     "flip": true
+    },
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 88
+    }
+   ],
+   "sign": "ALLOW ALL",
+   "sfx": "boing"
+  },
+  {
+   "say": "Orgs start with it switched on. While it's active, allow rules do nothing.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 60,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Only deny policies bite.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 65,
+     "anim": "drop"
+    }
+   ],
+   "sign": "DENY WINS",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada sips her coffee and books a maintenance window.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "anim": "spin",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 52,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Data 360 orgs start with a preactivated Allow All policy.",
+   "source": "articles/security-and-sharing/attribute-based-access-control.md",
+   "evidence": "Orgs start with a preactivated Allow All policy"
+  },
+  {
+   "claim": "While Allow All is active, granular allow policies have no effect and only deny policies bite.",
+   "source": "articles/security-and-sharing/attribute-based-access-control.md",
+   "evidence": "granular allow policies have no effect and only deny policies bite"
+  },
+  {
+   "claim": "Allow All is swapped out in a planned maintenance window.",
+   "source": "articles/security-and-sharing/attribute-based-access-control.md",
+   "evidence": "swapping Allow All out in a planned maintenance window"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/attribute-based-access-control.md",
+   "id": "kt:attribute-based-access-control",
+   "title": "Attribute-Based Access Control",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "3a6624fabcdf097127e8a42d84cd82e036928191"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

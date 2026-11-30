@@ -1,0 +1,154 @@
+{
+ "id": "sr-000114",
+ "title": "The object that arrived without its fields",
+ "style": "fact",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex adds a custom object to a change set. Just the object.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "He uploads it. Production deploys it. Success!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Penny opens it. Empty. No fields at all.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 65,
+     "anim": "idle",
+     "emote": "?",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 40,
+     "anim": "shake"
+    }
+   ],
+   "sign": "EMPTY OBJECT",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "A custom object sent without its fields deploys as an empty object.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 85,
+     "y": 55
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Uploaded sets can't be edited. Dex clones it, sheepishly.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 55
+    },
+    {
+     "id": "box",
+     "x": 72
+    }
+   ],
+   "sign": "CLONE IT",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Adding a custom object to a change set without its fields deploys an empty object.",
+   "source": "articles/devops-and-alm/change-sets.md",
+   "evidence": "Adding a custom object without its fields deploys an empty object"
+  },
+  {
+   "claim": "An uploaded change set cannot be edited.",
+   "source": "articles/devops-and-alm/change-sets.md",
+   "evidence": "An uploaded change set cannot be edited"
+  },
+  {
+   "claim": "To fix a missing dependency, clone the change set, add the component and upload again.",
+   "source": "articles/devops-and-alm/change-sets.md",
+   "evidence": "clone it, add the component and upload again"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/change-sets.md",
+   "id": "kt:change-sets",
+   "title": "Change Sets",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "79eeef2b83eb7542dec236620b29811d0e5b86db"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

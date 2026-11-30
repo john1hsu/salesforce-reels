@@ -1,0 +1,151 @@
+{
+ "id": "sr-000118",
+ "title": "Production starts at zero",
+ "style": "fact",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dex's new React storefront is ready for Managed Runtime.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 68,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Up to one hundred environments per organization. Plenty!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 60
+    },
+    {
+     "id": "server",
+     "x": 78
+    }
+   ],
+   "sign": "ENVS: 100",
+   "sfx": "coin"
+  },
+  {
+   "say": "He clicks to create production. Whistle.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "The production environment allowance starts at zero, until Support raises it.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "sign": "PROD: 0",
+   "sfx": "zap"
+  },
+  {
+   "say": "Gus points at the phone. Dex calls Support.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 50,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Composable Storefront uses PWA Kit, an open-source React framework.",
+   "source": "articles/clouds-and-products/composable-storefront.md",
+   "evidence": "an open-source React framework for building the storefront"
+  },
+  {
+   "claim": "A Managed Runtime organization can have at most 100 environments.",
+   "source": "articles/clouds-and-products/composable-storefront.md",
+   "evidence": "An organization can have at most 100 environments"
+  },
+  {
+   "claim": "An organization's production-environment allowance is 0 until Support raises it.",
+   "source": "articles/clouds-and-products/composable-storefront.md",
+   "evidence": "its production-environment allowance is 0 until Support raises it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/composable-storefront.md",
+   "id": "kt:composable-storefront",
+   "title": "Composable Storefront",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "119d91f5a5ec4f89ebc88941bfc81713f73803e8"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

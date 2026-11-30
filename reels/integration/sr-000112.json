@@ -1,0 +1,147 @@
+{
+ "id": "sr-000112",
+ "title": "Three airlines, one network",
+ "style": "story",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny runs an airport. Three airlines keep flight data in three different places.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "talk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 55
+    },
+    {
+     "id": "database",
+     "x": 72
+    },
+    {
+     "id": "cloud",
+     "x": 88,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie wraps each airline in its own reusable API.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 65,
+     "anim": "drop"
+    }
+   ],
+   "sign": "API x 3",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The flight status screen uses all three. So can the next project.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "MuleSoft calls it an application network. Every new API becomes an asset.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 30,
+     "y": 45,
+     "anim": "spin"
+    },
+    {
+     "id": "coin",
+     "x": 45,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "APP NETWORK",
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An application network is applications, data and devices connected with reusable APIs.",
+   "source": "articles/integration/application-network.md",
+   "evidence": "a network of applications, data and devices connected with reusable APIs"
+  },
+  {
+   "claim": "In the airport example, the standardized APIs remain available for later uses.",
+   "source": "articles/integration/application-network.md",
+   "evidence": "the same APIs remain available for later uses"
+  },
+  {
+   "claim": "Every API added to an application network becomes a reusable asset.",
+   "source": "articles/integration/application-network.md",
+   "evidence": "every API added becomes a reusable asset"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/application-network.md",
+   "id": "kt:application-network",
+   "title": "Application Network",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "d30dec26341284428c238e9e176622246b477be7"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

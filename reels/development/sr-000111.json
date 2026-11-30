@@ -1,0 +1,154 @@
+{
+ "id": "sr-000111",
+ "title": "The log that tore out page one",
+ "style": "humor",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex cranks every log category to FINEST. Maximum detail!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 50,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FINEST",
+   "sfx": "powerup"
+  },
+  {
+   "say": "The log balloons. Each log is capped at twenty megabytes.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 45,
+     "scale": 5,
+     "anim": "shake"
+    }
+   ],
+   "sign": "MAX: 20 MB",
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "At the cap, two hundred kilobytes get dropped, usually the oldest lines.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 40,
+     "anim": "fly-right"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 85
+    }
+   ],
+   "sign": "-200 KB",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Including the first error. The one Dex needed.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 65,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada turns the levels down. Page one survives.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Each Salesforce debug log is capped at 20 MB.",
+   "source": "articles/development/apex-logging-and-debug-logs.md",
+   "evidence": "Each log is capped at 20 MB"
+  },
+  {
+   "claim": "At the cap, Salesforce drops 200 KB, usually the oldest lines, so early events can vanish.",
+   "source": "articles/development/apex-logging-and-debug-logs.md",
+   "evidence": "Salesforce drops 200 KB, usually the oldest lines, so early events can vanish"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-logging-and-debug-logs.md",
+   "id": "kt:apex-logging-and-debug-logs",
+   "title": "Apex Logging and Debug Logs",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "10e741075d88dade0e2abcf476fa22a1b1b9d601"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

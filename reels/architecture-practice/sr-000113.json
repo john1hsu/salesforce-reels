@@ -1,0 +1,164 @@
+{
+ "id": "sr-000113",
+ "title": "Everyone logged in, so it worked",
+ "style": "myth",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "High login rates prove a Salesforce programme delivered its business value.",
+ "beats": [
+  {
+   "say": "Penny throws a party. Everyone logs in every day, so the project paid off!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: LOGINS=VALUE",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie produces a whiteboard. Logins show adoption.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Not revenue. Not productivity. Not cash flow.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 40,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Measure outcomes against a baseline you set before work starts.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "The party continues. Now with a baseline.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "spin"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "cheer",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Login rates show adoption, not revenue, productivity or cash flow.",
+   "source": "articles/architecture-practice/benefits-realization.md",
+   "evidence": "Login rates show adoption, not revenue, productivity or cash flow"
+  },
+  {
+   "claim": "Use should not be confused with value.",
+   "source": "articles/architecture-practice/benefits-realization.md",
+   "evidence": "Don't confuse use with value"
+  },
+  {
+   "claim": "Before work starts, each success metric gets a baseline.",
+   "source": "articles/architecture-practice/benefits-realization.md",
+   "evidence": "Before work starts, each metric gets a baseline"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/benefits-realization.md",
+   "id": "kt:benefits-realization",
+   "title": "Benefits Realization",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "cb3cc628a7622e5bfc704dca4a4bcf6943c2b5a9"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}

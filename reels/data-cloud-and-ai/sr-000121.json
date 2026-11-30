@@ -1,0 +1,152 @@
+{
+ "id": "sr-000121",
+ "title": "Nobody turned on the tracing",
+ "style": "fact",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "penny",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt has been live a week. What has it been doing?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada opens the session traces. Nothing there.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 65
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Collection isn't automatic. An admin must turn on Session Tracing.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 65,
+     "y": 50,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TRACING: OFF",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada flips it on. Every turn gets logged in Data 360.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 65,
+     "anim": "pulse"
+    },
+    {
+     "id": "server",
+     "x": 85
+    }
+   ],
+   "sign": "TRACING: ON",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt announces it is being watched. It waves.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 60,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "ada",
+     "x": 25,
+     "anim": "idle"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Agentforce observability data collection is not automatic.",
+   "source": "articles/data-cloud-and-ai/agentforce-observability.md",
+   "evidence": "Collection is not automatic"
+  },
+  {
+   "claim": "An admin turns on Agentforce Session Tracing to collect session data.",
+   "source": "articles/data-cloud-and-ai/agentforce-observability.md",
+   "evidence": "An admin turns on Agentforce Session Tracing"
+  },
+  {
+   "claim": "Session tracing logs each session down to a single conversation turn.",
+   "source": "articles/data-cloud-and-ai/agentforce-observability.md",
+   "evidence": "logs each session down to a single conversation turn"
+  },
+  {
+   "claim": "Sessions, interactions and steps are stored in Data 360.",
+   "source": "articles/data-cloud-and-ai/agentforce-observability.md",
+   "evidence": "Sessions, interactions and steps are stored in Data 360"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-observability.md",
+   "id": "kt:agentforce-observability",
+   "title": "Agentforce Observability",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "14a509bb1e6e3b9155ff3495925974b77e5f5799"
+  }
+ ],
+ "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "verified_release": "Winter '27",
+ "created": "2026-11-30",
+ "status": "active"
+}
