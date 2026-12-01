@@ -1,0 +1,173 @@
+{
+ "id": "sr-000123",
+ "title": "Sticky note logs, stone tablet summaries",
+ "style": "fact",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "bolt",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Bolt pulls App Analytics. Usage logs record every user interaction with the package.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70,
+     "scale": 4
+    },
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 40,
+     "scale": 3,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces: logs stay downloadable for forty-five days.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 72,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "LOGS: 45 DAYS",
+   "sfx": "zap"
+  },
+  {
+   "say": "The monthly summary sticks around for ten years.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70,
+     "scale": 5,
+     "anim": "grow"
+    }
+   ],
+   "sign": "SUMMARY: 10 YRS",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Summaries skip sandbox and trial orgs. For trials, use logs or snapshots.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "?"
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 45,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TRIALS: LOGS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt labels them: sticky note, stone tablet.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 22,
+     "y": 50,
+     "scale": 3,
+     "anim": "bob"
+    },
+    {
+     "id": "chest",
+     "x": 80,
+     "scale": 4
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Package usage logs record every user interaction with a packaged component.",
+   "source": "articles/devops-and-alm/agentexchange-app-analytics.md",
+   "evidence": "Every user interaction with a packaged component"
+  },
+  {
+   "claim": "Package usage logs are downloadable for 45 days.",
+   "source": "articles/devops-and-alm/agentexchange-app-analytics.md",
+   "evidence": "Production, sandbox, trial (not scratch) | Daily | 45 days"
+  },
+  {
+   "claim": "Package usage summaries roll activity up by calendar month and are downloadable for 10 years.",
+   "source": "articles/devops-and-alm/agentexchange-app-analytics.md",
+   "evidence": "same activity rolled up by calendar month | Production only | Monthly | 10 years"
+  },
+  {
+   "claim": "Summaries exclude sandbox and trial activity, so presales questions about trials need logs or snapshots.",
+   "source": "articles/devops-and-alm/agentexchange-app-analytics.md",
+   "evidence": "Because summaries exclude sandbox and trial activity, presales questions about trials need logs or snapshots"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/agentexchange-app-analytics.md",
+   "id": "kt:agentexchange-app-analytics",
+   "title": "AgentExchange App Analytics",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "4ff2a1bc9d1e3014ef5557cd81136fc9c5f9ca32"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

@@ -1,0 +1,166 @@
+{
+ "id": "sr-000128",
+ "title": "Production won't take code into the active version",
+ "style": "myth",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "myth": "In B2C Commerce you can upload code straight into production's active code version.",
+ "beats": [
+  {
+   "say": "Dex wants to upload straight into production's active code version.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 72,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "sign": "MYTH: HOT UPLOAD",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Production refuses. No uploads into the active version.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 72,
+     "scale": 4
+    },
+    {
+     "id": "lock",
+     "x": 72,
+     "y": 35,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Upload to an inactive version, then activate it in Business Manager.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 50,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 78,
+     "scale": 3
+    }
+   ],
+   "sign": "INACTIVE FIRST",
+   "sfx": "blip"
+  },
+  {
+   "say": "Pruning never removes the previously active version, so rollback stays possible.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "ROLLBACK READY",
+   "sfx": "coin"
+  },
+  {
+   "say": "A launch with a parachute.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 78,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 52,
+     "scale": 4,
+     "anim": "rise"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "B2C Commerce production refuses uploads into the active code version, so you upload to an inactive version and activate it.",
+   "source": "articles/clouds-and-products/business-manager.md",
+   "evidence": "Production refuses uploads into the active code version, so you upload to an inactive version"
+  },
+  {
+   "claim": "Old code versions are pruned automatically, but never the active or previously active version.",
+   "source": "articles/clouds-and-products/business-manager.md",
+   "evidence": "the oldest are pruned automatically, but never the active or previously active version"
+  },
+  {
+   "claim": "Rollback only works while the previously active version still exists.",
+   "source": "articles/clouds-and-products/business-manager.md",
+   "evidence": "Rollback only works while the previously active version still exists"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/business-manager.md",
+   "id": "kt:business-manager",
+   "title": "Business Manager",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "ec156f714538ea471c58f813a69926df6037d427"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

@@ -1,0 +1,167 @@
+{
+ "id": "sr-000138",
+ "title": "Five, three, four: the cloud by the book",
+ "style": "fact",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "What makes something cloud? Archie, naturally, has a citation.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 28,
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 50,
+     "y": 30,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A NIST publication from September twenty eleven defines it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 42,
+     "scale": 4,
+     "anim": "rise"
+    }
+   ],
+   "sign": "NIST SP 800-145",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Five essential characteristics, three service models, four deployment models.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 65,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "5 / 3 / 4",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Like on-demand self-service: you grab capacity without needing a human.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 72,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sign": "SELF-SERVICE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Bolt phones the provider anyway. Nobody needs to answer.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "talk",
+     "emote": "zzz"
+    },
+    {
+     "id": "archie",
+     "x": 78,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 20,
+     "y": 45,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The reference definition of cloud computing is NIST Special Publication 800-145, published in September 2011.",
+   "source": "articles/platform-architecture/cloud-computing.md",
+   "evidence": "The reference definition comes from NIST Special Publication 800-145"
+  },
+  {
+   "claim": "NIST SP 800-145 was published in September 2011.",
+   "source": "articles/platform-architecture/cloud-computing.md",
+   "evidence": "and published in September 2011"
+  },
+  {
+   "claim": "The model is composed of five essential characteristics, three service models and four deployment models.",
+   "source": "articles/platform-architecture/cloud-computing.md",
+   "evidence": "composed of five essential characteristics, three service models and four deployment models"
+  },
+  {
+   "claim": "On-demand self-service means consumers provision capacity themselves, without a human at the provider.",
+   "source": "articles/platform-architecture/cloud-computing.md",
+   "evidence": "consumers provision capacity themselves, without a human at the provider"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/cloud-computing.md",
+   "id": "kt:cloud-computing",
+   "title": "Cloud Computing",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "c757fdb28ca4f5efa57f2c5907ab1131fcd45927"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

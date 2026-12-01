@@ -1,0 +1,163 @@
+{
+ "id": "sr-000139",
+ "title": "Not every contact is a subscriber",
+ "style": "myth",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "myth": "In Marketing Cloud, every contact is a subscriber.",
+ "beats": [
+  {
+   "say": "Penny counts her Marketing Cloud contacts and calls them all subscribers.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "y": 40,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: ALL SUBS",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Ada sips. Not quite.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A subscriber is a contact who opted in to a channel.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 40,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "So every subscriber is a contact, but not every contact is a subscriber.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 42,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "OPT-IN = SUB",
+   "sfx": "coin"
+  },
+  {
+   "say": "Waving at someone isn't an invitation to email them.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 55,
+     "y": 35,
+     "scale": 2,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Contact Builder, a subscriber is a contact who has opted in to a particular channel.",
+   "source": "articles/clouds-and-products/contact-builder.md",
+   "evidence": "A **subscriber** is a contact who has opted in to a particular channel"
+  },
+  {
+   "claim": "Every subscriber is a contact, but not every contact is a subscriber.",
+   "source": "articles/clouds-and-products/contact-builder.md",
+   "evidence": "every subscriber is a contact but not every contact is a subscriber"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/contact-builder.md",
+   "id": "kt:contact-builder",
+   "title": "Contact Builder",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "5ad58c6b19c9a1c88743e53ca42b7014823bb07c"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

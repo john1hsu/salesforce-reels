@@ -1,0 +1,177 @@
+{
+ "id": "sr-000125",
+ "title": "ApexMocks is not a magic wand",
+ "style": "myth",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "ApexMocks can fake anything in Apex, even static methods and triggers.",
+ "beats": [
+  {
+   "say": "Dex finds ApexMocks. I can fake anything now, even static methods!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 72,
+     "scale": 4,
+     "anim": "spin"
+    }
+   ],
+   "sign": "MYTH: FAKE ALL",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie raises one finger. It depends.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "It rides the Stub API, which can't mock static methods, private methods, or triggers.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 40,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "And the class under test must receive its collaborators, not build them.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 45,
+     "scale": 3,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "INJECT IT",
+   "sfx": "blip"
+  },
+  {
+   "say": "No injection, no trick.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "sulk"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 55,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "ApexMocks depends on the Apex Stub API.",
+   "source": "articles/development/apex-mocks.md",
+   "evidence": "it **depends on** the **Apex Stub API**"
+  },
+  {
+   "claim": "The Stub API cannot mock static methods, private methods, properties, triggers and several other types.",
+   "source": "articles/development/apex-mocks.md",
+   "evidence": "The Stub API cannot mock static methods (including future methods), private methods, properties, triggers"
+  },
+  {
+   "claim": "ApexMocks assumes dependency injection: the class under test must receive its collaborators.",
+   "source": "articles/development/apex-mocks.md",
+   "evidence": "the class under test must receive its collaborators, for example as constructor arguments"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-mocks.md",
+   "id": "kt:apex-mocks",
+   "title": "ApexMocks",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "02ea959fb3578ea8ba2f94efd4064621b38bfa4e"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

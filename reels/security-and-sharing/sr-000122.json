@@ -1,0 +1,180 @@
+{
+ "id": "sr-000122",
+ "title": "Which model is guarding the door?",
+ "style": "story",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny can't see a record. A quick one, she says.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70,
+     "scale": 5
+    },
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 50,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's whiteboard says Salesforce mixes access models.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "HYBRID",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Permission sets act like role based access: rights bundled for a job.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55,
+     "scale": 4
+    },
+    {
+     "id": "key",
+     "x": 75,
+     "y": 45,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ROLE-BASED",
+   "sfx": "blip"
+  },
+  {
+   "say": "Manual sharing is discretionary. The owner decides.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 42,
+     "scale": 4,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "OWNER DECIDES",
+   "sfx": "coin"
+  },
+  {
+   "say": "Before fixing the door, ask which model built it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod",
+     "emote": "star"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 55,
+     "scale": 5
+    }
+   ],
+   "sign": "NAME THE MODEL",
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce is a hybrid of access control models.",
+   "source": "articles/security-and-sharing/access-control-models.md",
+   "evidence": "the practical lesson for architects is that Salesforce is a hybrid"
+  },
+  {
+   "claim": "Profiles, permission sets and permission set groups behave like role-based access control: a bundle of rights attached to a job function.",
+   "source": "articles/security-and-sharing/access-control-models.md",
+   "evidence": "which behave like RBAC: a bundle of rights attached to a job function"
+  },
+  {
+   "claim": "Manual sharing, where a record owner shares an individual record, is a discretionary control.",
+   "source": "articles/security-and-sharing/access-control-models.md",
+   "evidence": "Manual sharing, in which a record owner shares an individual record, is a discretionary control"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/access-control-models.md",
+   "id": "kt:access-control-models",
+   "title": "Access Control Models",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "411a6fea8305687d7293b27398e0b23d4283ef95"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

@@ -1,0 +1,170 @@
+{
+ "id": "sr-000133",
+ "title": "One partner per dance",
+ "style": "fact",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Dex puts Bolt inside his mobile app with the Agentforce Mobile SDK.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 40,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt chats by text or voice and can even create records.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 75,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Then Dex adds a service agent too.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 40,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "One app, two agents? Each needs its own client.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "spin"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 65,
+     "y": 45,
+     "scale": 3,
+     "anim": "spin"
+    },
+    {
+     "id": "gear",
+     "x": 82,
+     "y": 45,
+     "scale": 3,
+     "anim": "spin"
+    }
+   ],
+   "sign": "1 AGENT : 1 CLIENT",
+   "fx": "sparkle",
+   "sfx": "zap"
+  },
+  {
+   "say": "Bolt announces: one partner per dance.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "spin",
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 20,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With the Agentforce Mobile SDK, users talk to the agent by text or voice and it can take Salesforce actions such as creating records.",
+   "source": "articles/data-cloud-and-ai/agentforce-mobile-sdk.md",
+   "evidence": "in text or voice and have it take Salesforce actions such as creating records"
+  },
+  {
+   "claim": "An app that talks to both an employee agent and a service agent needs a separate client for each.",
+   "source": "articles/data-cloud-and-ai/agentforce-mobile-sdk.md",
+   "evidence": "an employee agent and a service agent needs a separate client for each"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-mobile-sdk.md",
+   "id": "kt:agentforce-mobile-sdk",
+   "title": "Agentforce Mobile SDK",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "70c6a4ebc68c67b70912f52a756830260f37ba90"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

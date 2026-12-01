@@ -1,0 +1,168 @@
+{
+ "id": "sr-000131",
+ "title": "Residency is an address, not a locked door",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "With data residency on Hyperforce, no customer data ever leaves the country.",
+ "beats": [
+  {
+   "say": "Penny picks a Hyperforce country. Great, she says, now nothing ever leaves!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 72,
+     "scale": 4
+    },
+    {
+     "id": "shield",
+     "x": 72,
+     "y": 35,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: ALL STAYS",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie: it depends.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Hyperforce generally stores customer data in the org's country.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "AT REST: HOME",
+   "sfx": "blip"
+  },
+  {
+   "say": "But some may be stored or accessed abroad, for support and to run services.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 35,
+     "scale": 3,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Residency is a home address, not a locked door.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 52,
+     "scale": 4
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Under Hyperforce, customer data is generally stored in the country where the org is located.",
+   "source": "articles/public-sector-and-compliance/data-residency.md",
+   "evidence": "customer data is generally stored in the country where the org is located"
+  },
+  {
+   "claim": "Even on Hyperforce, some customer data may be stored or accessed outside the country for support and to run the services.",
+   "source": "articles/public-sector-and-compliance/data-residency.md",
+   "evidence": "some customer data may be stored or accessed outside the country for support"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/data-residency.md",
+   "id": "kt:data-residency",
+   "title": "Data Residency",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "6f5b6bd27b20b7f7bccb8dc333d2c003dce3132e"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

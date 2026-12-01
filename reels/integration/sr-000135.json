@@ -1,0 +1,179 @@
+{
+ "id": "sr-000135",
+ "title": "Too many cooks on one parent record",
+ "style": "story",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex bulk-loads contacts with Bulk API one point oh, in default parallel mode.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 62,
+     "scale": 3,
+     "anim": "fly-right"
+    },
+    {
+     "id": "box",
+     "x": 80,
+     "scale": 3,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "PARALLEL",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Batches hit the same parent account at once.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 62,
+     "scale": 4,
+     "anim": "shake"
+    },
+    {
+     "id": "box",
+     "x": 45,
+     "y": 50,
+     "scale": 2,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "They fight for its lock, and Dex must resubmit the failures.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 65,
+     "y": 42,
+     "scale": 3,
+     "anim": "shake"
+    },
+    {
+     "id": "flame",
+     "x": 65,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "LOCK CONTENTION",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada flips it to serial: one batch at a time.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "scale": 2
+    }
+   ],
+   "sign": "SERIAL",
+   "sfx": "blip"
+  },
+  {
+   "say": "Slower, but no more fights.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 52,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Bulk API 1.0 concurrencyMode is Parallel by default.",
+   "source": "articles/integration/bulk-api-1.md",
+   "evidence": "**concurrencyMode:** `Parallel` by default"
+  },
+  {
+   "claim": "Concurrent batches touching the same parent record compete for its lock, and the client must resubmit failed records.",
+   "source": "articles/integration/bulk-api-1.md",
+   "evidence": "compete for its lock, and the failed records must be resubmitted by the client"
+  },
+  {
+   "claim": "Serial mode processes one batch at a time to avoid lock contention, trading contention for throughput.",
+   "source": "articles/integration/bulk-api-1.md",
+   "evidence": "`Serial` processes one batch at a time to avoid lock contention"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/bulk-api-1.md",
+   "id": "kt:bulk-api-1",
+   "title": "Bulk API 1.0",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "d7bb7537c0bf1fcd0b63f7fe730e7abae223558e"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

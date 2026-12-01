@@ -1,0 +1,173 @@
+{
+ "id": "sr-000140",
+ "title": "Loading is looking, clicking is doing",
+ "style": "story",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's page deletes a record the moment it loads. Handy!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70,
+     "scale": 3
+    },
+    {
+     "id": "recycle-bin",
+     "x": 85,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Page-load code skips the anti-CSRF token check.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 68,
+     "y": 42,
+     "scale": 3,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "TOKEN: SKIPPED",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So another site can load it with any record ID. Poof.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 68,
+     "scale": 3,
+     "anim": "fly-right"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 85,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada's fix: change data only after an explicit user click.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52,
+     "y": 40,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "CLICK FIRST",
+   "sfx": "blip"
+  },
+  {
+   "say": "Loading is looking. Clicking is doing.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 52,
+     "y": 42,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "CSRF protection does not apply to state-changing logic that runs automatically while a page or component loads.",
+   "source": "articles/security-and-sharing/csrf-protection.md",
+   "evidence": "CSRF protection does not apply to state-changing logic that runs automatically while a page"
+  },
+  {
+   "claim": "In the classic exploit the token is never validated, so an attacker can supply any record id.",
+   "source": "articles/security-and-sharing/csrf-protection.md",
+   "evidence": "the token is never validated, so an attacker can supply any id"
+  },
+  {
+   "claim": "The fix is to move the state change behind an explicit user action.",
+   "source": "articles/security-and-sharing/csrf-protection.md",
+   "evidence": "move the state change behind an explicit user action"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/csrf-protection.md",
+   "id": "kt:csrf-protection",
+   "title": "CSRF Protection",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "1c911a798a7d2fb53d750673a9aea9fb63dd9bd5"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

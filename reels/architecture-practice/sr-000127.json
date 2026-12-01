@@ -1,0 +1,165 @@
+{
+ "id": "sr-000127",
+ "title": "Amazing, trust me is not a business case",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny pitches a project: it'll be amazing, trust me!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 75,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Vague benefits with no numbers get rejected first.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 72,
+     "y": 40,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sign": "NO NUMBERS?",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's whiteboard lists every assumption, like fees and cost per order.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 65,
+     "scale": 4,
+     "anim": "drop"
+    },
+    {
+     "id": "coin",
+     "x": 82,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sign": "ASSUMPTIONS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Now a skeptic can challenge one number, not the whole case.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 42,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny's new pitch: amazing, with math.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "jump",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 75,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "AMAZING + MATH",
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Generic benefits with no numbers behind them are the first thing business case reviewers reject.",
+   "source": "articles/architecture-practice/business-case.md",
+   "evidence": "Generic benefits with no numbers behind them are the first thing reviewers reject"
+  },
+  {
+   "claim": "A business case financial model is built from explicit assumptions such as transaction fees and fulfilment cost per order.",
+   "source": "articles/architecture-practice/business-case.md",
+   "evidence": "builds a financial model from explicit assumptions, such as transaction fees, fulfilment cost per order"
+  },
+  {
+   "claim": "Written assumptions let a sceptical executive challenge one number without rejecting the whole proposal.",
+   "source": "articles/architecture-practice/business-case.md",
+   "evidence": "a sceptical executive can challenge one number without rejecting the whole proposal"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/business-case.md",
+   "id": "kt:business-case",
+   "title": "Business Case",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "590af7b70db5f0433a354a46684b1bb00fecf4d0"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

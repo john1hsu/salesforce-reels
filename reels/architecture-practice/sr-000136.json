@@ -1,0 +1,163 @@
+{
+ "id": "sr-000136",
+ "title": "Your capability map is not the org chart",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny proudly unveils her capability map. It's the org chart.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 72,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie's whiteboard: a capability says what the business does, not how.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "enter-left"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "WHAT, NOT HOW",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Name capabilities after departments, and the map breaks at every reorg.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 72,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "sign": "REORG!",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "A good map outlasts the reorgs.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 42,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Departments come and go. Project Management stays.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 54,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PROJECT MGMT",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A business capability states what the business does rather than how, why or where it does it.",
+   "source": "articles/architecture-practice/capability-maps.md",
+   "evidence": "a capability states *what* the business does rather than how, why or where"
+  },
+  {
+   "claim": "Naming capabilities after departments ties the map to structures that change often.",
+   "source": "articles/architecture-practice/capability-maps.md",
+   "evidence": "Naming capabilities after departments ties the map to structures that change often"
+  },
+  {
+   "claim": "A capability map, independent of org structure, changes far less often than the organization, processes or systems.",
+   "source": "articles/architecture-practice/capability-maps.md",
+   "evidence": "it changes far less often than any of them"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/capability-maps.md",
+   "id": "kt:capability-maps",
+   "title": "Capability Maps",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "2ac8f7a9ce304cbdd2d083c85fbd0bc34e8a10cb"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

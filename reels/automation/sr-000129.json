@@ -1,0 +1,166 @@
+{
+ "id": "sr-000129",
+ "title": "Arrow functions miss the flow screen",
+ "style": "humor",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex gives his flow screen component a validate method.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 72,
+     "scale": 3
+    },
+    {
+     "id": "shield",
+     "x": 72,
+     "y": 35,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "He writes it as a sleek arrow function. So modern.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "y": 40,
+     "scale": 2,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "() =>",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The flow walks right past it. Arrow-function validate isn't recognised there.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 75,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "sign": "NOT RECOGNISED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada makes it a regular method. Now it reports valid, or an error message.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "scale": 2
+    }
+   ],
+   "sign": "isValid: false",
+   "sfx": "coin"
+  },
+  {
+   "say": "Arrows miss. Methods hit.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An @api validate() method lets a custom flow screen component check its own input.",
+   "source": "articles/automation/custom-flow-screen-components.md",
+   "evidence": "lets the component check its own input"
+  },
+  {
+   "claim": "validate must be a regular method; an arrow-function validate isn't recognised for flow screen targets.",
+   "source": "articles/automation/custom-flow-screen-components.md",
+   "evidence": "an arrow-function `validate` isn't recognised for flow screen targets"
+  },
+  {
+   "claim": "validate returns isValid true, or isValid false with an errorMessage.",
+   "source": "articles/automation/custom-flow-screen-components.md",
+   "evidence": "or `isValid: false` with an `errorMessage`"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/custom-flow-screen-components.md",
+   "id": "kt:custom-flow-screen-components",
+   "title": "Custom Flow Screen Components",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "99b8bf04a55ddbd25e2e23dccbb83331b00c1848"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

@@ -1,0 +1,165 @@
+{
+ "id": "sr-000141",
+ "title": "The tap to nowhere",
+ "style": "humor",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt sends a custom notification from Apex. No target. Exception!",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 72,
+     "y": 42,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "A target is mandatory: a record, or a page reference.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 42,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TARGET REQUIRED",
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces: I will use a dummy ID.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 72,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sign": "000000000000000AAA",
+   "sfx": "boing"
+  },
+  {
+   "say": "No more error. But tapping the notification now opens nothing.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 42,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Bolt has invented the tap to nowhere.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "float",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 75,
+     "y": 30,
+     "scale": 2,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "If neither target is set on a custom notification, Apex throws an exception.",
+   "source": "articles/automation/custom-notifications.md",
+   "evidence": "If neither target is set, Apex throws an exception"
+  },
+  {
+   "claim": "You must supply either targetId (a record) or targetPageRef (a page reference).",
+   "source": "articles/automation/custom-notifications.md",
+   "evidence": "You must supply either `targetId` (a record) or `targetPageRef`"
+  },
+  {
+   "claim": "A dummy target ID avoids the error, but then tapping the notification no longer opens anything.",
+   "source": "articles/automation/custom-notifications.md",
+   "evidence": "avoids the error, but then tapping the notification no longer opens anything"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/custom-notifications.md",
+   "id": "kt:custom-notifications",
+   "title": "Custom Notifications",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "ee71cb6f2ef7c3f3e01d421384787773511320ee"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

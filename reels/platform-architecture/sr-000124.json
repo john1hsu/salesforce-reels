@@ -1,0 +1,170 @@
+{
+ "id": "sr-000124",
+ "title": "You can't catch a heap overflow",
+ "style": "humor",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dex loads every record into one list. Synchronous Apex allows ten megabytes of heap.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sign": "HEAP: 10 MB",
+   "sfx": "blip"
+  },
+  {
+   "say": "The list grows. And grows.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 62,
+     "scale": 7,
+     "anim": "grow"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Whistle. Gus arrives. Heap limit exceeded.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 40,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sign": "LIMIT EXCEEDED",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex reaches for try catch. Gus shakes his head: this one cannot be caught.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "jump",
+     "emote": "idea"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 45,
+     "y": 45,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "sign": "UNCATCHABLE",
+   "sfx": "zap"
+  },
+  {
+   "say": "The fix isn't catching it. It's holding less.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "HOLD LESS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Total heap size allows 10 MB for synchronous transactions and 25 MB for asynchronous ones.",
+   "source": "articles/platform-architecture/apex-heap-size-limit.md",
+   "evidence": "allows 10 MB for synchronous transactions and 25 MB for asynchronous ones"
+  },
+  {
+   "claim": "Exceeding the heap limit throws a System.LimitException that code cannot catch, so the transaction fails.",
+   "source": "articles/platform-architecture/apex-heap-size-limit.md",
+   "evidence": "which code cannot catch, so the whole transaction fails"
+  },
+  {
+   "claim": "A try/catch cannot recover from a heap overrun; the fix is in how much data the code holds.",
+   "source": "articles/platform-architecture/apex-heap-size-limit.md",
+   "evidence": "the fix has to be in how much data the code holds"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/apex-heap-size-limit.md",
+   "id": "kt:apex-heap-size-limit",
+   "title": "Apex Heap Size Limit",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "7441ee0e3721658c75f236d38045c471a04d67d9"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}

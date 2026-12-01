@@ -1,0 +1,167 @@
+{
+ "id": "sr-000137",
+ "title": "License changes need their own order",
+ "style": "fact",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's partner app just sold more licenses. Quick one, she says.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 72,
+     "y": 40,
+     "scale": 3,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Bolt updates the License Management App and announces: done!",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 72,
+     "scale": 3
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Not done. Changes there don't flow into the Channel Order App.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 40,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sign": "NO SYNC",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Every license change needs its own matching order.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 30,
+     "y": 40,
+     "scale": 3,
+     "anim": "fly-left"
+    },
+    {
+     "id": "scroll",
+     "x": 45,
+     "scale": 3
+    }
+   ],
+   "sign": "1 CHANGE = 1 ORDER",
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces: filing paperwork for my paperwork.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 76,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 20,
+     "y": 45,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "License Management App changes don't flow into the Channel Order App, so every license change needs a matching order.",
+   "source": "articles/devops-and-alm/channel-order-app.md",
+   "evidence": "changes made there don't flow into COA, so every license change needs a matching order"
+  },
+  {
+   "claim": "The License Management App remains the source of truth for licenses.",
+   "source": "articles/devops-and-alm/channel-order-app.md",
+   "evidence": "The License Management App remains the source of truth for licenses"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/channel-order-app.md",
+   "id": "kt:channel-order-app",
+   "title": "Channel Order App",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "bc5368a05ec96ead9aac9b2e69083bb15fc1498b"
+  }
+ ],
+ "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "verified_release": "Winter '27",
+ "created": "2026-12-01",
+ "status": "active"
+}
