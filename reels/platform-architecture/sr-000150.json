@@ -1,0 +1,143 @@
+{
+ "id": "sr-000150",
+ "title": "Penny's quick one, ruled out in 1936",
+ "style": "humor",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's quick one: a checker that predicts how any program behaves. By Friday.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 55,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BY FRIDAY",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie produces a whiteboard and a very old date: nineteen thirty-six.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "1936",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "A paper that year showed no general procedure can decide how an arbitrary machine behaves.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 40,
+     "anim": "grow"
+    },
+    {
+     "id": "computer",
+     "x": 20
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Penny's quick one was ruled impossible ninety years before Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 55,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Computer science's theoretical starting point is usually traced to Alan Turing's 1936 paper.",
+   "source": "articles/platform-architecture/computer-science.md",
+   "evidence": "traced to Alan Turing's 1936 paper"
+  },
+  {
+   "claim": "That paper showed no general procedure can decide whether an arbitrary machine behaves in a certain way.",
+   "source": "articles/platform-architecture/computer-science.md",
+   "evidence": "no general procedure can decide whether an arbitrary machine behaves in a certain way"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/computer-science.md",
+   "id": "kt:computer-science",
+   "title": "Computer Science",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "87b4d73dcb006e66221e4b0897ee3ce8b3e3f893"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

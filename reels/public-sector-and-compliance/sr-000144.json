@@ -1,0 +1,158 @@
+{
+ "id": "sr-000144",
+ "title": "Two STAR levels, one shiny sticker",
+ "style": "fact",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Two cloud vendors, both in the STAR Registry. Same shiny star?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 22,
+     "anim": "bob"
+    },
+    {
+     "id": "trophy",
+     "x": 78,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CSA STAR",
+   "sfx": "blip"
+  },
+  {
+   "say": "Level one is a self-assessment. The provider fills in its own CAIQ questionnaire.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "anim": "bob"
+    }
+   ],
+   "sign": "LEVEL 1: SELF",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Basically grading your own homework.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 68,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "Level two adds an independent audit, like ISO twenty-seven thousand one or SOC two.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "LEVEL 2: AUDITED",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Same star. Very different homework.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "anim": "nod",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 32,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "STAR Level 1 is a self-assessment in which the provider submits its completed CAIQ.",
+   "source": "articles/public-sector-and-compliance/csa-star-and-cloud-controls-matrix.md",
+   "evidence": "Level 1 is a self-assessment: the provider submits its completed CAIQ"
+  },
+  {
+   "claim": "STAR Level 2 adds a third-party audit via ISO/IEC 27001 certification, SOC 2 attestation or C-STAR.",
+   "source": "articles/public-sector-and-compliance/csa-star-and-cloud-controls-matrix.md",
+   "evidence": "Level 2 adds a third-party audit, via ISO/IEC 27001 certification, SOC 2 attestation or C-STAR"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/csa-star-and-cloud-controls-matrix.md",
+   "id": "kt:csa-star-and-cloud-controls-matrix",
+   "title": "CSA STAR and Cloud Controls Matrix",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "860f90323a2e45248e26be16bdf4ae50541e7c57"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

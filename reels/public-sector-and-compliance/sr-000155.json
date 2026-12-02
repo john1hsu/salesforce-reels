@@ -1,0 +1,157 @@
+{
+ "id": "sr-000155",
+ "title": "Sovereignty grades by the weakest subject",
+ "style": "humor",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "The European Commission's cloud sovereignty framework scores services on eight objectives.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 38,
+     "anim": "drop"
+    }
+   ],
+   "sign": "8 OBJECTIVES",
+   "sfx": "blip"
+  },
+  {
+   "say": "Each is rated from SEAL zero up to SEAL four.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 38,
+     "anim": "grow"
+    }
+   ],
+   "sign": "SEAL 0-4",
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny's favourite cloud aces seven objectives. One scores SEAL one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 32,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 65,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Overall grade? SEAL one. The lowest score wins.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "anim": "shake"
+    }
+   ],
+   "sign": "OVERALL: SEAL-1",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "A report card that only shows your worst subject.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The European Commission's Cloud Sovereignty Framework scores cloud services against eight objectives.",
+   "source": "articles/public-sector-and-compliance/data-sovereignty.md",
+   "evidence": "scoring cloud services against eight objectives"
+  },
+  {
+   "claim": "Each objective is rated on a SEAL scale from SEAL-0 to SEAL-4.",
+   "source": "articles/public-sector-and-compliance/data-sovereignty.md",
+   "evidence": "Sovereignty Effectiveness Assurance Level (SEAL) scale from SEAL-0 (no sovereignty)"
+  },
+  {
+   "claim": "A service's overall SEAL is the lowest level it reaches on any objective.",
+   "source": "articles/public-sector-and-compliance/data-sovereignty.md",
+   "evidence": "a service's overall SEAL is the lowest level it reaches on any objective"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/data-sovereignty.md",
+   "id": "kt:data-sovereignty",
+   "title": "Data Sovereignty",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "432ac81c0da236bb3ca3abb7bd34cf6f63d1def4"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

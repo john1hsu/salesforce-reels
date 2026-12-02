@@ -1,0 +1,178 @@
+{
+ "id": "sr-000152",
+ "title": "A VIP pass nobody checks",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "myth": "Creating and assigning a custom permission switches a feature or bypass on by itself.",
+ "beats": [
+  {
+   "say": "Penny hands Dex a shiny custom permission: Bypass Validation. Instant VIP, right?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "anim": "jump",
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "MYTH: PASS=POWER",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Dex runs his data load. Validation errors everywhere.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 20,
+     "anim": "bob"
+    },
+    {
+     "id": "bug",
+     "x": 70,
+     "anim": "bob"
+    },
+    {
+     "id": "stop",
+     "x": 85,
+     "anim": "drop"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada: a custom permission does nothing by itself. Something has to check for it.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 58,
+     "y": 60
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "She adds a dollar-Permission check to the validation rule.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "$Permission",
+   "sfx": "powerup"
+  },
+  {
+   "say": "VIP pass, meet bouncer.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A custom permission does nothing by itself; it only matters when some logic checks whether the user holds it.",
+   "source": "articles/security-and-sharing/custom-permissions.md",
+   "evidence": "it does nothing by itself: it only becomes meaningful when some piece of logic asks"
+  },
+  {
+   "claim": "Formulas and validation rules reference a custom permission through the $Permission global variable.",
+   "source": "articles/security-and-sharing/custom-permissions.md",
+   "evidence": "Formulas and validation rules reference it as"
+  },
+  {
+   "claim": "The $Permission reference returns true for users who hold the permission.",
+   "source": "articles/security-and-sharing/custom-permissions.md",
+   "evidence": "which returns true for users who hold it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/custom-permissions.md",
+   "id": "kt:custom-permissions",
+   "title": "Custom Permissions",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "f406fff60f0a37ce189c43e3b236ce7cabe357ad"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

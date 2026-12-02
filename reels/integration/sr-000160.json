@@ -1,0 +1,146 @@
+{
+ "id": "sr-000160",
+ "title": "Bulk API 2.0 juggles the batches for you",
+ "style": "myth",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "myth": "With Bulk API 2.0, the client has to create and manage its own batches.",
+ "beats": [
+  {
+   "say": "Dex rolls up his sleeves: Bulk API two point oh means juggling batches by hand.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "jump",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "y": 30,
+     "anim": "spin"
+    },
+    {
+     "id": "box",
+     "x": 80,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: DIY BATCHES",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada sips her coffee. That was the original Bulk API.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 57,
+     "y": 60
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "In two point oh, you upload the data and Salesforce splits it.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 40,
+     "y": 25,
+     "anim": "bob"
+    },
+    {
+     "id": "box",
+     "x": 30,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex's batch-juggling code retires early. To the beach.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Bulk API 1.0 the client creates and manages batches as well as jobs.",
+   "source": "articles/integration/bulk-api-2.md",
+   "evidence": "In Bulk API 1.0 the client creates and manages batches as well as jobs"
+  },
+  {
+   "claim": "In Bulk API 2.0 the client uploads data and Salesforce decides how to split and load it.",
+   "source": "articles/integration/bulk-api-2.md",
+   "evidence": "the client simply uploads data and Salesforce decides how to split and load it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/bulk-api-2.md",
+   "id": "kt:bulk-api-2",
+   "title": "Bulk API 2.0",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "459ea9ca158f7b5b11ff7265f013487dbef864bc"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

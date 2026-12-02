@@ -1,0 +1,146 @@
+{
+ "id": "sr-000158",
+ "title": "Pony express and the fifty megabyte heap",
+ "style": "fact",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Pony express! Apex email services hand each incoming message to your Apex class.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45,
+     "anim": "fly-left"
+    },
+    {
+     "id": "cactus",
+     "x": 88
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Attachments get heavy. Luckily, email services get a bigger heap.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 65,
+     "anim": "grow",
+     "scale": 4
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Fifty megabytes, versus ten for synchronous and twenty-five for asynchronous.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 48
+    }
+   ],
+   "sign": "HEAP: 50 MB",
+   "sfx": "coin"
+  },
+  {
+   "say": "Overflow it anyway, and the limit exception gallops off. Nobody can catch it.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "shake",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "UNCATCHABLE",
+   "fx": "alarm",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Apex email service builds an InboundEmail object and hands it to an Apex class for processing.",
+   "source": "articles/development/apex-email-services.md",
+   "evidence": "and hands it to an Apex class for processing"
+  },
+  {
+   "claim": "Email services get a per-transaction heap of 50 MB.",
+   "source": "articles/development/apex-email-services.md",
+   "evidence": "raises the per-transaction heap for email services to 50 MB"
+  },
+  {
+   "claim": "The standard heap is 10 MB synchronous and 25 MB asynchronous.",
+   "source": "articles/development/apex-email-services.md",
+   "evidence": "against 10 MB synchronous and 25 MB asynchronous"
+  },
+  {
+   "claim": "Exceeding the heap allowance throws an uncatchable System.LimitException.",
+   "source": "articles/development/apex-email-services.md",
+   "evidence": "Exceeding the heap allowance throws an uncatchable"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-email-services.md",
+   "id": "kt:apex-email-services",
+   "title": "Apex Email Services",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "8fbf564b89964cc510b2108031bd0b2f954bb862"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

@@ -1,0 +1,165 @@
+{
+ "id": "sr-000151",
+ "title": "Context Service and the tired database",
+ "style": "story",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex prices a quote. Every step sprints to the database again.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 75,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada sips coffee and builds one context definition.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "nod",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 45,
+     "anim": "drop"
+    },
+    {
+     "id": "coffee",
+     "x": 82,
+     "y": 60
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "At run time, a context instance loads the data once and keeps it in memory.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 35,
+     "anim": "grow"
+    },
+    {
+     "id": "database",
+     "x": 15
+    }
+   ],
+   "sign": "CONTEXT",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Later steps just read from it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 60,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "The database sends Ada a thank-you card.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "idle",
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 20,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 42,
+     "y": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Context Service assembles the data a business process needs into one logical, in-memory model.",
+   "source": "articles/clouds-and-products/context-service.md",
+   "evidence": "assembles the data a business process needs into one logical, in-memory model"
+  },
+  {
+   "claim": "A context instance loads data through mappings and is held in temporary, transient stores.",
+   "source": "articles/clouds-and-products/context-service.md",
+   "evidence": "The instance loads data through the mappings and is held in temporary, transient stores"
+  },
+  {
+   "claim": "Later steps read from the context instance instead of querying the database again.",
+   "source": "articles/clouds-and-products/context-service.md",
+   "evidence": "later steps read from it instead of querying the database again"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/context-service.md",
+   "id": "kt:context-service",
+   "title": "Context Service",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "6ef7ea14e5b51b02d14fa576a5f0849a9dd3af52"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

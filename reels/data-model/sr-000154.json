@@ -1,0 +1,171 @@
+{
+ "id": "sr-000154",
+ "title": "Bolt tags absolutely everything",
+ "style": "myth",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "bolt",
+  "ada"
+ ],
+ "myth": "In Data 360 governance, tagging every field and object is the safest approach.",
+ "beats": [
+  {
+   "say": "Bolt's plan for Data 360 governance: tag everything, just to be safe.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "anim": "bob"
+    },
+    {
+     "id": "box",
+     "x": 82
+    }
+   ],
+   "sign": "MYTH: TAG IT ALL",
+   "sfx": "blip"
+  },
+  {
+   "say": "Every field. Every object. Ada's coffee mug.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "spin"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "anim": "idle",
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 55,
+     "y": 60,
+     "anim": "shake"
+    },
+    {
+     "id": "box",
+     "x": 15,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada: over-tagging adds overhead without matching benefit.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Tag only data that affects privacy, compliance or critical decisions.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 35,
+     "anim": "grow"
+    }
+   ],
+   "sign": "TAG WHAT MATTERS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt removes one tag. The mug is free.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "cheer",
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "y": 58,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Over-tagging adds overhead without proportional benefit.",
+   "source": "articles/data-model/data-governance.md",
+   "evidence": "Over-tagging adds overhead without proportional benefit"
+  },
+  {
+   "claim": "Salesforce advises tagging only data that affects privacy, compliance or critical decisions.",
+   "source": "articles/data-model/data-governance.md",
+   "evidence": "tagging only data that affects privacy, compliance or critical decisions"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-governance.md",
+   "id": "kt:data-governance",
+   "title": "Data Governance",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "a56005adb4ce7db7e29d29f1e25c580d460686c4"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

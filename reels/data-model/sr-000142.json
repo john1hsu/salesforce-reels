@@ -1,0 +1,164 @@
+{
+ "id": "sr-000142",
+ "title": "The family tree opens no doors",
+ "style": "myth",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "Owning a parent account in an account hierarchy gives you access to all its child accounts.",
+ "beats": [
+  {
+   "say": "Penny owns the parent account, so she sees every subsidiary. Right?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 72,
+     "anim": "grow",
+     "scale": 4
+    }
+   ],
+   "sign": "MYTH: TREE=ACCESS",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie's whiteboard disagrees. The hierarchy draws the tree. It opens no doors.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Child access still comes from ownership, teams or sharing rules.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 35,
+     "anim": "shake"
+    },
+    {
+     "id": "door",
+     "x": 18
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Accounts she can't see simply drop off her tree.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 68,
+     "anim": "shake",
+     "scale": 4
+    }
+   ],
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Family reunion, now with awkward gaps.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 50,
+     "scale": 4
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An account hierarchy does not by itself grant anyone access to child accounts.",
+   "source": "articles/data-model/account-hierarchy.md",
+   "evidence": "It does not, by itself, grant anyone access to child accounts"
+  },
+  {
+   "claim": "A parent account owner sees subsidiaries only through ownership, teams or sharing rules.",
+   "source": "articles/data-model/account-hierarchy.md",
+   "evidence": "sees subsidiaries only through ownership, teams or sharing rules"
+  },
+  {
+   "claim": "The hierarchy view leaves out accounts the user has no permission to see.",
+   "source": "articles/data-model/account-hierarchy.md",
+   "evidence": "The view leaves out accounts the user has no permission to see"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/account-hierarchy.md",
+   "id": "kt:account-hierarchy",
+   "title": "Account Hierarchy",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "0478ac0732a1cbd6c11e742f95ceddad3cc4e5fe"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

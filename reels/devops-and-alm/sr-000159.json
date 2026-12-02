@@ -1,0 +1,160 @@
+{
+ "id": "sr-000159",
+ "title": "The badly dubbed debug replay",
+ "style": "story",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "No license needed: Apex Replay Debugger plays back a debug log like a movie.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "NOW PLAYING",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Breakpoints, variables, call stack, all after the fact.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 62,
+     "anim": "bob"
+    },
+    {
+     "id": "magnifier",
+     "x": 80,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Then Dex edits the class. Press play.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Out of sync. The local file must be the source that produced the log.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "SOURCE MUST MATCH",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Badly dubbed movie. Zero stars.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Because it reads a log, the Apex Replay Debugger needs no special license.",
+   "source": "articles/devops-and-alm/apex-replay-debugger.md",
+   "evidence": "Because it reads a log, it needs no special license"
+  },
+  {
+   "claim": "It replays a log with breakpoints, a variables pane and the call stack.",
+   "source": "articles/devops-and-alm/apex-replay-debugger.md",
+   "evidence": "breakpoints, a variables pane and the call stack"
+  },
+  {
+   "claim": "The local file must be the same source that produced the log.",
+   "source": "articles/devops-and-alm/apex-replay-debugger.md",
+   "evidence": "the local file must be the same source that produced the log"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/apex-replay-debugger.md",
+   "id": "kt:apex-replay-debugger",
+   "title": "Apex Replay Debugger",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "d8c1c74530c531af9f08361f0866f17fd02670ad"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

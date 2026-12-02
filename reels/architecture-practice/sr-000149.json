@@ -1,0 +1,153 @@
+{
+ "id": "sr-000149",
+ "title": "Summit speech at the top of the ladder",
+ "style": "fact",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Archie eyes the summit of the Salesforce architect ladder: Certified Technical Architect.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "idle",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72,
+     "y": 20,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CTA",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Base camp one: Application Architect. Base camp two: System Architect. You need both.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 20,
+     "anim": "pulse"
+    },
+    {
+     "id": "key",
+     "x": 75,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "APP + SYSTEM",
+   "sfx": "coin"
+  },
+  {
+   "say": "Then two judged steps: a review board evaluation, then the review board exam.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "jump",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55
+    }
+   ],
+   "sign": "REVIEW BOARD",
+   "sfx": "jump"
+  },
+  {
+   "say": "Archie reaches the top. His summit speech?",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72,
+     "anim": "grow"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "It depends.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The CTA is the credential at the top of the Salesforce architect ladder.",
+   "source": "articles/architecture-practice/certified-technical-architect.md",
+   "evidence": "the credential at the top of the Salesforce architect ladder"
+  },
+  {
+   "claim": "Candidates need both System Architect and Application Architect to initially qualify for the CTA.",
+   "source": "articles/architecture-practice/certified-technical-architect.md",
+   "evidence": "need both System Architect and Application Architect to initially qualify for the CTA"
+  },
+  {
+   "claim": "The CTA is awarded after the Architect Review Board Evaluation and then the Technical Architect Review Board Exam.",
+   "source": "articles/architecture-practice/certified-technical-architect.md",
+   "evidence": "the Architect Review Board Evaluation and then the Technical Architect Review Board Exam"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/certified-technical-architect.md",
+   "id": "kt:certified-technical-architect",
+   "title": "Certified Technical Architect",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "47f7537f3146304cfc0b8444925e9d1d0f6f3d88"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

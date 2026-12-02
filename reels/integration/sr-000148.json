@@ -1,0 +1,153 @@
+{
+ "id": "sr-000148",
+ "title": "Keeping the Voice Lambda warm",
+ "style": "humor",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Salesforce Voice contact flows call a Lambda function to reach Salesforce.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 62,
+     "anim": "shake"
+    },
+    {
+     "id": "cloud",
+     "x": 75,
+     "y": 20,
+     "anim": "bob"
+    }
+   ],
+   "fx": "snow",
+   "sfx": "blip"
+  },
+  {
+   "say": "But a cold, unloaded function can make the contact flow time out.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 65,
+     "anim": "shake"
+    }
+   ],
+   "sign": "COLD START",
+   "fx": "snow",
+   "sfx": "error"
+  },
+  {
+   "say": "So Salesforce documents how to keep that function warm.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt takes this literally. Bolt builds a campfire.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "campfire",
+     "x": 62,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "zap"
+  },
+  {
+   "say": "The function is fine. Bolt is very toasty.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "spin",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "campfire",
+     "x": 62
+    },
+    {
+     "id": "flame",
+     "x": 75,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce Voice supplies Lambda functions you can call from your own Amazon Connect contact flows.",
+   "source": "articles/integration/aws-lambda.md",
+   "evidence": "You can call them from your own Amazon Connect contact flows"
+  },
+  {
+   "claim": "An unloaded InvokeTelephonyIntegrationApiFunction can make a contact flow time out.",
+   "source": "articles/integration/aws-lambda.md",
+   "evidence": "an unloaded InvokeTelephonyIntegrationApiFunction can make a contact flow time out"
+  },
+  {
+   "claim": "Salesforce documents how to keep the function warm.",
+   "source": "articles/integration/aws-lambda.md",
+   "evidence": "it documents how to keep the function warm"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/aws-lambda.md",
+   "id": "kt:aws-lambda",
+   "title": "AWS Lambda",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "ef54e195dc4e166f14c0bbf30dbc12c7d6bc2b32"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "sr-000153",
+ "title": "Flow Builder only shows the score",
+ "style": "fact",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex builds a custom property editor for Flow Builder.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "CUSTOM EDITOR",
+   "sfx": "blip"
+  },
+  {
+   "say": "When the admin clicks Done, his validate method finds three problems.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Flow Builder shows only the error count and blocks saving.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "shake",
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 35,
+     "anim": "drop"
+    }
+   ],
+   "sign": "ERRORS: 3",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "So the editor has to show its own messages.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Otherwise it's a scoreboard. Errors: three. Good luck.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "idle",
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 60
+    }
+   ],
+   "sign": "ERRORS: 3",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Flow Builder calls a custom property editor's validate() method when the admin clicks Done.",
+   "source": "articles/automation/custom-property-editors.md",
+   "evidence": "Flow Builder calls it when the admin clicks Done"
+  },
+  {
+   "claim": "Flow Builder displays only the number of errors and blocks saving.",
+   "source": "articles/automation/custom-property-editors.md",
+   "evidence": "Flow Builder displays only the number of errors and blocks saving"
+  },
+  {
+   "claim": "The editor has to render the error messages itself.",
+   "source": "articles/automation/custom-property-editors.md",
+   "evidence": "so the editor has to render the messages itself"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/custom-property-editors.md",
+   "id": "kt:custom-property-editors",
+   "title": "Custom Property Editors",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "f260d8dcad1595587cd716a7613936ae681f5a37"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

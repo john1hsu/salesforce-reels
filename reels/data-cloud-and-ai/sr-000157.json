@@ -1,0 +1,163 @@
+{
+ "id": "sr-000157",
+ "title": "The Setup agent is not a back door",
+ "style": "fact",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Dex's plan: get the Setup agent to do what he can't.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt, playing the agent, announces: I only help with what you're already permitted to do.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "YOUR PERMS ONLY",
+   "sfx": "zap"
+  },
+  {
+   "say": "And before changing anything, it asks you to approve.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 40,
+     "anim": "grow"
+    }
+   ],
+   "sign": "APPROVE?",
+   "sfx": "boing"
+  },
+  {
+   "say": "Every change lands in the Setup Audit Trail.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "anim": "idle",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "AUDIT TRAIL",
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex's master plan: denied, politely.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "anim": "cheer",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 50,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Setup agent only helps with tasks the admin already has permission to do.",
+   "source": "articles/data-cloud-and-ai/agentforce-setup-agent.md",
+   "evidence": "It only helps with tasks the admin already has permission to do"
+  },
+  {
+   "claim": "Before it changes anything, the Setup agent asks for confirmation.",
+   "source": "articles/data-cloud-and-ai/agentforce-setup-agent.md",
+   "evidence": "Before it changes anything, the agent asks for confirmation"
+  },
+  {
+   "claim": "The Setup agent's changes are recorded in the Setup Audit Trail.",
+   "source": "articles/data-cloud-and-ai/agentforce-setup-agent.md",
+   "evidence": "its changes are recorded in the Setup Audit Trail"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-setup-agent.md",
+   "id": "kt:agentforce-setup-agent",
+   "title": "Setup with Agentforce",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "ad99447a61198218a42aa8de25bb8c0f0ddc1f1a"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

@@ -1,0 +1,157 @@
+{
+ "id": "sr-000145",
+ "title": "Bolt the SDR takes no for an answer",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "bolt",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Bolt, playing Agentforce SDR, announces: drafting the outreach email. Now scheduling it.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 65,
+     "anim": "bob"
+    }
+   ],
+   "sign": "DRAFT, THEN SEND",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny, the lead, stays quiet. Bolt sends a polite nudge.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 72,
+     "anim": "idle",
+     "emote": "zzz",
+     "flip": true
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 45,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Penny finally replies: not interested.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 85
+    }
+   ],
+   "sign": "NOT INTERESTED",
+   "sfx": "error"
+  },
+  {
+   "say": "Bolt opts her out on the spot. No more emails.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 62,
+     "anim": "drop"
+    }
+   ],
+   "sign": "OPTED OUT",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Bolt is proud. Bolt is also, technically, heartbroken.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "anim": "shake"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Agentforce SDR's instructions require it to draft before it schedules each email.",
+   "source": "articles/data-cloud-and-ai/agentforce-sdr.md",
+   "evidence": "require the agent to draft before it schedules each email"
+  },
+  {
+   "claim": "If the lead stays silent, nudge emails follow.",
+   "source": "articles/data-cloud-and-ai/agentforce-sdr.md",
+   "evidence": "If the lead stays silent, nudges follow"
+  },
+  {
+   "claim": "A not interested reply opts the lead out so no more email is sent.",
+   "source": "articles/data-cloud-and-ai/agentforce-sdr.md",
+   "evidence": "opts the lead out so no more email is sent"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-sdr.md",
+   "id": "kt:agentforce-sdr",
+   "title": "Agentforce SDR",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "ac065c92dc576823951b9adc672cea363da23d36"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

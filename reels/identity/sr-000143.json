@@ -1,0 +1,158 @@
+{
+ "id": "sr-000143",
+ "title": "The seven-day cooling-off for API clients",
+ "style": "humor",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dex disables an old API client in Account Manager, then hits delete.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus appears from nowhere. Whistle! Four twelve, precondition failed.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52,
+     "anim": "drop"
+    }
+   ],
+   "sign": "412",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Gus: clients can be deleted only after seven days disabled.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 48,
+     "anim": "bob"
+    }
+   ],
+   "sign": "WAIT 7 DAYS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex sets a calendar reminder and sulks.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 62,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Gus sets one too. He'll be there.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Account Manager, an API client can be deleted only after it has been disabled for at least 7 days.",
+   "source": "articles/identity/account-manager.md",
+   "evidence": "deleted only after it has been disabled for at least 7 days"
+  },
+  {
+   "claim": "Deleting an API client earlier returns 412 Precondition Failed.",
+   "source": "articles/identity/account-manager.md",
+   "evidence": "earlier deletes return 412 Precondition Failed"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/account-manager.md",
+   "id": "kt:account-manager",
+   "title": "Account Manager",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "20d1919ec18f37ef2ef7af9ddfa144166701c16c"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

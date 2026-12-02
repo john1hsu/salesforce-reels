@@ -1,0 +1,151 @@
+{
+ "id": "sr-000147",
+ "title": "The orphaned debugger session",
+ "style": "story",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Five p.m. Dex closes VS Code mid-debug and dashes home.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "exit-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 22,
+     "anim": "pulse"
+    },
+    {
+     "id": "clock",
+     "x": 75,
+     "y": 25
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "He never stopped his Apex Debugger session. Now it's an orphan.",
+   "actors": [],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50,
+     "anim": "shake"
+    },
+    {
+     "id": "bug",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ORPHANED",
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Monday, Ada can't start a new session until that orphan is cleared.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 65
+    },
+    {
+     "id": "stop",
+     "x": 85,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips her coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "y": 60,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "New team rule: stop the session, then go home.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "anim": "sulk",
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sign": "STOP, THEN GO",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Closing VS Code without stopping the Apex Debugger session orphans it.",
+   "source": "articles/devops-and-alm/apex-interactive-debugger.md",
+   "evidence": "Closing VS Code without stopping the session orphans it"
+  },
+  {
+   "claim": "No new debugger session can start until an orphaned session is cleared.",
+   "source": "articles/devops-and-alm/apex-interactive-debugger.md",
+   "evidence": "no new session can start until that orphan is cleared"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/apex-interactive-debugger.md",
+   "id": "kt:apex-interactive-debugger",
+   "title": "Apex Interactive Debugger",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "8678bf58174504ebae320cf0da0387f8969f343f"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}

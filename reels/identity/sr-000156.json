@@ -1,0 +1,169 @@
+{
+ "id": "sr-000156",
+ "title": "One typo, one fake outage",
+ "style": "story",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "With delegated authentication, a company service answers login checks: true or false.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "TRUE / FALSE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex fumbles his password. The service says false.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70
+    },
+    {
+     "id": "computer",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "sign": "FALSE",
+   "sfx": "error"
+  },
+  {
+   "say": "But the error suggests the company's authentication service is down.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70,
+     "anim": "shake"
+    },
+    {
+     "id": "flame",
+     "x": 85
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex calls the help desk. The help desk calls Archie. Archie draws a diagram.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 40,
+     "anim": "shake"
+    },
+    {
+     "id": "whiteboard",
+     "x": 55,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Root cause: one typo.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "ROOT CAUSE: TYPO",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With delegated authentication, Salesforce sends the credentials to a customer service that returns true or false.",
+   "source": "articles/identity/delegated-authentication.md",
+   "evidence": "to that service, which returns true or false"
+  },
+  {
+   "claim": "A wrong password produces a message suggesting the company's authentication service is down.",
+   "source": "articles/identity/delegated-authentication.md",
+   "evidence": "A wrong password produces a message suggesting the company's authentication service is down"
+  },
+  {
+   "claim": "That misleading message can confuse users and help desks.",
+   "source": "articles/identity/delegated-authentication.md",
+   "evidence": "which can confuse users and help desks"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/delegated-authentication.md",
+   "id": "kt:delegated-authentication",
+   "title": "Delegated Authentication",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "ca2c9f0a64461e197ff2a40443c1033701d64b01"
+  }
+ ],
+ "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "verified_release": "Winter '27",
+ "created": "2026-12-02",
+ "status": "active"
+}
