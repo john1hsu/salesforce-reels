@@ -1,0 +1,161 @@
+{
+ "id": "sr-000167",
+ "title": "Basic pass versus the upgrade",
+ "style": "humor",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Two tickets: Customer Community, and its upgrade, Plus.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 25,
+     "anim": "bob"
+    },
+    {
+     "id": "trophy",
+     "x": 78,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BASIC vs PLUS",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Basic holders get no role, recommended for a hundred million plus users.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65
+    },
+    {
+     "id": "box",
+     "x": 80
+    }
+   ],
+   "sign": "100M+ USERS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Their access comes through sharing sets.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Plus holders always get a role, so standard sharing applies.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "idle"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Which pass? It depends on your sharing model.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 78
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce recommends Customer Community for 100+ million users per org.",
+   "source": "articles/security-and-sharing/customer-community-licenses.md",
+   "evidence": "Salesforce recommends it for 100+ million users per org"
+  },
+  {
+   "claim": "Customer Community users are high-volume users with no role.",
+   "source": "articles/security-and-sharing/customer-community-licenses.md",
+   "evidence": "Customer Community users are high-volume users with no role"
+  },
+  {
+   "claim": "Admins give Customer Community users access through sharing sets.",
+   "source": "articles/security-and-sharing/customer-community-licenses.md",
+   "evidence": "Admins give these users access through sharing sets"
+  },
+  {
+   "claim": "Customer Community Plus users always have a role, so the standard sharing model applies to them.",
+   "source": "articles/security-and-sharing/customer-community-licenses.md",
+   "evidence": "Customer Community Plus users always have a role"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/customer-community-licenses.md",
+   "id": "kt:customer-community-licenses",
+   "title": "Customer Community Licenses",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "b040b0dee352a0022e2729a085101bf5f86cd184"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

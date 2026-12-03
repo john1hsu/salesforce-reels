@@ -1,0 +1,152 @@
+{
+ "id": "sr-000165",
+ "title": "Sandcastle edits in the data table",
+ "style": "myth",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "myth": "Confirming an inline edit in a flow Data Table saves the record.",
+ "beats": [
+  {
+   "say": "Dex edits a data table row, clicks confirm, and hits the beach.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 75
+    }
+   ],
+   "sign": "MYTH: SAVED!",
+   "sfx": "blip"
+  },
+  {
+   "say": "A wave rolls in. Never saved.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 72,
+     "anim": "fly-left"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Confirming just returns changed rows in a third output, Edited Rows.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "EDITED ROWS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Ada wires them into an Update Records element. Now it sticks.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "anim": "jump",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "anim": "grow"
+    }
+   ],
+   "sign": "BUSTED",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Dex now builds sandcastles further inland.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 65
+    },
+    {
+     "id": "tree",
+     "x": 88
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Confirming an inline edit in the Data Table does not save it.",
+   "source": "articles/automation/data-table-screen-component.md",
+   "evidence": "Confirming an edit does not save it"
+  },
+  {
+   "claim": "The changed records come back in a third output, Edited Rows.",
+   "source": "articles/automation/data-table-screen-component.md",
+   "evidence": "the changed records come back in a third output"
+  },
+  {
+   "claim": "Edited Rows must be passed to an Update Records element to save the changes.",
+   "source": "articles/automation/data-table-screen-component.md",
+   "evidence": "which you must pass to an Update Records element"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/data-table-screen-component.md",
+   "id": "kt:data-table-screen-component",
+   "title": "Data Table Screen Component",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "b11b02c4097c5bd7f76cf13ab981d00bb2b9575b"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

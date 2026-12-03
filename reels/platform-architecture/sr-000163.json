@@ -1,0 +1,173 @@
+{
+ "id": "sr-000163",
+ "title": "The org kitchen has limited burners",
+ "style": "humor",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "archie",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Synchronous Apex cooking past five seconds grabs a burner.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 60
+    },
+    {
+     "id": "flame",
+     "x": 75
+    },
+    {
+     "id": "flame",
+     "x": 90
+    }
+   ],
+   "sign": "OVER 5 SEC",
+   "sfx": "blip"
+  },
+  {
+   "say": "Burners: one per hundred licenses, minimum ten, maximum fifty.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70
+    }
+   ],
+   "sign": "10 TO 50",
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex fills them all with slow queries. Gus appears.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "sweat"
+    },
+    {
+     "id": "gus",
+     "x": 75,
+     "anim": "enter-right",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 55,
+     "anim": "grow"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Kitchen's full, says Gus. Even quick orders get turned away.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 60,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 85
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada switches to the slow cooker: async Apex doesn't count.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "gus",
+     "x": 75,
+     "anim": "idle",
+     "emote": "...",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 20,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The limit caps how many synchronous Apex transactions may run longer than 5 seconds at the same time.",
+   "source": "articles/platform-architecture/concurrent-long-running-apex-limit.md",
+   "evidence": "may run longer than 5 seconds at the same time"
+  },
+  {
+   "claim": "The limit is one concurrent long-running transaction per 100 applicable licenses, with a floor of 10 and a ceiling of 50.",
+   "source": "articles/platform-architecture/concurrent-long-running-apex-limit.md",
+   "evidence": "per 100 applicable licenses, with a floor of 10 and a ceiling of 50"
+  },
+  {
+   "claim": "Once the org is saturated, even short Visualforce, SOAP and REST requests fail.",
+   "source": "articles/platform-architecture/concurrent-long-running-apex-limit.md",
+   "evidence": "even short Visualforce, SOAP and REST requests fail"
+  },
+  {
+   "claim": "Asynchronous requests don't count toward the concurrent long-running Apex limit.",
+   "source": "articles/platform-architecture/concurrent-long-running-apex-limit.md",
+   "evidence": "asynchronous requests don't count at all"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/concurrent-long-running-apex-limit.md",
+   "id": "kt:concurrent-long-running-apex-limit",
+   "title": "Concurrent Long-Running Apex Limit",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "e23958d15dd19bde78e04c3b771eeadf8aefd121"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

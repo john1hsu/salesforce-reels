@@ -1,0 +1,155 @@
+{
+ "id": "sr-000177",
+ "title": "Exit code zero and the missing rows",
+ "style": "myth",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "myth": "A Data Loader command-line run that exits with code zero loaded every row.",
+ "beats": [
+  {
+   "say": "Dex's nightly Data Loader job exits with code zero. Perfect load!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 75,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: EXIT 0 = OK",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Next morning, Penny's records are missing.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "shake",
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "anim": "sulk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 55,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Without one flag, a run can exit zero even if rows failed.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED",
+   "sfx": "zap"
+  },
+  {
+   "say": "Enable it to get exit code four, and check the error files.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 65,
+     "anim": "bob"
+    },
+    {
+     "id": "bug",
+     "x": 82
+    }
+   ],
+   "sign": "EXIT 4",
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex now reads error files with breakfast.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "nod",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Without the exit-with-error flag, a Data Loader CLI run can exit 0 even though some rows failed.",
+   "source": "articles/data-model/data-loader.md",
+   "evidence": "Without that flag a run can exit 0 even though some rows failed"
+  },
+  {
+   "claim": "With the flag enabled, the CLI returns exit code 4 for partial row failures.",
+   "source": "articles/data-model/data-loader.md",
+   "evidence": "4 for partial row failures"
+  },
+  {
+   "claim": "Scripts should check the error files rather than trust the exit code alone.",
+   "source": "articles/data-model/data-loader.md",
+   "evidence": "scripts should check the error files rather than trust the exit code alone"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-loader.md",
+   "id": "kt:data-loader",
+   "title": "Data Loader",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "112e99c69eddab151e11fec179baeae639aece43"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

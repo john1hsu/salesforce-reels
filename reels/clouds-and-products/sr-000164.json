@@ -1,0 +1,169 @@
+{
+ "id": "sr-000164",
+ "title": "The analytics chest with no lock",
+ "style": "myth",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "myth": "CRM Analytics datasets automatically follow the org's record sharing.",
+ "beats": [
+  {
+   "say": "Penny assumes her analytics dataset follows the org's sharing rules.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 72
+    }
+   ],
+   "sign": "MYTH: AUTO-SHARING",
+   "sfx": "blip"
+  },
+  {
+   "say": "Nope. By default, anyone who opens it sees every row.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70,
+     "anim": "shake"
+    },
+    {
+     "id": "coin",
+     "x": 70,
+     "y": 50,
+     "anim": "rise"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada adds security predicates, filters checked on every query.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 68,
+     "anim": "drop"
+    },
+    {
+     "id": "magnifier",
+     "x": 85,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Or sharing inheritance, borrowing Salesforce sharing for Accounts or Cases.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 55,
+     "anim": "spin"
+    }
+   ],
+   "sign": "BUSTED",
+   "sfx": "coin"
+  },
+  {
+   "say": "The treasure chest needed a lock all along.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70
+    },
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "CRM Analytics datasets do not automatically honor org record access.",
+   "source": "articles/clouds-and-products/crm-analytics.md",
+   "evidence": "datasets do not automatically honor org record access"
+  },
+  {
+   "claim": "By default, anyone who can open a dataset sees all of its rows and fields.",
+   "source": "articles/clouds-and-products/crm-analytics.md",
+   "evidence": "anyone who can open a dataset sees all of its rows and fields"
+  },
+  {
+   "claim": "Security predicates are filter expressions by owner, role hierarchy, territory, team or a custom user field, evaluated whenever a user queries the dataset.",
+   "source": "articles/clouds-and-products/crm-analytics.md",
+   "evidence": "evaluated whenever a user queries the dataset"
+  },
+  {
+   "claim": "Sharing inheritance applies a source object's Salesforce sharing to the dataset, supported for Accounts, Cases, Contacts, Leads and Opportunities.",
+   "source": "articles/clouds-and-products/crm-analytics.md",
+   "evidence": "applies a source object's Salesforce sharing to the dataset"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/crm-analytics.md",
+   "id": "kt:crm-analytics",
+   "title": "CRM Analytics",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "774110a50514fe326b8a9eb004d9ef011b3b2934"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

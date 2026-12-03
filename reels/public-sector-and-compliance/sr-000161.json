@@ -1,0 +1,159 @@
+{
+ "id": "sr-000161",
+ "title": "The business degree that started on probation",
+ "style": "story",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Before nineteen hundred, managers learned on the job.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 70,
+     "scale": 4
+    },
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 30,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Nineteen oh eight: Harvard launches what it calls America's first graduate business program.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70
+    }
+   ],
+   "sign": "1908",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "The catch: a two-year degree on a five-year trial.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "TRIAL: 5 YEARS",
+   "sfx": "boing"
+  },
+  {
+   "say": "Then came the case method, borrowed from law.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Ada sips. So business school began as a pilot.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Before 1900, managers were mostly trained on the job or in for-profit commercial schools.",
+   "source": "articles/public-sector-and-compliance/business-administration.md",
+   "evidence": "managers were mostly trained on the job or in for-profit commercial schools"
+  },
+  {
+   "claim": "In 1908 Harvard set up what it calls the first U.S. graduate program in business administration.",
+   "source": "articles/public-sector-and-compliance/business-administration.md",
+   "evidence": "the first U.S. graduate program in business administration"
+  },
+  {
+   "claim": "The Harvard program was a two-year degree placed on a five-year trial.",
+   "source": "articles/public-sector-and-compliance/business-administration.md",
+   "evidence": "a two-year degree placed on a five-year trial"
+  },
+  {
+   "claim": "Harvard introduced the case method, borrowed from legal education, where students solve problems from real business situations.",
+   "source": "articles/public-sector-and-compliance/business-administration.md",
+   "evidence": "introduced the case method, borrowed from legal education"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/business-administration.md",
+   "id": "kt:business-administration",
+   "title": "Business Administration",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "cc8fad00faca09446b9ede2d707ffef84cca083d"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

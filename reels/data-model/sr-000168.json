@@ -1,0 +1,158 @@
+{
+ "id": "sr-000168",
+ "title": "Penny's quick little import",
+ "style": "fact",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "ada",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny has a CSV. Just a quick import.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Under fifty thousand records, no automation? Import Wizard, in the browser.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "scale": 2
+    }
+   ],
+   "sign": "UNDER 50,000",
+   "sfx": "coin"
+  },
+  {
+   "say": "Up to a hundred fifty million, or any object? Data Loader.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "scale": 4
+    },
+    {
+     "id": "box",
+     "x": 85,
+     "scale": 4
+    }
+   ],
+   "sign": "50K TO 150M",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Beyond that, Trailhead suggests a Salesforce partner.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 75,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Penny's file: a hundred fifty-one million rows. Quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "anim": "faint",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 52,
+     "scale": 7,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Data Import Wizard suits loads of fewer than 50,000 records into supported objects when the process need not be automated.",
+   "source": "articles/data-model/data-import-wizard.md",
+   "evidence": "The wizard suits loads of fewer than 50,000 records into supported objects"
+  },
+  {
+   "claim": "The wizard runs in the browser with nothing to install.",
+   "source": "articles/data-model/data-import-wizard.md",
+   "evidence": "all in the browser with nothing to install"
+  },
+  {
+   "claim": "Data Loader handles 50,000 to 150 million records and works with any object.",
+   "source": "articles/data-model/data-import-wizard.md",
+   "evidence": "Data Loader handles 50,000 to 150 million records, works with any object"
+  },
+  {
+   "claim": "Beyond 150 million records, Trailhead suggests a Salesforce partner or an AgentExchange solution.",
+   "source": "articles/data-model/data-import-wizard.md",
+   "evidence": "Beyond 150 million records, Trailhead suggests a Salesforce partner"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-import-wizard.md",
+   "id": "kt:data-import-wizard",
+   "title": "Data Import Wizard",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "77f1d8ac96befbee4bbbd60d5e4018aa7af91800"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

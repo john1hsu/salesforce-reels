@@ -1,0 +1,165 @@
+{
+ "id": "sr-000170",
+ "title": "The stagecoach nobody started",
+ "style": "fact",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex sets up Event Relay to send platform events to EventBridge.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "anim": "bob"
+    },
+    {
+     "id": "cloud",
+     "x": 82,
+     "y": 20
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Nothing arrives. New relays start Stopped.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "sulk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 70,
+     "anim": "pulse"
+    },
+    {
+     "id": "cactus",
+     "x": 88
+    }
+   ],
+   "sign": "STOPPED",
+   "sfx": "error"
+  },
+  {
+   "say": "In AWS, the partner event source sits pending until it's associated with a bus.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "anim": "spin"
+    }
+   ],
+   "sign": "PENDING",
+   "sfx": "blip"
+  },
+  {
+   "say": "Associate it, start the relay, and events flow.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "anim": "jump",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "The stagecoach was hitched. Nobody cracked the reins.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 45,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 75
+    },
+    {
+     "id": "cactus",
+     "x": 15
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce streams platform events and Change Data Capture events into EventBridge through Event Relay.",
+   "source": "articles/integration/amazon-eventbridge.md",
+   "evidence": "Salesforce streams platform events and Change Data Capture events into it"
+  },
+  {
+   "claim": "A new relay starts in a Stopped state.",
+   "source": "articles/integration/amazon-eventbridge.md",
+   "evidence": "A new relay starts in a Stopped state"
+  },
+  {
+   "claim": "Creating a relay makes a partner event source appear in EventBridge in a pending state.",
+   "source": "articles/integration/amazon-eventbridge.md",
+   "evidence": "a matching partner event source appear in EventBridge in a pending state"
+  },
+  {
+   "claim": "Nothing flows until the partner event source is associated with a bus and the relay is set to run.",
+   "source": "articles/integration/amazon-eventbridge.md",
+   "evidence": "Nothing flows until the partner event source is associated with a bus"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/amazon-eventbridge.md",
+   "id": "kt:amazon-eventbridge",
+   "title": "Amazon EventBridge",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "e2639566f902419f233d296bc88c4540657656bc"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

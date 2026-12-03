@@ -1,0 +1,166 @@
+{
+ "id": "sr-000178",
+ "title": "The decision table jury",
+ "style": "fact",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "archie",
+  "dex",
+  "ada",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "A decision table returns outcomes from rules stored as Salesforce records.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "First Match: return the first matching row's answer.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FIRST MATCH",
+   "sfx": "coin"
+  },
+  {
+   "say": "Any Value: answer only if every matching row agrees. Otherwise, silence.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 25,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "anim": "shake",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 90
+    }
+   ],
+   "sign": "ANY VALUE",
+   "sfx": "error"
+  },
+  {
+   "say": "Output Order, the default: return every match.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 60,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 75,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 90,
+     "anim": "drop"
+    }
+   ],
+   "sign": "OUTPUT ORDER",
+   "sfx": "powerup"
+  },
+  {
+   "say": "So Any Value is a jury: unanimous, or no verdict.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 45,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 80
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A decision table's rules are rows stored in a standard object, a custom object or a custom metadata type.",
+   "source": "articles/automation/decision-tables.md",
+   "evidence": "where the rules themselves are rows stored in a standard object, a custom object"
+  },
+  {
+   "claim": "First Match returns one output from the first matching row.",
+   "source": "articles/automation/decision-tables.md",
+   "evidence": "First Match returns one output from the first matching row"
+  },
+  {
+   "claim": "Any Value returns one output only if every matching row agrees, otherwise an empty response.",
+   "source": "articles/automation/decision-tables.md",
+   "evidence": "Any Value returns one output only if every matching row agrees"
+  },
+  {
+   "claim": "Output Order, the default, returns all matching rows.",
+   "source": "articles/automation/decision-tables.md",
+   "evidence": "Output Order, the default, returns all matching rows"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/decision-tables.md",
+   "id": "kt:decision-tables",
+   "title": "Decision Tables",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "753dd061d9dcbed5fc881be7c9bdff9a2101a06e"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

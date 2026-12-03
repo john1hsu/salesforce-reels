@@ -1,0 +1,167 @@
+{
+ "id": "sr-000173",
+ "title": "The CDN and the office fridge",
+ "style": "fact",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "archie",
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "A CDN serves cached content from a server near the user.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 65
+    },
+    {
+     "id": "server",
+     "x": 85
+    }
+   ],
+   "sign": "CDN",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Each node is a shared cache, reused by many users.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "SHARED",
+   "sfx": "blip"
+  },
+  {
+   "say": "Your browser's cache is private, serving only you.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70
+    },
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PRIVATE",
+   "sfx": "coin"
+  },
+  {
+   "say": "So never put personalized data in the shared one.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 72,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Like the office fridge. Dex's labeled lunch? Shared.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "anger"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "anim": "cheer",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 52
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A CDN serves publicly cacheable content from a server near the user instead of from the origin.",
+   "source": "articles/platform-architecture/content-delivery-network.md",
+   "evidence": "serves publicly cacheable content from a server near the user"
+  },
+  {
+   "claim": "A CDN node is a shared cache: it stores a response so many users can reuse it.",
+   "source": "articles/platform-architecture/content-delivery-network.md",
+   "evidence": "it stores a response so many users can reuse it"
+  },
+  {
+   "claim": "A private cache, such as a browser's, serves only one user.",
+   "source": "articles/platform-architecture/content-delivery-network.md",
+   "evidence": "such as a browser's, serves only one user"
+  },
+  {
+   "claim": "Never cache personalized data in a shared cache.",
+   "source": "articles/platform-architecture/content-delivery-network.md",
+   "evidence": "Never cache personalized data in a shared cache"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/content-delivery-network.md",
+   "id": "kt:content-delivery-network",
+   "title": "Content Delivery Network",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "66090945d7018bbaa04a635d754b557c04d15995"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

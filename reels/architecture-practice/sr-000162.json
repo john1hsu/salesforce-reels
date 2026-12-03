@@ -1,0 +1,165 @@
+{
+ "id": "sr-000162",
+ "title": "Go-live is the starting whistle",
+ "style": "myth",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "ada",
+  "gus"
+ ],
+ "myth": "Go-live is the finish line for a Salesforce rollout.",
+ "beats": [
+  {
+   "say": "Penny bursts through the go-live tape. Project done!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 78,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: GO-LIVE=DONE",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Meanwhile, users tiptoe back to their spreadsheets.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "anim": "fly-right"
+    },
+    {
+     "id": "scroll",
+     "x": 80,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada's playbook has three phases: Discover, Rollout, Optimize.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55
+    }
+   ],
+   "sign": "3 PHASES",
+   "sfx": "blip"
+  },
+  {
+   "say": "Optimize starts after launch: feedback, adoption metrics, adjustments.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 68,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Gus blows the whistle. Go-live isn't the finish line. It's kickoff.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 20,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 80
+    }
+   ],
+   "sign": "BUSTED",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Treating go-live as the finish line is the common failure in change management.",
+   "source": "articles/architecture-practice/change-management-and-adoption.md",
+   "evidence": "Treating go-live as the finish line is the common failure"
+  },
+  {
+   "claim": "A release that users route around, for example by returning to spreadsheets, has not delivered its value.",
+   "source": "articles/architecture-practice/change-management-and-adoption.md",
+   "evidence": "a technically sound release that users route around"
+  },
+  {
+   "claim": "Salesforce structures change around a Discover, Rollout and Optimize cycle.",
+   "source": "articles/architecture-practice/change-management-and-adoption.md",
+   "evidence": "around a Discover, Rollout and Optimize cycle"
+  },
+  {
+   "claim": "The Optimize phase keeps going after go-live by collecting feedback and monitoring adoption metrics.",
+   "source": "articles/architecture-practice/change-management-and-adoption.md",
+   "evidence": "keep going after go-live by collecting feedback, monitoring adoption metrics"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/change-management-and-adoption.md",
+   "id": "kt:change-management-and-adoption",
+   "title": "Change Management and Adoption",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "493866c69d89f36e616cba01381cbf6fba0cfb91"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

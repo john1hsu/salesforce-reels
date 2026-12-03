@@ -1,0 +1,161 @@
+{
+ "id": "sr-000179",
+ "title": "Seventy-two hours on the defense clock",
+ "style": "fact",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "gus",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "A defense contractor discovers a cyber incident.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 75,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Under DFARS 7012, they report it to the Defense Department within seventy-two hours.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 35,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 72,
+     "anim": "spin"
+    }
+   ],
+   "sign": "72 HOURS",
+   "sfx": "zap"
+  },
+  {
+   "say": "Images of affected systems? Preserved for at least ninety days.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70
+    },
+    {
+     "id": "calendar",
+     "x": 88,
+     "anim": "bob"
+    }
+   ],
+   "sign": "90 DAYS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Their cloud provider must meet FedRAMP Moderate-equivalent security.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 70,
+     "y": 25,
+     "anim": "bob"
+    },
+    {
+     "id": "shield",
+     "x": 70
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Who must ensure all that? The contractor. Not the cloud.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 20,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 82
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "DFARS 252.204-7012 requires contractors to report cyber incidents to DoD within 72 hours.",
+   "source": "articles/public-sector-and-compliance/dfars-252-204-7012.md",
+   "evidence": "report cyber incidents to DoD within 72 hours"
+  },
+  {
+   "claim": "Images of affected systems are preserved for at least 90 days after the report.",
+   "source": "articles/public-sector-and-compliance/dfars-252-204-7012.md",
+   "evidence": "preserved for at least 90 days after the report"
+  },
+  {
+   "claim": "A cloud provider handling covered defense information must meet security requirements equivalent to the FedRAMP Moderate baseline.",
+   "source": "articles/public-sector-and-compliance/dfars-252-204-7012.md",
+   "evidence": "meets security requirements equivalent to the FedRAMP Moderate baseline"
+  },
+  {
+   "claim": "The duty to require and ensure this of the provider sits with the contractor.",
+   "source": "articles/public-sector-and-compliance/dfars-252-204-7012.md",
+   "evidence": "The duty sits with the contractor"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/dfars-252-204-7012.md",
+   "id": "kt:dfars-252-204-7012",
+   "title": "DFARS 252.204-7012",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "423fdf3dc03e9c65fd2de1feac6ef0223bff9ea5"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

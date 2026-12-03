@@ -1,0 +1,156 @@
+{
+ "id": "sr-000176",
+ "title": "The per-requirement trap at the board",
+ "style": "story",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Archie faces the Review Board: three CTA judges, one scenario.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 72,
+     "scale": 4
+    },
+    {
+     "id": "scroll",
+     "x": 72,
+     "y": 52
+    }
+   ],
+   "sign": "3 JUDGES",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "He nails every requirement. One at a time.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "An LWC for one form, a screen flow for another, no reason.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 65
+    },
+    {
+     "id": "gear",
+     "x": 88,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The design fragments. That's the per-requirement trap.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "shake"
+    },
+    {
+     "id": "box",
+     "x": 85,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TRAP!",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Why both? It depends, says Archie. The judges: on what?",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 45,
+     "anim": "talk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 78,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In the full CTA exam a panel of three CTA judges probes and challenges the presented solution.",
+   "source": "articles/architecture-practice/cta-review-board.md",
+   "evidence": "A panel of three CTA judges then probes and challenges it"
+  },
+  {
+   "claim": "A common failure mode is answering every requirement well in isolation while the overall design becomes fragmented.",
+   "source": "articles/architecture-practice/cta-review-board.md",
+   "evidence": "answering every requirement well in isolation while the overall design becomes fragmented"
+  },
+  {
+   "claim": "An example is mixing an LWC for one form and a screen flow for another without a coherent reason.",
+   "source": "articles/architecture-practice/cta-review-board.md",
+   "evidence": "an LWC for one form and a screen flow for another"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/cta-review-board.md",
+   "id": "kt:cta-review-board",
+   "title": "CTA Review Board",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "90f2570680612d0e4b028f77f3dd9c7bdf9bd0b9"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

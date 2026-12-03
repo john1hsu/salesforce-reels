@@ -1,0 +1,140 @@
+{
+ "id": "sr-000180",
+ "title": "Hello, Mister ExternalUser",
+ "style": "humor",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "ada",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny's site lets customers sign up. She skips the last name field. Faster!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 75
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Meet the newest customer: Sam ExternalUser four-oh-seven.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "sign": "EXTERNALUSER407",
+   "sfx": "boing"
+  },
+  {
+   "say": "Without a last name, Salesforce assigns a placeholder like that.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 72,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Collect it later through progressive profiling.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt greets the guest: Welcome, Mister ExternalUser!",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "talk",
+     "emote": "heart"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "anim": "faint",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 15
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "If sign-up doesn't collect a last name, Salesforce assigns a placeholder such as ExternalUser plus a number.",
+   "source": "articles/identity/experience-cloud-identity.md",
+   "evidence": "If sign-up doesn't collect a last name, Salesforce assigns a placeholder"
+  },
+  {
+   "claim": "The missing last name can be collected later through progressive profiling.",
+   "source": "articles/identity/experience-cloud-identity.md",
+   "evidence": "which you can collect later through progressive profiling"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/experience-cloud-identity.md",
+   "id": "kt:experience-cloud-identity",
+   "title": "Experience Cloud Identity",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "d40a8bfa9738e7e41118027e8245ccb7dcf6b5ee"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

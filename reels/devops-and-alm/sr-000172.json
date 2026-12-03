@@ -1,0 +1,163 @@
+{
+ "id": "sr-000172",
+ "title": "The scan that never had to be perfect",
+ "style": "myth",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "An AppExchange security review needs a perfectly clean Code Analyzer scan.",
+ "beats": [
+  {
+   "say": "Dex won't submit until Code Analyzer finds zero issues.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 72,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: 100% CLEAN",
+   "sfx": "error"
+  },
+  {
+   "say": "Weeks later, he's still fighting one false positive.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "sulk",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 70,
+     "anim": "bob"
+    },
+    {
+     "id": "calendar",
+     "x": 88,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie explains: the scans don't have to pass one hundred percent.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "anim": "idle",
+     "emote": "!",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sign": "BUSTED",
+   "sfx": "coin"
+  },
+  {
+   "say": "Fix what you can, justify the rest, attach the reports.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Dex submits. The false positive gets a footnote.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "anim": "fly-right"
+    },
+    {
+     "id": "bug",
+     "x": 20,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "For the AppExchange security review, the Code Analyzer scans do not have to pass 100%.",
+   "source": "articles/devops-and-alm/code-analyzer.md",
+   "evidence": "The scans do not have to pass 100%"
+  },
+  {
+   "claim": "Some Code Analyzer findings are false positives.",
+   "source": "articles/devops-and-alm/code-analyzer.md",
+   "evidence": "some findings are false positives"
+  },
+  {
+   "claim": "AppExchange reviewers accept reports with justified, unresolved violations.",
+   "source": "articles/devops-and-alm/code-analyzer.md",
+   "evidence": "AppExchange reviewers accept reports with justified, unresolved violations"
+  },
+  {
+   "claim": "Partners attach the scan reports in the Security Review Wizard.",
+   "source": "articles/devops-and-alm/code-analyzer.md",
+   "evidence": "attach the reports in the Security Review Wizard"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/code-analyzer.md",
+   "id": "kt:code-analyzer",
+   "title": "Salesforce Code Analyzer",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "477e152de68a69d93a3dbf3fcfe0bb146695b8c5"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

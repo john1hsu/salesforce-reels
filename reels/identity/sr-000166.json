@@ -1,0 +1,150 @@
+{
+ "id": "sr-000166",
+ "title": "Bolt logs in without a keyboard",
+ "style": "story",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "bolt",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Bolt has no keyboard. Passwords? Not happening.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 75,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Device flow to the rescue. Bolt announces a short user code.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 78,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CODE: K7QX",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Penny opens the verification page on her phone, enters it, and approves.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 75,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 52,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Meanwhile Bolt keeps polling the token endpoint. Are we there yet?",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "jump",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 78,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Approved! Bolt collects an access token.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "spin",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The device flow is the OAuth flow for clients with limited input or display capabilities.",
+   "source": "articles/identity/device-flow.md",
+   "evidence": "for clients that have limited input or display capabilities"
+  },
+  {
+   "claim": "The user reads a short code from the device and enters it on a verification page on a phone or computer.",
+   "source": "articles/identity/device-flow.md",
+   "evidence": "the user reads a short code from it, opens a verification page on a phone"
+  },
+  {
+   "claim": "The client polls the token endpoint until Salesforce issues an access token.",
+   "source": "articles/identity/device-flow.md",
+   "evidence": "the client polls the token endpoint until Salesforce issues an access token"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/device-flow.md",
+   "id": "kt:device-flow",
+   "title": "OAuth 2.0 Device Flow",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "20ddfffced0189447b1222d8bcac7b7e90961d9a"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

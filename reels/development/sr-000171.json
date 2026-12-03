@@ -1,0 +1,153 @@
+{
+ "id": "sr-000171",
+ "title": "Summer plus one is not autumn",
+ "style": "humor",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex declares an enum: Winter, Spring, Summer, Fall.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 72,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SEASON",
+   "fx": "snow",
+   "sfx": "blip"
+  },
+  {
+   "say": "Each value is one name from a fixed list. Nothing else gets in.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70
+    },
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 45
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex tries Summer plus one to skip to autumn.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 75,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada sips. Enum values hide their integers, so no math.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "anim": "sulk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "anim": "bob"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Winter minus two equals summer? Only in Australia.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "talk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 80,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In an Apex enum every value is exactly one identifier from a finite list the developer defines.",
+   "source": "articles/development/apex-enums.md",
+   "evidence": "every value is exactly one identifier from a finite list"
+  },
+  {
+   "claim": "Internally each enum value maps to an integer, but that mapping is hidden.",
+   "source": "articles/development/apex-enums.md",
+   "evidence": "Internally each value maps to an integer, but that mapping is hidden"
+  },
+  {
+   "claim": "Enum values cannot take part in arithmetic.",
+   "source": "articles/development/apex-enums.md",
+   "evidence": "enum values cannot take part in arithmetic"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-enums.md",
+   "id": "kt:apex-enums",
+   "title": "Apex Enums",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "646d00b9313e4da460b8f0d994f7824fa08557e5"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

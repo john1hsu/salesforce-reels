@@ -1,0 +1,160 @@
+{
+ "id": "sr-000174",
+ "title": "Customer 360 by Friday",
+ "style": "humor",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants Customer 360 installed by Friday. One app, right?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 75,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BY FRIDAY",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie unrolls the list: Sales, Service, Marketing, Commerce, Revenue, Field Service...",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "scale": 5,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Customer 360 isn't a single app. It's the whole customer-facing portfolio.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "anim": "idle",
+     "emote": "!",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 52,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sign": "NOT ONE APP",
+   "sfx": "coin"
+  },
+  {
+   "say": "The promise: everyone works from one shared view of each customer.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "anim": "cheer",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Penny nods. Fine. Two Fridays.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 25
+    },
+    {
+     "id": "calendar",
+     "x": 78
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead stresses that Customer 360 is not a single app but the whole set of customer-facing applications.",
+   "source": "articles/clouds-and-products/customer-360.md",
+   "evidence": "Trailhead stresses that it is not a single app"
+  },
+  {
+   "claim": "Customer 360 includes Sales, Service, Marketing, Commerce, Revenue, Field Service, Industries and related apps.",
+   "source": "articles/clouds-and-products/customer-360.md",
+   "evidence": "Service, Marketing, Commerce, Revenue, Field Service, Industries and related apps"
+  },
+  {
+   "claim": "The promise behind Customer 360 is that every employee works from one shared view of each customer.",
+   "source": "articles/clouds-and-products/customer-360.md",
+   "evidence": "every employee works from one shared view of each customer"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/customer-360.md",
+   "id": "kt:customer-360",
+   "title": "Customer 360",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "469494193857af579c161e5085b98997948b2be7"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

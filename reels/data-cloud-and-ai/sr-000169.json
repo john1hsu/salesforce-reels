@@ -1,0 +1,160 @@
+{
+ "id": "sr-000169",
+ "title": "Bolt's custom card and the misspelled name",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "bolt",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Bolt's agent action shows the plain default UI.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 75
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Custom Lightning types bring up to three parts: schema, editor, renderer.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 75,
+     "anim": "jump",
+     "emote": "!",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "anim": "bob"
+    }
+   ],
+   "sign": "3 PARTS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Catch: only for actions whose input or output is an Apex class.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 72
+    }
+   ],
+   "sign": "APEX ONLY",
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex misspells one name. Silent fallback to the plain UI.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 52,
+     "anim": "bob"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Bolt announces: I followed the names exactly.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 78,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "By default Agentforce renders action inputs and outputs with a generic UI.",
+   "source": "articles/data-cloud-and-ai/agentforce-custom-lightning-types.md",
+   "evidence": "By default Agentforce renders action inputs and outputs with a generic UI"
+  },
+  {
+   "claim": "Each custom Lightning type is built from up to three artifacts: a schema, an editor and a renderer.",
+   "source": "articles/data-cloud-and-ai/agentforce-custom-lightning-types.md",
+   "evidence": "Each type is built from up to three artifacts"
+  },
+  {
+   "claim": "The override applies only to agent actions whose input or output is an Apex class.",
+   "source": "articles/data-cloud-and-ai/agentforce-custom-lightning-types.md",
+   "evidence": "applies only to agent actions whose input or output is an Apex class"
+  },
+  {
+   "claim": "If names don't line up exactly, the action silently falls back to the default UI.",
+   "source": "articles/data-cloud-and-ai/agentforce-custom-lightning-types.md",
+   "evidence": "A mismatch silently falls back to the default UI"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-custom-lightning-types.md",
+   "id": "kt:agentforce-custom-lightning-types",
+   "title": "Custom Lightning Types",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "4ed0dab308f9ac0f7a1a1c76dccd3b08044364c5"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}

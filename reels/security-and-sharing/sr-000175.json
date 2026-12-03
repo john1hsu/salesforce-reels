@@ -1,0 +1,138 @@
+{
+ "id": "sr-000175",
+ "title": "The password in the case notes",
+ "style": "story",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex pastes a password into a Case description. Handy!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70
+    },
+    {
+     "id": "key",
+     "x": 70,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Attackers who stole CRM data in 2025 searched the records for exactly that.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "anim": "shake"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "zap"
+  },
+  {
+   "say": "One secret in a note turns a CRM breach into a breach of other systems.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 60,
+     "anim": "shake"
+    },
+    {
+     "id": "cloud",
+     "x": 82,
+     "y": 25,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BLAST RADIUS",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips her coffee. Secrets belong in a vault, not a Case.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 75
+    },
+    {
+     "id": "lock",
+     "x": 75,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Two campaign patterns dominated Salesforce-related data theft in 2025.",
+   "source": "articles/security-and-sharing/data-breach-risk.md",
+   "evidence": "Two campaign patterns dominated Salesforce-related data theft in 2025"
+  },
+  {
+   "claim": "Attackers searched the stolen records for secrets such as keys and passwords.",
+   "source": "articles/security-and-sharing/data-breach-risk.md",
+   "evidence": "searched the stolen records for secrets such as AWS keys, passwords"
+  },
+  {
+   "claim": "Secrets pasted into Case descriptions or notes turn a CRM breach into a breach of other systems.",
+   "source": "articles/security-and-sharing/data-breach-risk.md",
+   "evidence": "turn a CRM breach into a breach of other systems"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/data-breach-risk.md",
+   "id": "kt:data-breach-risk",
+   "title": "Data Breach Risk",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "3e24baf5a8744603eed47cc5d1ba908d80b8d483"
+  }
+ ],
+ "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "verified_release": "Winter '27",
+ "created": "2026-12-03",
+ "status": "active"
+}
