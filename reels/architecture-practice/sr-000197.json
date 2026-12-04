@@ -1,0 +1,148 @@
+{
+ "id": "sr-000197",
+ "title": "Dress rehearsal for go-live night",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants go-live this weekend. Just a quick switch.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 45,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 78,
+     "y": 45
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie insists on a mock cutover: a full dress rehearsal before the real night.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 88,
+     "scale": 2
+    }
+   ],
+   "sign": "MOCK CUTOVER",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Same data volumes, same people, same steps, same timings. Repeat until it runs clean.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "run"
+    },
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "spin"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 22,
+     "anim": "spin"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Then they rehearse the rollback. The emergency brake gets tested too.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A mock cutover is a dress rehearsal in a test environment before the real cutover.",
+   "source": "articles/architecture-practice/cutover-plan.md",
+   "evidence": "recommends a mock cutover, a dress rehearsal in a test environment"
+  },
+  {
+   "claim": "The rehearsal uses the same data volumes, tools, people, steps and timings, repeated until it runs cleanly.",
+   "source": "articles/architecture-practice/cutover-plan.md",
+   "evidence": "the same data volumes, tools, people, steps and timings"
+  },
+  {
+   "claim": "The rollback procedure, called the emergency brake, is tested separately.",
+   "source": "articles/architecture-practice/cutover-plan.md",
+   "evidence": "separately tests the rollback procedure, which it calls the emergency brake"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/cutover-plan.md",
+   "id": "kt:cutover-plan",
+   "title": "Cutover Plan",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "57c790c0d4c8cae39326996a02e3a4a4d0493927"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

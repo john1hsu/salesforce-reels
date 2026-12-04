@@ -1,0 +1,141 @@
+{
+ "id": "sr-000190",
+ "title": "The busiest page in the org",
+ "style": "story",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny adds Next Best Action to the busiest record page in the org.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 72,
+     "y": 55
+    },
+    {
+     "id": "desk",
+     "x": 72,
+     "scale": 4
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Each org gets five thousand strategy requests a month, free.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 70,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "5,000 / MONTH",
+   "sfx": "coin"
+  },
+  {
+   "say": "But every load or refresh of that page counts as one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 60,
+     "y": 35,
+     "anim": "fly-right"
+    },
+    {
+     "id": "coin",
+     "x": 75,
+     "y": 50,
+     "anim": "fly-right"
+    },
+    {
+     "id": "clock",
+     "x": 85,
+     "y": 25,
+     "anim": "spin"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "zap"
+  },
+  {
+   "say": "Busy pages burn the free allowance fast. Gus blows the whistle. Penny sulks.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "sign": "ALLOWANCE GONE",
+   "fx": "alarm",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Each org gets 5,000 Next Best Action strategy requests a month at no charge.",
+   "source": "articles/automation/einstein-next-best-action.md",
+   "evidence": "Each org gets 5,000 strategy requests a month at no charge"
+  },
+  {
+   "claim": "Every load or refresh of a page with the Next Best Action component is a request.",
+   "source": "articles/automation/einstein-next-best-action.md",
+   "evidence": "Every load or refresh of a page with the component is a request"
+  },
+  {
+   "claim": "Busy record pages can burn through the free allocation quickly.",
+   "source": "articles/automation/einstein-next-best-action.md",
+   "evidence": "Busy record pages can burn through the free allocation quickly"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/einstein-next-best-action.md",
+   "id": "kt:einstein-next-best-action",
+   "title": "Einstein Next Best Action",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "20a66bb41053aa5d3c74eedd1b6f1a1edcc96cd2"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

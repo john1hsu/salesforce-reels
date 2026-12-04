@@ -1,0 +1,117 @@
+{
+ "id": "sr-000192",
+ "title": "Pale grey is not a colour scheme",
+ "style": "fact",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants pale grey text on a white page. Very elegant.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 45,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 78,
+     "y": 55
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie's whiteboard: normal text needs at least four and a half to one contrast.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68,
+     "anim": "drop"
+    }
+   ],
+   "sign": "TEXT 4.5:1",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Large text and meaningful graphics, like icons and borders, need at least three to one.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 2
+    }
+   ],
+   "sign": "LARGE 3:1",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny picks dark grey. Still elegant. Now readable.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 45,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "WCAG 2.2 calls for contrast of at least 4.5:1 for normal text and 3:1 for large text.",
+   "source": "articles/public-sector-and-compliance/digital-accessibility.md",
+   "evidence": "at least 4.5:1 for normal text and 3:1 for large text"
+  },
+  {
+   "claim": "The 3:1 minimum also covers meaningful graphics such as icons and input borders.",
+   "source": "articles/public-sector-and-compliance/digital-accessibility.md",
+   "evidence": "meaningful graphics such as icons and input borders"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/digital-accessibility.md",
+   "id": "kt:digital-accessibility",
+   "title": "Digital Accessibility",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "9863914d8027ca17f14795ee6b8d5baadc21f52a"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

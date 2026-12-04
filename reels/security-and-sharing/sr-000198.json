@@ -1,0 +1,147 @@
+{
+ "id": "sr-000198",
+ "title": "The ID number hiding in the notes",
+ "style": "fact",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "ada",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Someone typed an ID number into a Notes field. Nobody knows where.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 75,
+     "anim": "bob"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Data Detect reads the values stored in text fields, not just the metadata.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 65,
+     "y": 45,
+     "anim": "pulse"
+    },
+    {
+     "id": "database",
+     "x": 82
+    }
+   ],
+   "sign": "SCAN VALUES",
+   "fx": "sparkle",
+   "sfx": "zap"
+  },
+  {
+   "say": "It ships twenty-one ready-made rules, plus your own regex patterns.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 52,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "21 RULES",
+   "sfx": "powerup"
+  },
+  {
+   "say": "It only finds, though. It doesn't block, encrypt or mask anything.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 25,
+     "y": 50,
+     "scale": 2
+    },
+    {
+     "id": "shield",
+     "x": 75
+    }
+   ],
+   "sign": "FINDER, NOT GUARD",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Unlike a metadata review, Data Detect inspects the values stored in fields.",
+   "source": "articles/security-and-sharing/data-detect.md",
+   "evidence": "Data Detect inspects the values stored in fields"
+  },
+  {
+   "claim": "Salesforce ships 21 pre-configured detection rules for Data Detect.",
+   "source": "articles/security-and-sharing/data-detect.md",
+   "evidence": "Salesforce ships 21 pre-configured detection rules"
+  },
+  {
+   "claim": "Admins can add custom detection patterns written as regular expressions.",
+   "source": "articles/security-and-sharing/data-detect.md",
+   "evidence": "custom patterns written as regular expressions"
+  },
+  {
+   "claim": "Data Detect is a discovery tool: it does not block entry, encrypt or mask values.",
+   "source": "articles/security-and-sharing/data-detect.md",
+   "evidence": "it does not itself block entry, encrypt or mask values"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/data-detect.md",
+   "id": "kt:data-detect",
+   "title": "Data Detect",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "4b9e44b67ae8175f96893f841d32646c8c6f7a66"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

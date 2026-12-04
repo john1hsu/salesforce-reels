@@ -1,0 +1,143 @@
+{
+ "id": "sr-000183",
+ "title": "The SOAP door with no bouncer",
+ "style": "story",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex exposes an Apex method as a SOAP web service. Global class, static method, done.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "A partner app calls it. The method runs in system context.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 40,
+     "anim": "fly-left"
+    },
+    {
+     "id": "gear",
+     "x": 60,
+     "y": 55,
+     "anim": "spin"
+    }
+   ],
+   "sign": "SYSTEM CONTEXT",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Sharing, object permissions, field-level security: all ignored by default.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 68,
+     "anim": "shake"
+    },
+    {
+     "id": "lock",
+     "x": 82,
+     "y": 50,
+     "anim": "drop"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips her coffee: declare it with sharing, and code the field checks yourself.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 22,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A class with webservice methods must be global and the methods must be static.",
+   "source": "articles/integration/apex-soap-web-services.md",
+   "evidence": "the methods themselves must be static"
+  },
+  {
+   "claim": "Custom webservice methods run in system context, regardless of object permissions, field-level security or sharing.",
+   "source": "articles/integration/apex-soap-web-services.md",
+   "evidence": "regardless of object permissions, field-level security or sharing"
+  },
+  {
+   "claim": "Sharing is enforced only with sharing declared, and object and field checks must be coded explicitly.",
+   "source": "articles/integration/apex-soap-web-services.md",
+   "evidence": "object and field checks have to be coded explicitly"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/apex-soap-web-services.md",
+   "id": "kt:apex-soap-web-services",
+   "title": "Apex SOAP Web Services",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "b4ff424a85398751fcdacbc860149b593f8c36de"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

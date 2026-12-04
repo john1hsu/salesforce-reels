@@ -1,0 +1,117 @@
+{
+ "id": "sr-000184",
+ "title": "Thirty-two tabs and a full beach",
+ "style": "fact",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "archie",
+  "penny",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Archie ships a Lightning app with thirty-two navigation items. Generous!",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70
+    }
+   ],
+   "sign": "32 ITEMS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny starts adding her favourite tabs. Eighteen later, the bar refuses more.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 20,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 80,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Gus appears. Users cannot personalize a navigation bar past fifty items.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 68,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "!"
+    }
+   ],
+   "sign": "NAV MAX: 50",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Every item the admin ships is one less towel for the user.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 45,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Users cannot personalize a navigation bar beyond 50 items.",
+   "source": "articles/platform-architecture/app-manager.md",
+   "evidence": "Users cannot personalize a navigation bar beyond 50 items"
+  },
+  {
+   "claim": "An app shipped with 32 navigation items leaves room for 18 personal additions.",
+   "source": "articles/platform-architecture/app-manager.md",
+   "evidence": "an app shipped with 32 items leaves room for 18 personal additions"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/app-manager.md",
+   "id": "kt:app-manager",
+   "title": "App Manager",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "495b061d1302b8960a6367179429a2692fd6f58b"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

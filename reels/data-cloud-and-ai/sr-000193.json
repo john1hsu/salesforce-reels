@@ -1,0 +1,153 @@
+{
+ "id": "sr-000193",
+ "title": "Haggling with a robot in a saloon",
+ "style": "humor",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Big negotiation tomorrow. Dex opens Sales Coach on the opportunity.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "talk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 75,
+     "y": 45
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt plays the buyer on Dex's real deal. Bolt announces: haggling now.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 68,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sign": "ROLE-PLAY",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada added one instruction: the buyer brings up a rival's lower price. Dex sweats.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 20,
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 45,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 90
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Then stage-specific feedback. Dex can rerun it as often as he likes.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In a role-play, Sales Coach simulates the customer or buyer on the rep's actual deal.",
+   "source": "articles/data-cloud-and-ai/agentforce-sales-coach.md",
+   "evidence": "the agent simulates the customer or buyer on the rep's actual deal"
+  },
+  {
+   "claim": "An admin can add a subagent instruction so the simulated buyer in the Negotiation stage raises a competitor's lower price.",
+   "source": "articles/data-cloud-and-ai/agentforce-sales-coach.md",
+   "evidence": "the simulated buyer in the Negotiation stage raises a named competitor's lower price"
+  },
+  {
+   "claim": "Sales Coach returns stage-specific feedback grounded in the deal's CRM data.",
+   "source": "articles/data-cloud-and-ai/agentforce-sales-coach.md",
+   "evidence": "returns stage-specific feedback grounded in the deal's CRM data"
+  },
+  {
+   "claim": "Reps can repeat coaching sessions as often as they like.",
+   "source": "articles/data-cloud-and-ai/agentforce-sales-coach.md",
+   "evidence": "can repeat sessions as often as they like"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-sales-coach.md",
+   "id": "kt:agentforce-sales-coach",
+   "title": "Agentforce Sales Coach",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "9cb71d204cda0e57c973f76068c4d4516d9d86d8"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

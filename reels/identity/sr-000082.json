@@ -127,11 +127,12 @@
    "title": "Connected Apps",
    "domain": "identity",
    "release": "Winter '27",
-   "blob": "ddaa3025bf77af05d8debf5e5641bd30abe39f13"
+   "blob": "30929abededa87ad7f1892da4fad632157558dd4"
   }
  ],
- "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
  "verified_release": "Winter '27",
  "created": "2026-11-28",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-04"
 }

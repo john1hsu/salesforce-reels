@@ -1,0 +1,141 @@
+{
+ "id": "sr-000186",
+ "title": "The category that the XML forgot",
+ "style": "story",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex deploys a data category group from his sandbox. Easy.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 72,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Production had a category his XML didn't list. The deploy deletes it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 68,
+     "anim": "drop"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 84
+    }
+   ],
+   "sign": "MISSING = DELETED",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Its records slide up to the parent. Moved categories can strip visibility too.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada sips her coffee. The advice: create categories in Setup, not by deployment.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 22,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Deploying a DataCategoryGroup deletes categories missing from the XML and re-associates their records with the parent.",
+   "source": "articles/security-and-sharing/data-categories.md",
+   "evidence": "categories missing from the XML are deleted and their records re-associated with the parent"
+  },
+  {
+   "claim": "Moving a category can strip visibility from users who cannot see its new parent.",
+   "source": "articles/security-and-sharing/data-categories.md",
+   "evidence": "moving a category can strip visibility from users who cannot see its new parent"
+  },
+  {
+   "claim": "Salesforce recommends creating data categories in Setup rather than deploying them from a sandbox.",
+   "source": "articles/security-and-sharing/data-categories.md",
+   "evidence": "Salesforce recommends creating categories in Setup rather than deploying them from a sandbox"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/data-categories.md",
+   "id": "kt:data-categories",
+   "title": "Data Categories",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "c2cd76cee19e938400900b8687650f0d34af62f0"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

@@ -1,0 +1,149 @@
+{
+ "id": "sr-000199",
+ "title": "Keep, archive, purge",
+ "style": "fact",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants to keep every order forever. Just in case.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "scale": 4
+    },
+    {
+     "id": "box",
+     "x": 85,
+     "scale": 4
+    },
+    {
+     "id": "box",
+     "x": 78,
+     "y": 55,
+     "scale": 4
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada's retention plan keeps purchase history for seven years, for legal reasons.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70
+    }
+   ],
+   "sign": "KEEP: 7 YEARS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Order detail older than three years gets archived. It no longer matters for warranty claims.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "ARCHIVE: 3+ YRS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Older than seven years? Purged. Ada sips her coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 22,
+     "y": 50,
+     "scale": 2
+    },
+    {
+     "id": "recycle-bin",
+     "x": 58
+    }
+   ],
+   "sign": "PURGE: 7+ YRS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In the retention example, purchase history is kept for seven years for legal reasons.",
+   "source": "articles/data-model/data-management.md",
+   "evidence": "purchase history kept for seven years for legal reasons"
+  },
+  {
+   "claim": "Order detail older than three years is archived because it no longer matters for warranty claims.",
+   "source": "articles/data-model/data-management.md",
+   "evidence": "order detail older than three years archived because it no longer matters for warranty claims"
+  },
+  {
+   "claim": "Order detail older than seven years is purged.",
+   "source": "articles/data-model/data-management.md",
+   "evidence": "order detail older than seven years purged"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-management.md",
+   "id": "kt:data-management",
+   "title": "Data Management",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "bf64209293cc82ec766597cd4cdd021419f20ce9"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

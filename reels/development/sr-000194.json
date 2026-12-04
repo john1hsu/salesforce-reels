@@ -1,0 +1,139 @@
+{
+ "id": "sr-000194",
+ "title": "One parent, many interfaces",
+ "style": "fact",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex wants his new Apex class to extend two parents. Best of both!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 18
+    },
+    {
+     "id": "scroll",
+     "x": 82
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus blows the whistle. In Apex, a class extends exactly one parent.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "sign": "ONE PARENT",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "But that same class can implement any number of interfaces.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 60,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "gear",
+     "x": 78,
+     "y": 55,
+     "anim": "spin"
+    },
+    {
+     "id": "gear",
+     "x": 88,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "INTERFACES: MANY",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie's family tree: one parent, as many interfaces as you like.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 75
+    },
+    {
+     "id": "tree",
+     "x": 15,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Apex allows a class to extend only a single parent class.",
+   "source": "articles/development/apex-inheritance-and-virtual-classes.md",
+   "evidence": "Apex allows a class to extend only a single parent"
+  },
+  {
+   "claim": "An Apex class may implement any number of interfaces.",
+   "source": "articles/development/apex-inheritance-and-virtual-classes.md",
+   "evidence": "it may also implement any number of interfaces"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-inheritance-and-virtual-classes.md",
+   "id": "kt:apex-inheritance-and-virtual-classes",
+   "title": "Apex Inheritance and Virtual Classes",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "222714b2e22fc3946cabb6fa24610c3c1ced5973"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

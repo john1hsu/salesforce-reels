@@ -1,0 +1,155 @@
+{
+ "id": "sr-000181",
+ "title": "Taste one cookie before baking the tray",
+ "style": "humor",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants AI emails for every account. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 20,
+     "y": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 80,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt opens Agentforce Grid. Rows are records, columns are AI steps.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 72,
+     "y": 45,
+     "anim": "grow"
+    }
+   ],
+   "sign": "ROWS x COLUMNS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt announces: running everything! Each AI cell spends Flex Credits.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "spin",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 70,
+     "y": 30,
+     "anim": "fly-right"
+    },
+    {
+     "id": "coin",
+     "x": 80,
+     "y": 50,
+     "anim": "fly-right"
+    },
+    {
+     "id": "coin",
+     "x": 60,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "1 CELL = 1 RUN",
+   "fx": "alarm",
+   "sfx": "coin"
+  },
+  {
+   "say": "Ada sips her coffee. Test a few rows first, then bake the whole tray.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 75,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 22,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Agentforce Grid each row is a record and each column is a step such as a prompt template or LLM instruction.",
+   "source": "articles/data-cloud-and-ai/agentforce-grid.md",
+   "evidence": "each row is a CRM or Data 360 record and each column"
+  },
+  {
+   "claim": "Every row in every AI column is a separate execution, and usage draws down Flex Credits per execution.",
+   "source": "articles/data-cloud-and-ai/agentforce-grid.md",
+   "evidence": "every row in every AI column is a separate execution"
+  },
+  {
+   "claim": "It is worth prototyping on a few rows before running a full grid.",
+   "source": "articles/data-cloud-and-ai/agentforce-grid.md",
+   "evidence": "prototyping on a few rows before running a full sheet"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-grid.md",
+   "id": "kt:agentforce-grid",
+   "title": "Agentforce Grid",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "faea9fd3c9c79a3ec1b9cf3ab55325cf94ef99b1"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

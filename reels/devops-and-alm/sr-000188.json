@@ -1,0 +1,125 @@
+{
+ "id": "sr-000188",
+ "title": "The robot with no browser",
+ "style": "humor",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "bolt",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Bolt runs the team's CI. Every merge, it must log into Salesforce.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 72
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces: clicking Log In now. Problem: a CI job cannot open a browser.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 72,
+     "y": 50,
+     "anim": "shake"
+    }
+   ],
+   "sign": "NO BROWSER",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "So it uses the JWT bearer flow: consumer key, private key file, username.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 62,
+     "y": 45,
+     "anim": "spin"
+    },
+    {
+     "id": "scroll",
+     "x": 80
+    }
+   ],
+   "sign": "JWT BEARER",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt announces: logged in. Dex claps. Nobody touched a mouse.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A CI job cannot open a browser, so it authenticates headlessly with the OAuth JWT bearer flow.",
+   "source": "articles/devops-and-alm/continuous-integration-for-salesforce.md",
+   "evidence": "A CI job cannot open a browser, so it uses the OAuth JWT bearer flow"
+  },
+  {
+   "claim": "The JWT login uses the app's consumer key, the private key file and a username.",
+   "source": "articles/devops-and-alm/continuous-integration-for-salesforce.md",
+   "evidence": "with the app's consumer key, the private key file and a username"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/continuous-integration-for-salesforce.md",
+   "id": "kt:continuous-integration-for-salesforce",
+   "title": "Continuous Integration for Salesforce",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "a40c2102d6222a3ff4a26701fcbcbbf525c08aed"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

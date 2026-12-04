@@ -1,0 +1,130 @@
+{
+ "id": "sr-000182",
+ "title": "The Iterable that wanted fifty million rows",
+ "style": "myth",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "archie",
+  "gus"
+ ],
+ "myth": "Returning a custom Iterable from Batch Apex start escapes the SOQL row limit, just like a QueryLocator.",
+ "beats": [
+  {
+   "say": "Dex swaps his QueryLocator for a custom Iterable. No more row limit, right?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 45,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 78
+    }
+   ],
+   "sign": "MYTH: NO ROW LIMIT",
+   "sfx": "blip"
+  },
+  {
+   "say": "A QueryLocator skips the SOQL row limit, up to fifty million records.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68
+    }
+   ],
+   "sign": "50 MILLION",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus blows the whistle. An Iterable gets no such pass.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie says it depends. Simple query? QueryLocator. Tricky scope? Iterable, limit included.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 15,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A QueryLocator bypasses the SOQL total-rows governor limit and can return up to 50 million records.",
+   "source": "articles/development/apex-custom-iterators.md",
+   "evidence": "can return up to 50 million records"
+  },
+  {
+   "claim": "An Iterable returned from a batch start method does not bypass the SOQL row limit.",
+   "source": "articles/development/apex-custom-iterators.md",
+   "evidence": "an Iterable does not bypass that limit"
+  },
+  {
+   "claim": "Salesforce recommends a QueryLocator for a simple SELECT scope and an Iterable for a complex scope.",
+   "source": "articles/development/apex-custom-iterators.md",
+   "evidence": "recommends a QueryLocator when a simple SELECT defines the scope"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-custom-iterators.md",
+   "id": "kt:apex-custom-iterators",
+   "title": "Apex Custom Iterators",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "ccaccb987a893381c1207bc299701870a499d531"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

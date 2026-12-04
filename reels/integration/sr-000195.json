@@ -1,0 +1,151 @@
+{
+ "id": "sr-000195",
+ "title": "Tiny batches, empty pool",
+ "style": "myth",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "archie",
+  "gus"
+ ],
+ "myth": "Splitting a Bulk API 1.0 load into many tiny batches is the safe way to stay within limits.",
+ "beats": [
+  {
+   "say": "Dex splits his Bulk API 1.0 load into tiny batches. Safer, right?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "scale": 1
+    },
+    {
+     "id": "box",
+     "x": 75,
+     "scale": 1
+    },
+    {
+     "id": "box",
+     "x": 85,
+     "scale": 1
+    }
+   ],
+   "sign": "MYTH: TINY = SAFE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Each batch counts once, any size. The pool is fifteen thousand per rolling twenty-four hours.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 70
+    }
+   ],
+   "sign": "15,000 BATCHES",
+   "sfx": "coin"
+  },
+  {
+   "say": "Busted. Tiny batches drain the pool long before the record ceiling.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: start near ten thousand records a batch. Shrink only on timeouts.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 15,
+     "scale": 4
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Bulk API 1.0 and 2.0 share a pool of 15,000 batches per rolling 24-hour period.",
+   "source": "articles/integration/bulk-api-allocations.md",
+   "evidence": "a pool of 15,000 batches per rolling 24-hour period"
+  },
+  {
+   "claim": "In Bulk API 1.0 every client-created batch counts once regardless of size.",
+   "source": "articles/integration/bulk-api-allocations.md",
+   "evidence": "every client-created batch counts once regardless of size"
+  },
+  {
+   "claim": "Many small batches exhaust the 15,000 pool long before the record ceiling.",
+   "source": "articles/integration/bulk-api-allocations.md",
+   "evidence": "exhausts the 15,000 pool long before the record ceiling"
+  },
+  {
+   "claim": "Start around 10,000 records per batch and shrink only if batches time out.",
+   "source": "articles/integration/bulk-api-allocations.md",
+   "evidence": "start around 10,000 records per batch and shrink only if batches time out"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/bulk-api-allocations.md",
+   "id": "kt:bulk-api-allocations",
+   "title": "Bulk API Allocations",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "165b2c25220242b814ed2fb28b3ee7e1bb31ce35"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

@@ -1,0 +1,143 @@
+{
+ "id": "sr-000191",
+ "title": "The login widget that needed cookies",
+ "style": "story",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex wants a login box right on the company website.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 75,
+     "y": 55
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Embedded Login drops a site's login form onto an external page.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 68
+    },
+    {
+     "id": "key",
+     "x": 68,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Catch: it relies on third-party cookies, which most browsers now block.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 65,
+     "y": 40,
+     "anim": "shake"
+    },
+    {
+     "id": "stop",
+     "x": 82
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "It has been off by default since Summer twenty-four. Archie points to a redirect-based OAuth flow.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 85,
+     "scale": 2
+    }
+   ],
+   "sign": "SUMMER '24: OFF",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Embedded Login uses a JavaScript widget to render an Experience Cloud site's login form on an external page.",
+   "source": "articles/identity/embedded-login.md",
+   "evidence": "a JavaScript widget served by the site renders the login form on the external page"
+  },
+  {
+   "claim": "Embedded Login relies on third-party cookies, which most browsers now block or restrict.",
+   "source": "articles/identity/embedded-login.md",
+   "evidence": "relies on third-party cookies, which most browsers now block or restrict"
+  },
+  {
+   "claim": "Embedded Login has been disabled by default since Summer '24.",
+   "source": "articles/identity/embedded-login.md",
+   "evidence": "disabled by default since Summer '24"
+  },
+  {
+   "claim": "Salesforce Help recommends the web server flow, the user-agent flow or another redirect-based OAuth 2.0 flow instead.",
+   "source": "articles/identity/embedded-login.md",
+   "evidence": "another redirect-based OAuth 2.0 flow instead"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/embedded-login.md",
+   "id": "kt:embedded-login",
+   "title": "Embedded Login",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "302cfd309a5a0f9b7bb2367b6f4bc5e5eee5fd6a"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

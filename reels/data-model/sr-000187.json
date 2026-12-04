@@ -1,0 +1,138 @@
+{
+ "id": "sr-000187",
+ "title": "The weekly export is not a time machine",
+ "style": "myth",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "myth": "Running the weekly Data Export means you have a backup you can restore from.",
+ "beats": [
+  {
+   "say": "Penny relaxes. We run the weekly export, so we have a full backup!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 45,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 78
+    }
+   ],
+   "sign": "MYTH: FULL BACKUP",
+   "sfx": "blip"
+  },
+  {
+   "say": "Not so fast. It is a point-in-time snapshot of CSV files, with no restore tooling.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 88,
+     "scale": 2
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "It can't restore related records across objects, or roll back metadata.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips her coffee. For restorable backups, use Backup and Recover.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 25,
+     "y": 50,
+     "scale": 2
+    },
+    {
+     "id": "shield",
+     "x": 75,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Weekly exports are manual, point-in-time snapshots without automated recovery tools.",
+   "source": "articles/data-model/data-export-service.md",
+   "evidence": "manual, point-in-time snapshots without automated recovery tools"
+  },
+  {
+   "claim": "Weekly exports can't restore related records across objects or roll back metadata.",
+   "source": "articles/data-model/data-export-service.md",
+   "evidence": "can't restore related records across objects or roll back metadata"
+  },
+  {
+   "claim": "For scheduled, restorable backups, use Backup & Recover or an AppExchange tool.",
+   "source": "articles/data-model/data-export-service.md",
+   "evidence": "for scheduled, restorable backups, use Backup & Recover"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-export-service.md",
+   "id": "kt:data-export-service",
+   "title": "Data Export Service",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "e692c584358ea98e2f4f5bdf873d75208848e5a5"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

@@ -1,0 +1,148 @@
+{
+ "id": "sr-000185",
+ "title": "The process map that skipped the actual process",
+ "style": "myth",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "archie",
+  "penny",
+  "dex"
+ ],
+ "myth": "The official training manual shows how a business process really runs.",
+ "beats": [
+  {
+   "say": "Archie maps the process straight from the training manual. Done by lunch?",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 72,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: MANUAL=TRUTH",
+   "sfx": "blip"
+  },
+  {
+   "say": "Then the people doing the work arrive: spreadsheets, side emails, skipped steps.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "archie",
+     "x": 50,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 30,
+     "y": 30,
+     "anim": "fly-right"
+    },
+    {
+     "id": "chart",
+     "x": 70,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Busted. The real process often differs from the official one.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 45,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 75,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "A draft from documents is fine, but the daily experts must correct it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The real business process often differs from the official one.",
+   "source": "articles/architecture-practice/current-state-assessment.md",
+   "evidence": "the real process often differs from the official one"
+  },
+  {
+   "claim": "The real process can be hidden in spreadsheets, email side channels and skipped steps.",
+   "source": "articles/architecture-practice/current-state-assessment.md",
+   "evidence": "hidden in spreadsheets, email side channels, skipped steps"
+  },
+  {
+   "claim": "A draft map from existing documentation is a start, but the people who run the process daily must correct it.",
+   "source": "articles/architecture-practice/current-state-assessment.md",
+   "evidence": "the people who run the process daily must correct it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/current-state-assessment.md",
+   "id": "kt:current-state-assessment",
+   "title": "Current-State Assessment",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "424cda8a04a321f9bf849c10fc43ac2bf57784d7"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

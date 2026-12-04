@@ -1,0 +1,141 @@
+{
+ "id": "sr-000189",
+ "title": "Fifty seats for a two-letter state",
+ "style": "humor",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex builds a data extension. Every text column is fifty characters, even the state code.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "scale": 4
+    },
+    {
+     "id": "box",
+     "x": 85,
+     "scale": 4
+    }
+   ],
+   "sign": "STATE: 50 CHARS",
+   "sfx": "blip"
+  },
+  {
+   "say": "The total of all column lengths should stay under eight thousand.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "sign": "UNDER 8,000",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Twenty columns of one hundred? Fine. Eight of one thousand? Too big.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 62,
+     "scale": 2
+    },
+    {
+     "id": "box",
+     "x": 80,
+     "scale": 6,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada sips her coffee and shrinks the state code to two.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 25,
+     "y": 50,
+     "scale": 2
+    },
+    {
+     "id": "box",
+     "x": 75,
+     "scale": 1,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "STATE: 2",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A two-letter state code column should be 2 characters, not the default 50.",
+   "source": "articles/clouds-and-products/data-extensions.md",
+   "evidence": "a two-letter state code should be 2 characters, not the default 50"
+  },
+  {
+   "claim": "Keep a data extension's total byte size, the sum of its column lengths, under 8,000.",
+   "source": "articles/clouds-and-products/data-extensions.md",
+   "evidence": "Keep a table's total byte size, the sum of its column lengths, under 8,000"
+  },
+  {
+   "claim": "Twenty 100-character columns fit under that size, but eight 1,000-character columns do not.",
+   "source": "articles/clouds-and-products/data-extensions.md",
+   "evidence": "Twenty 100-character columns fit, but eight 1,000-character columns do not"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/data-extensions.md",
+   "id": "kt:data-extensions",
+   "title": "Data Extensions",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "69db5348d709dbde706542629fb33e635b290786"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

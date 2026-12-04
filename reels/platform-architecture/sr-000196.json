@@ -1,0 +1,144 @@
+{
+ "id": "sr-000196",
+ "title": "The External IDs that ate the index seats",
+ "style": "story",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Every new integration, Dex adds another External ID field. Easy self-service keys.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "y": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "key",
+     "x": 82,
+     "y": 50,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Each External ID is indexed too, quietly using a custom index slot.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "ID = INDEX",
+   "sfx": "blip"
+  },
+  {
+   "say": "An object gets twenty-five by default. Then a slow query needs one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true,
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "sign": "25 PER OBJECT",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Slots gone. Archie sighs: one External ID per external system, please.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 45,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 15,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Designating a field as an External ID also indexes it, consuming index capacity on that object.",
+   "source": "articles/platform-architecture/custom-index-limits.md",
+   "evidence": "designating a field as an External ID also indexes it"
+  },
+  {
+   "claim": "By default an object can have at most 25 custom indexes.",
+   "source": "articles/platform-architecture/custom-index-limits.md",
+   "evidence": "by default, an entity can have at most 25 custom indexes"
+  },
+  {
+   "claim": "Reuse one External ID per external system where possible.",
+   "source": "articles/platform-architecture/custom-index-limits.md",
+   "evidence": "Reuse one External ID per external system where possible"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/custom-index-limits.md",
+   "id": "kt:custom-index-limits",
+   "title": "Custom Index Limits",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "575d2919d8b4ae44d30d3c5ae5e9b09ada42ffec"
+  }
+ ],
+ "source_commit": "a066641cb993da0e2b1b505f188c4f5583a8685c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-04",
+ "status": "active"
+}

@@ -709,6 +709,29 @@
     "..kggggggk..",
     "..kkkkkkkk.."
    ]
+  },
+  {
+   "id": "cookie",
+   "description": "Chocolate-chip cookie with a bite taken out",
+   "palette": {
+    "k": "#3b2314",
+    "t": "#d9a05b",
+    "l": "#f0c987",
+    "c": "#5a3220"
+   },
+   "rows": [
+    "...kkkkkk...",
+    "..kllllllk..",
+    ".kltttcttk..",
+    "kltcttttk...",
+    "kltttttk....",
+    "kltttctk....",
+    "klttttttk...",
+    "kltcttttck..",
+    ".kttttcttk..",
+    "..ktttttk...",
+    "...kkkkk...."
+   ]
   }
  ]
 }
