@@ -1,0 +1,130 @@
+{
+ "id": "sr-000211",
+ "title": "Data goes stale before the coffee",
+ "style": "humor",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Ada finishes a huge data cleanup and pours a well-earned campfire coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "campfire",
+     "x": 65
+    },
+    {
+     "id": "coffee",
+     "x": 80,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "On average, every thirty minutes, a hundred twenty business addresses and seventy-five phone numbers change.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 68,
+     "y": 35,
+     "anim": "pulse"
+    },
+    {
+     "id": "phone",
+     "x": 85,
+     "anim": "shake"
+    }
+   ],
+   "sign": "120 + 75 / 30 MIN",
+   "sfx": "zap"
+  },
+  {
+   "say": "By the time the coffee's cold, her data is already aging.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 65,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "fx": "snow",
+   "sfx": "boing"
+  },
+  {
+   "say": "Data quality isn't a spring clean. It's the camp dishes. Every day.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 68,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ALWAYS ON",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On average, 120 business addresses and 75 phone numbers change every 30 minutes.",
+   "source": "articles/data-model/data-quality.md",
+   "evidence": "120 business addresses and 75 phone numbers change every 30 minutes"
+  },
+  {
+   "claim": "Data quality is a continuous practice rather than a one-time cleanup.",
+   "source": "articles/data-model/data-quality.md",
+   "evidence": "quality is a continuous practice rather than a one-time cleanup"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-quality.md",
+   "id": "kt:data-quality",
+   "title": "Data Quality",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "403075235c22dd0147e33be2f61d6c743e0ee184"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

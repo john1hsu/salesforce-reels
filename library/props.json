@@ -732,6 +732,27 @@
     "..ktttttk...",
     "...kkkkk...."
    ]
+  },
+  {
+   "id": "plane",
+   "description": "Small propeller plane, side view",
+   "palette": {
+    "k": "#1a1c2c",
+    "w": "#f4f4f4",
+    "r": "#e23b3b",
+    "b": "#3b6fd6",
+    "c": "#7ec8f2"
+   },
+   "rows": [
+    "kk..............",
+    "krk.............",
+    "krrkkkkkkkkkkk..",
+    "kwwwwwcwcwcwwwk.",
+    "kwwwwwwwwwwwwwwk",
+    ".kkkbbbbbbkkkkk.",
+    "....kbbbbk......",
+    ".....kkkk......."
+   ]
   }
  ]
 }

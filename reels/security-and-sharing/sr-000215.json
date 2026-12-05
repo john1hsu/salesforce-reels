@@ -1,0 +1,142 @@
+{
+ "id": "sr-000215",
+ "title": "The grey Activate button",
+ "style": "story",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Ada creates a DKIM key to sign the org's email. Activate stays grey.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45
+    },
+    {
+     "id": "key",
+     "x": 85,
+     "y": 35
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex mashes it anyway. Still grey.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 78
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "It lights up only once Salesforce can resolve both C-NAME records in your DNS.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 40,
+     "anim": "pulse"
+    },
+    {
+     "id": "scroll",
+     "x": 82,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "2 CNAMES",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada publishes both and activates. From then on, keys rotate every thirty days. No admin needed.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "y": 45,
+     "scale": 2
+    }
+   ],
+   "sign": "ROTATE: 30 DAYS",
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The DKIM key Activate button stays greyed out until Salesforce can resolve both CNAME records correctly.",
+   "source": "articles/security-and-sharing/dkim-keys.md",
+   "evidence": "stays greyed out until Salesforce can resolve both CNAME records correctly"
+  },
+  {
+   "claim": "Salesforce rotates DKIM keys every 30 days with no admin action needed.",
+   "source": "articles/security-and-sharing/dkim-keys.md",
+   "evidence": "Salesforce rotates keys every 30 days"
+  },
+  {
+   "claim": "Activating a DKIM key creates a secondary key for the next rotation, and no admin action is needed.",
+   "source": "articles/security-and-sharing/dkim-keys.md",
+   "evidence": "and no admin action is needed"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/dkim-keys.md",
+   "id": "kt:dkim-keys",
+   "title": "DKIM Keys",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "d03d191659c8d1ad5895e0ff9b03c80aa6b15d36"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

@@ -1,0 +1,144 @@
+{
+ "id": "sr-000208",
+ "title": "Features circling, runway wearing thin",
+ "style": "story",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny's new features circle the airport like planes. All due Friday, naturally.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 60,
+     "y": 25,
+     "anim": "fly-right"
+    },
+    {
+     "id": "plane",
+     "x": 85,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "DUE FRIDAY",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "They land only where the platform already has enough foundation. That's architectural runway.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 60
+    },
+    {
+     "id": "plane",
+     "x": 85,
+     "anim": "drop"
+    }
+   ],
+   "sign": "RUNWAY",
+   "sfx": "powerup"
+  },
+  {
+   "say": "But fast teams, feature pressure and shifting needs keep wearing it down.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "So Archie keeps paving, every increment. Runway is a habit, not a project.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 75,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In SAFe, runway exists when the platforms already contain enough code and infrastructure to support the planned features.",
+   "source": "articles/architecture-practice/architectural-runway.md",
+   "evidence": "the platforms already contain enough code and infrastructure to support the features"
+  },
+  {
+   "claim": "SAFe lists four forces that consume runway, including fast agile teams, pressure for features, changing technology and shifting customer needs.",
+   "source": "articles/architecture-practice/architectural-runway.md",
+   "evidence": "SAFe lists four forces that use it up"
+  },
+  {
+   "claim": "SAFe argues that architecture investment must be continuous rather than occasional.",
+   "source": "articles/architecture-practice/architectural-runway.md",
+   "evidence": "architecture investment must be continuous rather than occasional"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/architectural-runway.md",
+   "id": "kt:architectural-runway",
+   "title": "Architectural Runway",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "cc0b5ba22a1a69582713e9e0fa4824fa139232aa"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

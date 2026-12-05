@@ -1,0 +1,140 @@
+{
+ "id": "sr-000202",
+ "title": "Just enough data by Friday",
+ "style": "story",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs test data in a fresh sandbox. By Friday, naturally.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 75,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "DUE FRIDAY",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex wants to pour in all of production. Real names, real phone numbers.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 70,
+     "anim": "shake"
+    },
+    {
+     "id": "database",
+     "x": 85
+    }
+   ],
+   "fx": "shake",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie suggests seeding: just enough related records, not a clone of everything.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 18
+    }
+   ],
+   "sign": "SEED, DON'T CLONE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Masking disguises sensitive fields but keeps their format. No secrets in the soup.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 65,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 85,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Seeding copies a chosen, related subset of records into a sandbox.",
+   "source": "articles/devops-and-alm/data-mask-and-seed.md",
+   "evidence": "copies a chosen, related subset of records into a sandbox"
+  },
+  {
+   "claim": "Salesforce frames seeding as injecting just enough representative data, as opposed to cloning everything.",
+   "source": "articles/devops-and-alm/data-mask-and-seed.md",
+   "evidence": "as opposed to cloning everything"
+  },
+  {
+   "claim": "Masking rules can alter values while preserving the field's format.",
+   "source": "articles/devops-and-alm/data-mask-and-seed.md",
+   "evidence": "while preserving the field's format"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/data-mask-and-seed.md",
+   "id": "kt:data-mask-and-seed",
+   "title": "Data Mask & Seed",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "554d7825dd98aa8af479af6c100b8cf33784d945"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

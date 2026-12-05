@@ -1,0 +1,142 @@
+{
+ "id": "sr-000219",
+ "title": "Order a portal, get a whole org",
+ "style": "fact",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants an API portal for partners. Dex offers the existing org.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "With API Community Manager, MuleSoft provisions a Salesforce org just for it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "drop"
+    },
+    {
+     "id": "cloud",
+     "x": 70,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sign": "NEW ORG",
+   "fx": "confetti",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Existing Salesforce licenses can't be reused, and one instance connects to one Anypoint organization.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 58,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "sign": "1 TO 1",
+   "sfx": "error"
+  },
+  {
+   "say": "Ask for a portal, receive an entire org. Some assembly required.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "MuleSoft provisions the Salesforce org as part of the API Community Manager license.",
+   "source": "articles/integration/api-community-manager.md",
+   "evidence": "MuleSoft provisions the Salesforce org as part of the ACM license"
+  },
+  {
+   "claim": "Existing Salesforce licenses cannot be reused for API Community Manager.",
+   "source": "articles/integration/api-community-manager.md",
+   "evidence": "existing Salesforce licenses cannot be reused for it"
+  },
+  {
+   "claim": "One API Community Manager instance connects to one Anypoint organization.",
+   "source": "articles/integration/api-community-manager.md",
+   "evidence": "one ACM instance connects to one Anypoint organization"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/api-community-manager.md",
+   "id": "kt:api-community-manager",
+   "title": "API Community Manager",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "1733399fcfb2fa731dcf4741aeed6332b1ee8716"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

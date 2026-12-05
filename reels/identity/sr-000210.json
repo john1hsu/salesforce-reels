@@ -1,0 +1,150 @@
+{
+ "id": "sr-000210",
+ "title": "The site user with no contact",
+ "style": "myth",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "myth": "Every Experience Cloud site user must have a Contact record.",
+ "beats": [
+  {
+   "say": "Penny insists every site user needs a contact record. No exceptions.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 72,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: ALWAYS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada sips her coffee. Contactless users exist: external users with no contact.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle",
+     "emote": "..."
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 45,
+     "scale": 2
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "They need the External Identity license, and the org keeps just the identity.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 65,
+     "y": 40,
+     "anim": "pulse"
+    },
+    {
+     "id": "lock",
+     "x": 82
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "A contact can come later, once they turn out to be real customers.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "ada",
+     "x": 68,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 52,
+     "y": 30
+    }
+   ],
+   "sign": "FACT: OPTIONAL",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A contactless user is an external User record that has no associated Contact.",
+   "source": "articles/identity/contactless-users.md",
+   "evidence": "User record that has no associated Contact"
+  },
+  {
+   "claim": "Contactless users are available only with the External Identity license.",
+   "source": "articles/identity/contactless-users.md",
+   "evidence": "available only with the External Identity license"
+  },
+  {
+   "claim": "With contactless users, the org holds only the identity.",
+   "source": "articles/identity/contactless-users.md",
+   "evidence": "the org holds only the identity"
+  },
+  {
+   "claim": "A contact can be attached later, when the person turns out to be a qualified customer or partner.",
+   "source": "articles/identity/contactless-users.md",
+   "evidence": "A contact can be attached later"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/contactless-users.md",
+   "id": "kt:contactless-users",
+   "title": "Contactless Users",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "03909b247422f00e9b649c8ed6aeba116a0c5847"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

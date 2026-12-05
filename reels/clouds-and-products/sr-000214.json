@@ -1,0 +1,129 @@
+{
+ "id": "sr-000214",
+ "title": "Bolt follows up two hundred fifty times",
+ "style": "humor",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "bolt",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Bolt is told to email support until his case is solved. Literally.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Email two hundred forty-nine. Email two hundred fifty.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 65,
+     "y": 30,
+     "anim": "fly-right"
+    },
+    {
+     "id": "envelope",
+     "x": 80,
+     "y": 45,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "250",
+   "sfx": "coin"
+  },
+  {
+   "say": "Gus whistles. Email-to-Case takes at most two hundred fifty inbound emails per case per day.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "gus",
+     "x": 68,
+     "anim": "enter-right",
+     "flip": true
+    }
+   ],
+   "sign": "MAX 250 / CASE",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "It's a rolling twenty-four hours. Bolt sets a very precise alarm.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Email-to-Case accepts at most 250 inbound emails per case per day.",
+   "source": "articles/clouds-and-products/email-to-case.md",
+   "evidence": "Email-to-Case accepts at most 250 inbound emails per case per day"
+  },
+  {
+   "claim": "The Email-to-Case per-case limit is counted over a rolling 24 hours.",
+   "source": "articles/clouds-and-products/email-to-case.md",
+   "evidence": "counted over a rolling 24 hours"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/email-to-case.md",
+   "id": "kt:email-to-case",
+   "title": "Email-to-Case",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "c868dbe5111a39f730e196a4aaf7e0550cbbbccc"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

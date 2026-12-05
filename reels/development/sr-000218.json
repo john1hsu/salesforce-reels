@@ -1,0 +1,142 @@
+{
+ "id": "sr-000218",
+ "title": "With sharing does not guard fields",
+ "style": "myth",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "Declaring an Apex class with sharing also enforces field-level security.",
+ "beats": [
+  {
+   "say": "Dex adds with sharing to his class. Now the fields are locked down too, right?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 72,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH: FLS TOO",
+   "sfx": "coin"
+  },
+  {
+   "say": "Archie produces a whiteboard out of nowhere.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 85,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Sharing keywords only control record access. They never enforce object or field permissions.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70
+    },
+    {
+     "id": "key",
+     "x": 85,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "For those, use user mode operations or strip inaccessible. Two locks, two keys.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 35
+    },
+    {
+     "id": "key",
+     "x": 52,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FACT: RECORDS ONLY",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Apex sharing keywords never enforce object (CRUD) or field-level permissions; they govern record visibility only.",
+   "source": "articles/development/apex-security-with-sharing.md",
+   "evidence": "Sharing keywords never enforce object (CRUD) or field-level permissions"
+  },
+  {
+   "claim": "Object and field permissions are enforced with user-mode operations, stripInaccessible() or describe checks.",
+   "source": "articles/development/apex-security-with-sharing.md",
+   "evidence": "enforce those with user-mode operations"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-security-with-sharing.md",
+   "id": "kt:apex-security-with-sharing",
+   "title": "Apex Sharing Keywords",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "2f0d39d1761a47b540942f4ac49bd4b8c3083368"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

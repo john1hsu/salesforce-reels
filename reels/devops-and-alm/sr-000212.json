@@ -1,0 +1,146 @@
+{
+ "id": "sr-000212",
+ "title": "Nothing found is not nothing there",
+ "style": "myth",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "If the Dependency API returns no results, the component is unused and safe to delete.",
+ "beats": [
+  {
+   "say": "The Dependency API says nothing uses Dex's old Apex class. Delete time!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 72
+    },
+    {
+     "id": "scroll",
+     "x": 55,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "MYTH: UNUSED",
+   "sfx": "coin"
+  },
+  {
+   "say": "The API is still beta, and its coverage is incomplete.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 85
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "An empty answer means no known dependency. Not proof it's unused.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 40,
+     "anim": "bob"
+    },
+    {
+     "id": "server",
+     "x": 85
+    }
+   ],
+   "sign": "FACT: NO KNOWN",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie's verdict: it depends. Maybe on something the API can't see.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod",
+     "emote": "star"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 52,
+     "anim": "bob"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce still labels the Dependency API a beta.",
+   "source": "articles/devops-and-alm/dependency-api.md",
+   "evidence": "Salesforce still labels it a beta"
+  },
+  {
+   "claim": "The Dependency API's coverage of metadata types is incomplete.",
+   "source": "articles/devops-and-alm/dependency-api.md",
+   "evidence": "Coverage of metadata types is incomplete"
+  },
+  {
+   "claim": "An empty result should be treated as no known dependency, not proof that a component is unused.",
+   "source": "articles/devops-and-alm/dependency-api.md",
+   "evidence": "not proof that a component is unused"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/dependency-api.md",
+   "id": "kt:dependency-api",
+   "title": "Dependency API",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "1874680b20fe814f7e43e096ae8061a0b6e51a51"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

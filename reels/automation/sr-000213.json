@@ -1,0 +1,129 @@
+{
+ "id": "sr-000213",
+ "title": "Email alerts outlive workflow rules",
+ "style": "myth",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "myth": "Email alerts are being retired along with workflow rules.",
+ "beats": [
+  {
+   "say": "Penny hears workflow rules are retiring. So email alerts are doomed too, right?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "talk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "sign": "MYTH: DOOMED",
+   "sfx": "boing"
+  },
+  {
+   "say": "Dex starts rewriting every alert in Apex.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 72,
+     "y": 50
+    }
+   ],
+   "fx": "shake",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada stops him. Email alerts aren't being deprecated along with workflow rules.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Flows fire them today. They're the most fully featured way to send email from a flow.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 68,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "FACT: STILL HERE",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Email alerts, as actions, are not being deprecated along with workflow rules.",
+   "source": "articles/automation/email-alerts.md",
+   "evidence": "actions are not being deprecated along with workflow rules"
+  },
+  {
+   "claim": "Trailhead recommends an email alert as the most fully featured way to send email from a flow.",
+   "source": "articles/automation/email-alerts.md",
+   "evidence": "the most fully featured way to send email from a flow"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/email-alerts.md",
+   "id": "kt:email-alerts",
+   "title": "Email Alerts",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "a5a8633bb7a8db3b046d4fea7146efb138f370ae"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

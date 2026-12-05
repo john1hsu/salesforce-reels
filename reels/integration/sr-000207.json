@@ -1,0 +1,125 @@
+{
+ "id": "sr-000207",
+ "title": "Published is not received",
+ "style": "myth",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "myth": "A successful publish to an Anypoint MQ exchange means a queue received the message.",
+ "beats": [
+  {
+   "say": "Dex publishes to an Anypoint MQ exchange. Success! So a queue definitely got it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "MYTH: DELIVERED",
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny asks which queue. Dex goes very quiet.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A successful publish only means the broker accepted the message. Not that any queue received it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 60
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "It's a mail slot that says thank you. Check your bindings.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "anim": "drop"
+    },
+    {
+     "id": "magnifier",
+     "x": 85,
+     "y": 40
+    }
+   ],
+   "sign": "FACT: CHECK BINDS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A successful publish to an Anypoint MQ exchange means only that the broker accepted the message, not that any queue received it.",
+   "source": "articles/integration/anypoint-mq.md",
+   "evidence": "the broker accepted the message, not that any queue received it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/anypoint-mq.md",
+   "id": "kt:anypoint-mq",
+   "title": "Anypoint MQ",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "95df5e68d703420c470b4026dd8d77e4c52a95a7"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

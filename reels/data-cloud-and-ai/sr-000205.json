@@ -1,0 +1,135 @@
+{
+ "id": "sr-000205",
+ "title": "Renamed overnight, no exam required",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex earned the AI Specialist credential and framed it proudly.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "AI SPECIALIST",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "In March twenty twenty-five, Salesforce renamed it Agentforce Specialist.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 72,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "AGENTFORCE SPEC.",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Existing holders were converted to the new credential. No new exam.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "jump",
+     "emote": "heart"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ada sips her coffee: skip the yearly maintenance module, though, and it expires.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 68,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "EVERY YEAR",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce renamed the AI Specialist credential the Certified Agentforce Specialist, with registration opening on March 3, 2025.",
+   "source": "articles/data-cloud-and-ai/agentforce-specialist-certification.md",
+   "evidence": "renamed it the Certified Agentforce Specialist with registration opening on March 3, 2025"
+  },
+  {
+   "claim": "Existing AI Specialist holders were converted to the new credential without a new exam.",
+   "source": "articles/data-cloud-and-ai/agentforce-specialist-certification.md",
+   "evidence": "converted existing AI Specialist holders to the new credential without a new exam"
+  },
+  {
+   "claim": "Holders must complete the release maintenance module once a year, or the credential expires.",
+   "source": "articles/data-cloud-and-ai/agentforce-specialist-certification.md",
+   "evidence": "once a year, or it expires"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-specialist-certification.md",
+   "id": "kt:agentforce-specialist-certification",
+   "title": "Agentforce Specialist Certification",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "27bd9aec3d051b9a5a766f3299878c04eedf9e38"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

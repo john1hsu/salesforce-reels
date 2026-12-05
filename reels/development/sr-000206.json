@@ -1,0 +1,135 @@
+{
+ "id": "sr-000206",
+ "title": "One burnt record, whole tray rejected",
+ "style": "humor",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex bakes a tray of two hundred records. One is burnt.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 65,
+     "anim": "bob"
+    },
+    {
+     "id": "flame",
+     "x": 82,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "200 RECORDS",
+   "sfx": "blip"
+  },
+  {
+   "say": "A plain insert statement is all-or-none. One failure, whole tray rejected.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada calls Database insert with all-or-none set to false.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 55,
+     "y": 50
+    }
+   ],
+   "sign": "ALLORNONE=FALSE",
+   "sfx": "zap"
+  },
+  {
+   "say": "The good records commit, and the burnt one comes back with its error. Partial success.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 52,
+     "y": 40,
+     "anim": "rise"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A DML statement is all-or-none: if any record fails, Apex throws an exception.",
+   "source": "articles/development/apex-dml.md",
+   "evidence": "A DML statement is all-or-none: if any record fails, Apex throws"
+  },
+  {
+   "claim": "Database methods take an optional allOrNone Boolean; set to false, valid records commit and failures are reported instead of thrown.",
+   "source": "articles/development/apex-dml.md",
+   "evidence": "committing the valid records and reporting the failures instead of throwing"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-dml.md",
+   "id": "kt:apex-dml",
+   "title": "Apex DML",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "d68a6d8c8cc7f1b7a8c5b9fb430a41b7c4f4fcb0"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

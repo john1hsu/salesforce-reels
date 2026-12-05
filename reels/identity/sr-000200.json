@@ -1,0 +1,150 @@
+{
+ "id": "sr-000200",
+ "title": "Bolt's badge without a key",
+ "style": "humor",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "bolt",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt gets an asset token: a signed badge that tells the backend, this device is me.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 72,
+     "y": 40,
+     "anim": "pulse"
+    },
+    {
+     "id": "server",
+     "x": 88
+    }
+   ],
+   "sign": "ASSET TOKEN",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Dex skipped the confirmation key. Bolt drops the badge.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 60,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 80,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Now anyone holding it can use it. Even the coffee machine.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 65,
+     "anim": "bob"
+    },
+    {
+     "id": "key",
+     "x": 80,
+     "anim": "spin"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada adds the key. Now Bolt must sign with its private key. Proof!",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "PROOF!",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An asset token is a JWT that identifies the device to a backend service.",
+   "source": "articles/identity/asset-token-flow.md",
+   "evidence": "identifies the device to a backend service"
+  },
+  {
+   "claim": "Omitting the cnf claim means anyone holding the asset token can present it.",
+   "source": "articles/identity/asset-token-flow.md",
+   "evidence": "omitting it means anyone holding the asset token can present it"
+  },
+  {
+   "claim": "When the cnf key is present, the actor token must be signed by the matching private key, giving proof of possession.",
+   "source": "articles/identity/asset-token-flow.md",
+   "evidence": "the actor token must be signed by the matching private key"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/asset-token-flow.md",
+   "id": "kt:asset-token-flow",
+   "title": "OAuth 2.0 Asset Token Flow",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "0be48e9bc35bdce6e36329db5488380470af8784"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

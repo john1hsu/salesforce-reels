@@ -1,0 +1,138 @@
+{
+ "id": "sr-000216",
+ "title": "Whose job is EU accessibility",
+ "style": "fact",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny opens an EU web shop on Salesforce. Accessibility is Salesforce's job, right?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 72,
+     "y": 50
+    }
+   ],
+   "sign": "WEB SHOP: OPEN",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Salesforce aims its products at W-C-A-G two point two, double A.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "WCAG 2.2 AA",
+   "sfx": "coin"
+  },
+  {
+   "say": "Under the European Accessibility Act, the duty sits with the service provider: usually the customer.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Custom components and email templates are Penny's homework. Due Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 72,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "YOU TEST IT",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The European Accessibility Act covers e-commerce services provided to consumers.",
+   "source": "articles/public-sector-and-compliance/european-accessibility-act.md",
+   "evidence": "e-books with their dedicated software, and e-commerce services"
+  },
+  {
+   "claim": "Salesforce aims for WCAG 2.2 AA conformance in its products.",
+   "source": "articles/public-sector-and-compliance/european-accessibility-act.md",
+   "evidence": "it aims for WCAG 2.2 AA conformance"
+  },
+  {
+   "claim": "Under the EAA the obligation sits with the economic operator providing the covered service, usually the Salesforce customer.",
+   "source": "articles/public-sector-and-compliance/european-accessibility-act.md",
+   "evidence": "the obligation sits with the economic operator providing the covered service"
+  },
+  {
+   "claim": "Custom components, themes and email templates have to be tested by the implementer.",
+   "source": "articles/public-sector-and-compliance/european-accessibility-act.md",
+   "evidence": "have to be tested by the implementer"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/european-accessibility-act.md",
+   "id": "kt:european-accessibility-act",
+   "title": "European Accessibility Act",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "47913af250a9690bc5cad872a3a63001e8d17cad"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

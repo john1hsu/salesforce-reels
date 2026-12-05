@@ -1,0 +1,139 @@
+{
+ "id": "sr-000217",
+ "title": "Simulate first, then the real thing",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex previews his new agent, Bolt, in Agentforce Studio.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "float"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50,
+     "y": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "In Simulate mode, Bolt uses mock data. No actions run, nothing changes.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "float",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 75,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SIMULATE",
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Dex flips to Live Test. Bolt announces: running real actions now.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "spin",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 20,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 78,
+     "anim": "rise"
+    }
+   ],
+   "sign": "LIVE TEST",
+   "fx": "alarm",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Live Test runs real actions and changes real org data. Ada slowly lowers her mug.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle",
+     "emote": "..."
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 88,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In the Agentforce Builder preview, Simulate uses mock data without enforcing permissions, running actions or changing data.",
+   "source": "articles/data-cloud-and-ai/agentforce-studio.md",
+   "evidence": "checks configuration using mock data without enforcing permissions, running actions or changing data"
+  },
+  {
+   "claim": "Live Test runs real actions and changes org data.",
+   "source": "articles/data-cloud-and-ai/agentforce-studio.md",
+   "evidence": "runs real actions and changes org data"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-studio.md",
+   "id": "kt:agentforce-studio",
+   "title": "Agentforce Studio",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "cacb396d0c5d5df50a9a9b5c3035f62cfd31dfee"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

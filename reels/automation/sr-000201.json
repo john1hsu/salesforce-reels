@@ -1,0 +1,136 @@
+{
+ "id": "sr-000201",
+ "title": "The app switch is not a key",
+ "style": "myth",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "myth": "Turning on the Automation Lightning App lets users build and activate flows.",
+ "beats": [
+  {
+   "say": "Penny switches on the Automation app. So now everyone can build flows, right?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 75,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "MYTH: OPEN TO ALL",
+   "sfx": "fanfare",
+   "fx": "confetti"
+  },
+  {
+   "say": "Dex sprints in. The door stays shut.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 72
+    },
+    {
+     "id": "lock",
+     "x": 72,
+     "y": 50,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Gus whistles. Switching the app on grants no flow access by itself.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "gus",
+     "x": 68,
+     "anim": "enter-right",
+     "flip": true
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Building flows needs the Manage Flow permission. The app is the stadium, not the ticket.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 55,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FACT: MANAGE FLOW",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Turning on the Automation Lightning App doesn't grant flow access by itself.",
+   "source": "articles/automation/automation-lightning-app.md",
+   "evidence": "Turning the app on doesn't grant flow access by itself"
+  },
+  {
+   "claim": "Creating, editing, activating or deactivating flows in the app needs the Manage Flow permission.",
+   "source": "articles/automation/automation-lightning-app.md",
+   "evidence": "needs the Manage Flow permission"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/automation-lightning-app.md",
+   "id": "kt:automation-lightning-app",
+   "title": "Automation Lightning App",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "a284457e980c150b63f7c35f2203dc9b150ecccf"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

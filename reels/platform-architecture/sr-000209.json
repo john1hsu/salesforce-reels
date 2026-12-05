@@ -1,0 +1,144 @@
+{
+ "id": "sr-000209",
+ "title": "The index that skips the blanks",
+ "style": "fact",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex filters a giant object for records where a field is empty. It crawls.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 68,
+     "y": 45,
+     "anim": "bob"
+    },
+    {
+     "id": "database",
+     "x": 85
+    }
+   ],
+   "fx": "dark",
+   "sfx": "blip"
+  },
+  {
+   "say": "By default, an index leaves out blank rows. So that filter scans everything.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 55,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FULL SCAN",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Support can enable null rows on a custom index, which then gets rebuilt.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 72,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "NULLS: ON",
+   "sfx": "powerup"
+  },
+  {
+   "say": "An index of everything, except the nothing. Until you ask.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 35,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "By default an index omits rows where the field is empty.",
+   "source": "articles/platform-architecture/custom-indexes.md",
+   "evidence": "By default an index omits rows where the field is empty"
+  },
+  {
+   "claim": "A filter for null values on a field whose index omits nulls forces a full scan.",
+   "source": "articles/platform-architecture/custom-indexes.md",
+   "evidence": "forces a full scan"
+  },
+  {
+   "claim": "Support can enable null rows on a custom index, but an existing index must be explicitly enabled and rebuilt.",
+   "source": "articles/platform-architecture/custom-indexes.md",
+   "evidence": "an existing index has to be explicitly enabled and rebuilt"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/custom-indexes.md",
+   "id": "kt:custom-indexes",
+   "title": "Custom Indexes",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "ac15df44223bc6dbf03ec731e1411f7c9b5437b9"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

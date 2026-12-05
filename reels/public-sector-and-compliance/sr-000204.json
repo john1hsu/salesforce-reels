@@ -1,0 +1,139 @@
+{
+ "id": "sr-000204",
+ "title": "Where did impact levels one and three go",
+ "style": "fact",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "DoD impact levels go two, four, five, six. Dex asks where one and three went.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 72,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "IL 2 4 5 6",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie explains: the old model had six levels.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 15
+    }
+   ],
+   "sign": "1 2 3 4 5 6",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "In twenty fifteen, the SRG folded one and three into the next level up.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 85,
+     "anim": "drop"
+    }
+   ],
+   "sign": "6 BECOMES 4",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "The numbers stayed anyway. Like a hotel that skips two floors.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "sulk",
+     "emote": "..."
+    },
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 52
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The DoD Cloud Computing SRG collapsed the six levels of the earlier Cloud Security Model into four.",
+   "source": "articles/public-sector-and-compliance/dod-cloud-computing-srg.md",
+   "evidence": "The SRG collapsed the six levels into four"
+  },
+  {
+   "claim": "The first Cloud Computing SRG replaced the Cloud Security Model in January 2015.",
+   "source": "articles/public-sector-and-compliance/dod-cloud-computing-srg.md",
+   "evidence": "Cloud Computing SRG (v1r1) replaced it in January 2015"
+  },
+  {
+   "claim": "Old levels 1 and 3 were folded into the next level up, but the numbers 2, 4, 5 and 6 were kept.",
+   "source": "articles/public-sector-and-compliance/dod-cloud-computing-srg.md",
+   "evidence": "folding old levels 1 and 3 into the next level up"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/dod-cloud-computing-srg.md",
+   "id": "kt:dod-cloud-computing-srg",
+   "title": "DoD Cloud Computing Security Requirements Guide",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "2c2acefbede6db30e257a462648b23d3ca787910"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}

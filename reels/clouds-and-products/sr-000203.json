@@ -1,0 +1,133 @@
+{
+ "id": "sr-000203",
+ "title": "Drip-feed dispatch, one course at a time",
+ "style": "humor",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex is on field duty. Twelve jobs land on his phone at once.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 72,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "sign": "12 JOBS!?",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada turns on drip-feed dispatching. Now jobs arrive like courses at a fancy dinner.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50,
+     "y": 50
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "A set number at a time. The next job comes only after he finishes this one.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 45,
+     "anim": "nod",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 75,
+     "y": 40,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "NEXT, PLEASE",
+   "sfx": "coin"
+  },
+  {
+   "say": "No dessert until you finish your appointment.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 68,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Drip-feed dispatching releases a set number of appointments at a time.",
+   "source": "articles/clouds-and-products/dispatcher-console.md",
+   "evidence": "releases a set number of appointments at a time"
+  },
+  {
+   "claim": "With drip-feed dispatching, a worker gets the next job only after finishing the current one.",
+   "source": "articles/clouds-and-products/dispatcher-console.md",
+   "evidence": "a worker gets the next job only after finishing the current one"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/dispatcher-console.md",
+   "id": "kt:dispatcher-console",
+   "title": "Dispatcher Console",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "5e22a1b15a39b657e31ecade1938a16f414c1a0c"
+  }
+ ],
+ "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-05",
+ "status": "active"
+}
