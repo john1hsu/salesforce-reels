@@ -1,0 +1,132 @@
+{
+ "id": "sr-000227",
+ "title": "Bolt meets his long-lost cousin EN 301 549",
+ "style": "humor",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Bolt finds E-N three-oh-one five-four-nine and decides it's a long-lost robot cousin.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "jump",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 75,
+     "anim": "rise"
+    }
+   ],
+   "sign": "EN 301 549",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie explains: it's the European standard for accessible tech, with a test for every requirement.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "y": 30
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Version four-one-one moves its web baseline up to WCAG two point two, double-A.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72,
+     "anim": "grow"
+    }
+   ],
+   "sign": "WCAG 2.2 AA",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Bolt sends it a birthday card anyway. With alt text.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 75,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "EN 301 549 is the European standard that defines what accessible ICT means in measurable terms.",
+   "source": "articles/public-sector-and-compliance/en-301-549.md",
+   "evidence": "is the European standard that defines what accessible information"
+  },
+  {
+   "claim": "EN 301 549 pairs each requirement with a test procedure so it can be used in public procurement.",
+   "source": "articles/public-sector-and-compliance/en-301-549.md",
+   "evidence": "pairs each requirement with a test procedure"
+  },
+  {
+   "claim": "Version 4.1.1 moves the baseline for web content, non-web documents and software to WCAG 2.2 Level AA.",
+   "source": "articles/public-sector-and-compliance/en-301-549.md",
+   "evidence": "moves the baseline for web content, non-web documents and software to WCAG 2.2 Level AA"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/en-301-549.md",
+   "id": "kt:en-301-549",
+   "title": "EN 301 549",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "01da0c4e68505d96f407d9558749e3f93ceefc5a"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

@@ -1,0 +1,151 @@
+{
+ "id": "sr-000235",
+ "title": "Validate by day, deploy by night",
+ "style": "fact",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "archie",
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Release night trick: validate by day, deploy by night.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 75,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Validation runs the tests, then commits nothing. You get a job ID.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 72,
+     "y": 45,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "That evening, quick deploy reuses the ID and skips re-running the tests.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 72,
+     "anim": "rise"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The catch: that validation must be from the last ten days.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 65,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 45,
+     "y": 35
+    }
+   ],
+   "sign": "10 DAYS",
+   "fx": "alarm",
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex is home before dessert.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 45,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 72,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Deployment validation runs the tests and checks coverage, then discards the result instead of committing it.",
+   "source": "articles/devops-and-alm/deployment-validation-and-quick-deploy.md",
+   "evidence": "then discards the result instead of committing it"
+  },
+  {
+   "claim": "Quick deploy deploys the same component set to the same org without running the tests again.",
+   "source": "articles/devops-and-alm/deployment-validation-and-quick-deploy.md",
+   "evidence": "deploys the same component set to the same org without running the tests again"
+  },
+  {
+   "claim": "A validation qualifies for quick deploy only if it ran within the last 10 days.",
+   "source": "articles/devops-and-alm/deployment-validation-and-quick-deploy.md",
+   "evidence": "only if it ran within the last 10 days"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/deployment-validation-and-quick-deploy.md",
+   "id": "kt:deployment-validation-and-quick-deploy",
+   "title": "Deployment Validation and Quick Deploy",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "dc655f300b9275c79f50fb2f9bb4d5b7f53be226"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

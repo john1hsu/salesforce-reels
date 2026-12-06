@@ -1,0 +1,136 @@
+{
+ "id": "sr-000238",
+ "title": "Only one escalation rule gets the spotlight",
+ "style": "myth",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "ada",
+  "archie",
+  "dex",
+  "gus"
+ ],
+ "myth": "Each support team can have its own active escalation rule.",
+ "beats": [
+  {
+   "say": "Myth: each support team gets its own active escalation rule.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 40,
+     "anim": "drop"
+    },
+    {
+     "id": "scroll",
+     "x": 80,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "boing"
+  },
+  {
+   "say": "Busted: only one escalation rule can be active at a time.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 72,
+     "y": 42,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "So you build one rule with many entries. The first matching entry wins.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70,
+     "y": 38,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex puts the catch-all entry first. It swallows every case. Gus whistles.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An org can hold several escalation rules, but only one can be active at a time.",
+   "source": "articles/automation/escalation-rules.md",
+   "evidence": "only one can be active at a time"
+  },
+  {
+   "claim": "Escalation rule entries are evaluated in sort order and evaluation stops at the first match.",
+   "source": "articles/automation/escalation-rules.md",
+   "evidence": "evaluation stops at the first match"
+  },
+  {
+   "claim": "A broad entry placed too early silently swallows cases meant for later entries.",
+   "source": "articles/automation/escalation-rules.md",
+   "evidence": "A broad entry placed too early silently swallows cases meant for later entries"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/escalation-rules.md",
+   "id": "kt:escalation-rules",
+   "title": "Escalation Rules",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "0c5bd2ec39c035e0904a758e0eff44657e342800"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

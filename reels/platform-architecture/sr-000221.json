@@ -1,0 +1,144 @@
+{
+ "id": "sr-000221",
+ "title": "One batch job, one thousand and two executions",
+ "style": "fact",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dex launches one batch job. One job, one execution, right?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 72,
+     "scale": 4
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Start, every chunk, and finish each count.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 60,
+     "y": 40,
+     "anim": "fly-right"
+    },
+    {
+     "id": "coin",
+     "x": 75,
+     "y": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "coin",
+   "sign": "START+CHUNKS+END"
+  },
+  {
+   "say": "A thousand chunks costs about one thousand and two executions.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 75,
+     "y": 45,
+     "anim": "grow"
+    }
+   ],
+   "sign": "1,000 = 1,002",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Gus whistles. The org shares at least two hundred fifty thousand a day.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 60,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "sulk"
+    }
+   ],
+   "sign": "250K+ / DAY",
+   "fx": "alarm",
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex learns one is a very flexible number.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 65,
+     "flip": true,
+     "anim": "jump"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Batch Apex start, execute and finish invocations each count, so 1,000 chunks costs roughly 1,002 executions, not one.",
+   "source": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+   "evidence": "so a batch with 1,000 chunks costs roughly 1,002 executions, not one"
+  },
+  {
+   "claim": "The daily async Apex limit is 250,000 or applicable user licenses times 200, whichever is greater, shared org-wide.",
+   "source": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+   "evidence": "250,000 or the number of applicable user licenses multiplied by 200, whichever is greater"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/daily-asynchronous-apex-execution-limit.md",
+   "id": "kt:daily-asynchronous-apex-execution-limit",
+   "title": "Daily Asynchronous Apex Execution Limit",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "38ad5a8212976c5c7486d3fa2101f98479b16b50"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

@@ -1,0 +1,145 @@
+{
+ "id": "sr-000231",
+ "title": "The nightly backup that forgot its token",
+ "style": "story",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "ada",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Ada sets up Amazon AppFlow to back up contacts to S3 nightly. No code.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 72,
+     "anim": "drop"
+    },
+    {
+     "id": "cloud",
+     "x": 60,
+     "y": 18,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Monday, fine. Tuesday, fine. Wednesday: failed.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 72,
+     "anim": "shake"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "The refresh token expired, and the flows went with it.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Fix: set the app's refresh token to stay valid until revoked.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 72,
+     "y": 40,
+     "anim": "rise"
+    }
+   ],
+   "sign": "UNTIL REVOKED",
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "The backups surf on. Ada sips.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 70,
+     "y": 52
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Amazon AppFlow suits nightly backups of Salesforce contacts and cases to S3 without running middleware.",
+   "source": "articles/integration/amazon-appflow.md",
+   "evidence": "nightly backups of Salesforce contacts and cases to S3"
+  },
+  {
+   "claim": "The AppFlow app must be set to Refresh token is valid until revoked, or flows fail once the token expires.",
+   "source": "articles/integration/amazon-appflow.md",
+   "evidence": "Refresh token is valid until revoked\", or flows fail once the token expires"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/amazon-appflow.md",
+   "id": "kt:amazon-appflow",
+   "title": "Amazon AppFlow",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "f2155e88cc9f3d4ea7998ad8f4565a7370014357"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

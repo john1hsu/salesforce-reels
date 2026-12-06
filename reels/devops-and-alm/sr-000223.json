@@ -1,0 +1,151 @@
+{
+ "id": "sr-000223",
+ "title": "The cancel button is not a brake pedal",
+ "style": "myth",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "bolt",
+  "ada"
+ ],
+ "myth": "Clicking Cancel stops a Salesforce deployment the instant you press it.",
+ "beats": [
+  {
+   "say": "Myth: hit Cancel and a deployment stops instantly.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 72,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "boing"
+  },
+  {
+   "say": "Bolt announces it will stop. First, it finishes its current step.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 60,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 82,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Then it rolls back everything it applied. Slowly.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 55,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 80,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted: it lands under Failed, and nothing is committed.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 55,
+     "y": 55
+    }
+   ],
+   "sign": "BUSTED",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada sips. A very dramatic way to change nothing.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 70,
+     "y": 50
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Cancellation is not instant: the job finishes its current step, then rolls back changes it had applied.",
+   "source": "articles/devops-and-alm/deployment-status-monitoring.md",
+   "evidence": "The job finishes its current step, then rolls back changes it had applied"
+  },
+  {
+   "claim": "Once a deployment is cancelled it appears under Failed, and nothing is committed.",
+   "source": "articles/devops-and-alm/deployment-status-monitoring.md",
+   "evidence": "once cancelled it appears under Failed, and nothing is committed"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/deployment-status-monitoring.md",
+   "id": "kt:deployment-status-monitoring",
+   "title": "Deployment Status Monitoring",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "4a9fa15549327f029e1057dffdc8b22dc945228f"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

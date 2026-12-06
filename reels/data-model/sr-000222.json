@@ -1,0 +1,162 @@
+{
+ "id": "sr-000222",
+ "title": "Ten thousand planes and one runway",
+ "style": "humor",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny parks every stray contact under one Unassigned account. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "talk",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 72,
+     "anim": "drop"
+    }
+   ],
+   "sign": "UNASSIGNED",
+   "sfx": "blip"
+  },
+  {
+   "say": "Soon it has over ten thousand children. Data skew.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 60,
+     "anim": "grow"
+    },
+    {
+     "id": "box",
+     "x": 80,
+     "anim": "grow"
+    }
+   ],
+   "sign": "10,000+ KIDS",
+   "sfx": "boing"
+  },
+  {
+   "say": "Updating a child locks its parent. A data load becomes fifty planes, one runway.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 55,
+     "y": 25,
+     "anim": "fly-left"
+    },
+    {
+     "id": "plane",
+     "x": 75,
+     "y": 40,
+     "anim": "fly-left"
+    },
+    {
+     "id": "lock",
+     "x": 60
+    }
+   ],
+   "fx": "shake",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Some saves just fail.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 68,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada adds runways: more parents, each under ten thousand.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 80,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead puts the account data skew threshold at more than 10,000 child records sharing the same parent.",
+   "source": "articles/data-model/data-skew.md",
+   "evidence": "more than 10,000 child records sharing the same parent"
+  },
+  {
+   "claim": "Updating a child record locks its parent, so many concurrent child updates compete for the same lock and some fail.",
+   "source": "articles/data-model/data-skew.md",
+   "evidence": "Updating a child locks its parent, so many concurrent child updates"
+  },
+  {
+   "claim": "Mitigation: create enough parent accounts to keep each below 10,000 children.",
+   "source": "articles/data-model/data-skew.md",
+   "evidence": "Create enough parent accounts to keep each below 10,000 children"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-skew.md",
+   "id": "kt:data-skew",
+   "title": "Data Skew",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "cadacb4348fb2d82a3176b989a2c963d61316931"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

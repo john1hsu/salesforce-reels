@@ -1,0 +1,131 @@
+{
+ "id": "sr-000228",
+ "title": "The external client app that never leaves home",
+ "style": "myth",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "myth": "Once you create an external client app, it works in every org.",
+ "beats": [
+  {
+   "say": "Myth: create an external client app, and it works in every org.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 72,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "boing"
+  },
+  {
+   "say": "Busted: it's local by default. It only works in the org where it was created.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 52
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Even a sandbox refresh leaves the local ones behind.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 75
+    }
+   ],
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "To travel, it needs a package. Ada packs it a tiny suitcase.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An external client app works only in the org where it was created unless a developer packages it.",
+   "source": "articles/identity/external-client-apps.md",
+   "evidence": "works only in the org where it was created unless a developer deliberately packages it"
+  },
+  {
+   "claim": "Local ECAs are not copied when a sandbox is created or refreshed.",
+   "source": "articles/identity/external-client-apps.md",
+   "evidence": "local ECAs are not copied when a sandbox is created or refreshed"
+  },
+  {
+   "claim": "Only packaged ECAs can be deployed to other orgs.",
+   "source": "articles/identity/external-client-apps.md",
+   "evidence": "Only packaged ECAs can be deployed to other orgs"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/external-client-apps.md",
+   "id": "kt:external-client-apps",
+   "title": "External Client Apps",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "c77b8bfa4441adebbaa66b48d4f691b4e4a0dc96"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

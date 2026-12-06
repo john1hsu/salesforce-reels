@@ -1,0 +1,137 @@
+{
+ "id": "sr-000236",
+ "title": "Bolt starts rotating like a DKIM key",
+ "style": "humor",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "archie",
+  "ada",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Dex signs his email with a private key. Receivers fetch the public key from DNS.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 45
+    },
+    {
+     "id": "key",
+     "x": 78,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A pass means the signed content wasn't changed in transit.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 72,
+     "y": 42,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "DKIM: PASS",
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "In Salesforce, those keys rotate every thirty days. No action needed.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 72,
+     "y": 42,
+     "anim": "spin"
+    },
+    {
+     "id": "calendar",
+     "x": 85,
+     "y": 55
+    }
+   ],
+   "sign": "ROTATE: 30 DAYS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Bolt starts rotating every thirty days too. Literally.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "spin",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 82
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With DKIM, a receiver checks the signature against a public key the signing domain publishes in DNS.",
+   "source": "articles/security-and-sharing/domainkeys-identified-mail.md",
+   "evidence": "check the signature against a public key the domain publishes in DNS"
+  },
+  {
+   "claim": "DKIM proves the signed content was not altered in transit.",
+   "source": "articles/security-and-sharing/domainkeys-identified-mail.md",
+   "evidence": "the signed content was not altered in transit"
+  },
+  {
+   "claim": "Salesforce DKIM keys rotate every 30 days without customer action.",
+   "source": "articles/security-and-sharing/domainkeys-identified-mail.md",
+   "evidence": "Keys rotate every 30 days without customer action"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/domainkeys-identified-mail.md",
+   "id": "kt:domainkeys-identified-mail",
+   "title": "DomainKeys Identified Mail (DKIM)",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "49569a44db03293cfa0900a26511f72d99a5b0bc"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

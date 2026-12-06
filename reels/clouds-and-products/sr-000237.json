@@ -1,0 +1,129 @@
+{
+ "id": "sr-000237",
+ "title": "Forty million ways to plan one technician's day",
+ "style": "fact",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "dex",
+  "bolt",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "One technician. Eleven appointments. How many ways to order the day?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 72,
+     "y": 42,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Thirty-nine million, nine hundred sixteen thousand, eight hundred.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 72,
+     "y": 42,
+     "anim": "grow"
+    }
+   ],
+   "sign": "39,916,800",
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "So the Field Service optimizer reshuffles random subsets and keeps a new plan only if it scores better.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 72,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "plane",
+     "x": 60,
+     "y": 18,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Penny asks to see every option by Friday. Archie says it depends.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "jump",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead's example: one worker and 11 appointments yields 39,916,800 possible orders.",
+   "source": "articles/clouds-and-products/enhanced-scheduling-and-optimization.md",
+   "evidence": "one worker and 11 appointments already yields 39,916,800 possible orders"
+  },
+  {
+   "claim": "The optimizer repeatedly reschedules a random subset and keeps the new plan only if its overall grade improves.",
+   "source": "articles/clouds-and-products/enhanced-scheduling-and-optimization.md",
+   "evidence": "keeps the new plan only if its overall grade improves"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/enhanced-scheduling-and-optimization.md",
+   "id": "kt:enhanced-scheduling-and-optimization",
+   "title": "Enhanced Scheduling and Optimization",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "636bde777311371e1440b6a7a6d502ef7821ede8"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

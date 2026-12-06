@@ -1,0 +1,137 @@
+{
+ "id": "sr-000225",
+ "title": "The captured emails that reports cannot see",
+ "style": "fact",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "ada",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Einstein Activity Capture drops reps' emails and meetings onto the activity timeline automatically.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 35,
+     "anim": "fly-left"
+    },
+    {
+     "id": "calendar",
+     "x": 80,
+     "y": 50,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So Penny wants a standard report of every captured email. By Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 45,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 78,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Twist: captured email never becomes a Salesforce record, so standard reports can't see it.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "sign": "NOT A RECORD",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips and opens the Activities dashboard instead.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "idle",
+     "emote": "star"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 22,
+     "y": 55
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Einstein Activity Capture automatically adds sent and received emails and events to the activity timeline of related records.",
+   "source": "articles/clouds-and-products/einstein-activity-capture.md",
+   "evidence": "adding sent and received emails and events to the activity timeline"
+  },
+  {
+   "claim": "Captured email never becomes a Salesforce record, so standard reports cannot use it.",
+   "source": "articles/clouds-and-products/einstein-activity-capture.md",
+   "evidence": "Captured email never becomes a Salesforce record, so standard reports"
+  },
+  {
+   "claim": "The Activities dashboard and Activity Metrics fields are the intended way to analyse captured emails.",
+   "source": "articles/clouds-and-products/einstein-activity-capture.md",
+   "evidence": "the Activities dashboard and Activity Metrics fields are the intended way"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/einstein-activity-capture.md",
+   "id": "kt:einstein-activity-capture",
+   "title": "Einstein Activity Capture",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "b42c8cb945bb63af89e3699512658cfe9ad56980"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

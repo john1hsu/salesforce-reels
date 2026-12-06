@@ -138,11 +138,12 @@
    "title": "Collaborative Forecasts",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "dde9496c495f5b4c22db5a318c133815dc8df389"
+   "blob": "bf8e80885c1fe355b0bee66dc92bacbb8ed70aa0"
   }
  ],
- "source_commit": "ffd9e446d37ea9d4c35224a06aafd30f1f18c73b",
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
  "verified_release": "Winter '27",
  "created": "2026-11-27",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-06"
 }

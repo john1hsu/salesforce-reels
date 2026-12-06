@@ -1,0 +1,125 @@
+{
+ "id": "sr-000229",
+ "title": "Things apex-mockery cannot mock",
+ "style": "fact",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dex finds apex mockery, an open-source Apex mocking library. He'll mock everything!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 75,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "But it sits on the Apex Stub API, so it inherits that API's limits.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 72,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Static methods, private methods, triggers, Batchable classes? None of them can be mocked.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 72,
+     "anim": "drop"
+    }
+   ],
+   "sign": "NO STATICS",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Gus appears. Dex tries to mock Gus. Also not supported.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 68,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "apex-mockery delegates to the Apex Stub API and inherits that API's constraints.",
+   "source": "articles/development/apex-mockery.md",
+   "evidence": "delegates to the Stub API, it inherits"
+  },
+  {
+   "claim": "Static methods (including future methods), private methods, properties and triggers cannot be mocked.",
+   "source": "articles/development/apex-mockery.md",
+   "evidence": "static methods (including future methods), private methods, properties, triggers"
+  },
+  {
+   "claim": "Batchable classes and classes with only private constructors cannot be mocked.",
+   "source": "articles/development/apex-mockery.md",
+   "evidence": "Batchable classes and classes with only private constructors cannot be mocked"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-mockery.md",
+   "id": "kt:apex-mockery",
+   "title": "apex-mockery",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "0a33aac2eaa2d8600689f0cdeab6e7306e82bc56"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

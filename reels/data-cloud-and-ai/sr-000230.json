@@ -1,0 +1,139 @@
+{
+ "id": "sr-000230",
+ "title": "Bolt and the word always",
+ "style": "humor",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny writes Bolt's instructions: always offer the premium plan.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "heart"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 30,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt offers it to everyone. Even customers who are cancelling.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "run",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 78,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Instructions go to an AI, which reads always and never literally.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "sign": "ALWAYS = ALWAYS",
+   "sfx": "zap"
+  },
+  {
+   "say": "So put must-follow rules in actions, filters or Agent Script.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 72,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt vows to always follow that advice.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Subagent instructions are interpreted by the LLM, are non-deterministic, and words like always and never are read literally.",
+   "source": "articles/data-cloud-and-ai/agentforce-subagents.md",
+   "evidence": "words like \"always\" and \"never\" are read literally"
+  },
+  {
+   "claim": "Critical business rules belong in actions, filters or Agent Script logic rather than instructions.",
+   "source": "articles/data-cloud-and-ai/agentforce-subagents.md",
+   "evidence": "Put critical business rules in actions, filters or Agent Script logic"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-subagents.md",
+   "id": "kt:agentforce-subagents",
+   "title": "Agentforce Subagents",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "f54fb4ae9e0df5c904d4ab8f117268ddbe6781b9"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

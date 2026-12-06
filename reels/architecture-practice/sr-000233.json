@@ -1,0 +1,145 @@
+{
+ "id": "sr-000233",
+ "title": "A window, not a moving truck",
+ "style": "myth",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "If Salesforce needs some data, the best practice is to copy all of it into the org.",
+ "beats": [
+  {
+   "say": "Myth: if Salesforce needs some data, copy all of it into the org.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "run",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 80,
+     "anim": "drop"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "boing"
+  },
+  {
+   "say": "Busted. The default stance is to minimise replication.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 72,
+     "y": 38,
+     "anim": "grow"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Name the source of truth. If records needn't live here, access them in place.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie sketches Salesforce Connect: a window, not a moving truck.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "nod",
+     "emote": "star"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 60,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Architects data-integration guide's default stance is to minimise replication.",
+   "source": "articles/architecture-practice/data-architecture.md",
+   "evidence": "its default stance is to minimise replication"
+  },
+  {
+   "claim": "The guide asks every project to name its source of truth.",
+   "source": "articles/architecture-practice/data-architecture.md",
+   "evidence": "asks every project to name its source of truth"
+  },
+  {
+   "claim": "If records do not need to live in the org, access them in place through virtualization such as Salesforce Connect.",
+   "source": "articles/architecture-practice/data-architecture.md",
+   "evidence": "access them in place through virtualization such as Salesforce Connect"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/data-architecture.md",
+   "id": "kt:data-architecture",
+   "title": "Data Architecture",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "83562d834668626ff9f3600108892c8ed1629a91"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

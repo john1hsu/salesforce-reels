@@ -1,0 +1,129 @@
+{
+ "id": "sr-000232",
+ "title": "The flat cover charge at the Data Storage Ball",
+ "style": "humor",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "gus",
+  "dex",
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "At the Data Storage Ball, every record pays the same cover charge.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 85
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "About two kilobytes, whether it fills one field or fifty.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 35,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sign": "~2 KB EACH",
+   "sfx": "coin"
+  },
+  {
+   "say": "Person accounts pay double. They're an account and a contact sharing one coat.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod",
+     "emote": "!"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "sign": "PERSON ACCT: 4 KB",
+   "sfx": "boing"
+  },
+  {
+   "say": "Penny trims her fields to save space. Gus waves her in at the same price.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "sulk",
+     "emote": "anger"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 88
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce estimates most records at about 2 KB regardless of how many fields are filled.",
+   "source": "articles/platform-architecture/data-and-file-storage-allocations.md",
+   "evidence": "estimates most records at about 2 KB regardless of how many fields are filled"
+  },
+  {
+   "claim": "Person accounts count as 4 KB because each is an Account plus a Contact.",
+   "source": "articles/platform-architecture/data-and-file-storage-allocations.md",
+   "evidence": "Person accounts: 4 KB, because each is an Account plus a Contact"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/data-and-file-storage-allocations.md",
+   "id": "kt:data-and-file-storage-allocations",
+   "title": "Data and File Storage Allocations",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "f793351882b1f7af607f63aafd68f8678c6aeb77"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

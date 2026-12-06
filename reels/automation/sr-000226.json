@@ -1,0 +1,148 @@
+{
+ "id": "sr-000226",
+ "title": "Penny edits the wording, the flow pays for it",
+ "style": "story",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "penny",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex hardcodes the welcome email inside a flow.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70,
+     "y": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny tweaks one word. New flow version. Then another. And another.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Gus counts: an activated flow keeps only fifty versions.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 60,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "sulk"
+    }
+   ],
+   "sign": "50 VERSIONS",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada moves the text into an email template, so wording changes skip the flow.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "y": 45,
+     "anim": "rise"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Penny can tweak forever now. She will.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 45,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 75,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead points out that only 50 versions of an activated flow are kept.",
+   "source": "articles/automation/email-templates.md",
+   "evidence": "only 50 versions of an activated flow are kept"
+  },
+  {
+   "claim": "Keeping message text in an email template lets admins and users change the wording without editing the flow.",
+   "source": "articles/automation/email-templates.md",
+   "evidence": "lets admins and users change the wording without editing the flow"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/email-templates.md",
+   "id": "kt:email-templates",
+   "title": "Email Templates",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "ba2e87167157bead7f92a289630c711ebeef283b"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

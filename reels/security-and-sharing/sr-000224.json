@@ -1,0 +1,131 @@
+{
+ "id": "sr-000224",
+ "title": "Passing DMARC is not a safety certificate",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "archie",
+  "bolt"
+ ],
+ "myth": "If an email passes DMARC, the message is safe to open.",
+ "beats": [
+  {
+   "say": "Myth: if an email passes DMARC, it's safe to open.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "boing"
+  },
+  {
+   "say": "DMARC asks one thing: did SPF or DKIM pass, aligned with the From domain?",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 72,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Busted: a pass proves the From domain checked out. It doesn't prove the message is safe.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Bolt opens it anyway. The badge literally said pass.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "y": 50,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A DMARC pass only proves that use of the Author (From) domain was validated, not that the message is safe.",
+   "source": "articles/security-and-sharing/dmarc.md",
+   "evidence": "was validated, not that the message is safe"
+  },
+  {
+   "claim": "DMARC policy covers mail that lacks an SPF or DKIM pass aligned with the From domain.",
+   "source": "articles/security-and-sharing/dmarc.md",
+   "evidence": "mail that lacks an SPF or DKIM pass aligned with that domain"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/dmarc.md",
+   "id": "kt:dmarc",
+   "title": "DMARC (Domain-Based Message Authentication, Reporting, and Conformance)",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "1d2df2402864e57d047bb4ed05b9b3f4957f965a"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

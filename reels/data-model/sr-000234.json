@@ -1,0 +1,126 @@
+{
+ "id": "sr-000234",
+ "title": "The field that went quiet",
+ "style": "story",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Ada is the data steward. Every Monday she checks the data quality dashboard.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 72,
+     "y": 45,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "This week, a field the integration always filled has gone quiet.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "none"
+  },
+  {
+   "say": "Data drift. A field that stops filling can mean a broken integration.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 72,
+     "anim": "shake"
+    }
+   ],
+   "sign": "DATA DRIFT",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex fixes the sync by lunch. Penny's Friday report never knew.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "idle",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 55,
+     "y": 55
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Automated checks catch signals such as a field that suddenly stops being populated, which can point to a broken integration.",
+   "source": "articles/data-model/data-stewardship.md",
+   "evidence": "a field that suddenly stops being populated, which can point to a broken integration"
+  },
+  {
+   "claim": "Data drift is the slow change in data or configuration that erodes quality and business value.",
+   "source": "articles/data-model/data-stewardship.md",
+   "evidence": "data drift, the slow change in data or configuration that erodes quality"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/data-stewardship.md",
+   "id": "kt:data-stewardship",
+   "title": "Data Stewardship",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "069bf857dd8d3b0df6274e0e4432fe4f19e5275f"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}

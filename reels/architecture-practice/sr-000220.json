@@ -1,0 +1,164 @@
+{
+ "id": "sr-000220",
+ "title": "The Dreamforce that almost had nothing new",
+ "style": "story",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "archie",
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Two thousand six. Salesforce booms, but releases keep slowing.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 72,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "sign": "2006",
+   "sfx": "blip"
+  },
+  {
+   "say": "It nearly hit a Dreamforce with no new products.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 78,
+     "anim": "drop"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "So engineering regrouped into small agile teams and chose Scrum.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 55,
+     "anim": "run"
+    },
+    {
+     "id": "ada",
+     "x": 80,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "y": 38,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Today Scrum runs about seventy percent of Salesforce teams.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 75,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SCRUM: ~70%",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Penny still wants it by Friday. Now there's a sprint for that.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "jump",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 75,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Around 2006, the time between Salesforce's major releases grew while features delivered per team fell.",
+   "source": "articles/architecture-practice/agile-delivery.md",
+   "evidence": "time between major releases grew while features delivered per team fell"
+  },
+  {
+   "claim": "Salesforce came close to a Dreamforce with no new products.",
+   "source": "articles/architecture-practice/agile-delivery.md",
+   "evidence": "came close to a Dreamforce with no new products"
+  },
+  {
+   "claim": "Salesforce's Technology & Products organization reorganized into agile teams in 2006 and chose Scrum.",
+   "source": "articles/architecture-practice/agile-delivery.md",
+   "evidence": "reorganized into agile teams in 2006, chose Scrum"
+  },
+  {
+   "claim": "Scrum is the framework for about 70% of Salesforce teams today.",
+   "source": "articles/architecture-practice/agile-delivery.md",
+   "evidence": "Scrum is the framework for about 70% of Salesforce teams"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/agile-delivery.md",
+   "id": "kt:agile-delivery",
+   "title": "Agile Delivery",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "569390f21c8dd248dc804a57707fb2da4ba2ad95"
+  }
+ ],
+ "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "verified_release": "Winter '27",
+ "created": "2026-12-06",
+ "status": "active"
+}
