@@ -1,0 +1,143 @@
+{
+ "id": "sr-000249",
+ "title": "No access still lets one email through",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "ada",
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "myth": "Setting email access to No access stops every single email leaving the org.",
+ "beats": [
+  {
+   "say": "Ada sets the org's email access to No access. Silence, finally.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45,
+     "anim": "none"
+    },
+    {
+     "id": "stop",
+     "x": 85
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Myth: now not a single email leaves the org.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 75,
+     "y": 45
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. No access blocks user email, but password-reset messages still go out.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex forgets his password again. The reset email arrives anyway. Ada sips coffee.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sign": "RESET: SENT",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The No access level blocks outbound email to and from users.",
+   "source": "articles/security-and-sharing/email-administration.md",
+   "evidence": "blocks outbound email to and from users"
+  },
+  {
+   "claim": "Even with No access, password-reset messages still go out.",
+   "source": "articles/security-and-sharing/email-administration.md",
+   "evidence": "though password-reset messages still go out"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/email-administration.md",
+   "id": "kt:email-administration",
+   "title": "Email Administration",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "d0f863579fb5566ccb1a077e2d30a264fd6480e3"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

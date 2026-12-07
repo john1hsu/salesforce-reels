@@ -1,0 +1,156 @@
+{
+ "id": "sr-000252",
+ "title": "The receipts that went missing in round two",
+ "style": "story",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny uploads three trip receipts in a screen flow.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 62,
+     "y": 50,
+     "anim": "fly-right"
+    },
+    {
+     "id": "scroll",
+     "x": 74,
+     "y": 45,
+     "anim": "fly-right"
+    },
+    {
+     "id": "scroll",
+     "x": 86,
+     "y": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Oops, two more. She uploads again on the same screen.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 45,
+     "anim": "fly-right"
+    },
+    {
+     "id": "scroll",
+     "x": 82,
+     "y": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "All five files are saved. But the flow's outputs only hold the last batch.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 52
+    }
+   ],
+   "sign": "OUTPUT: 2 FILES",
+   "sfx": "zap"
+  },
+  {
+   "say": "So the linking step misses the first three. Select all your files at once.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "sulk",
+     "emote": "sweat"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 55,
+     "y": 60
+    }
+   ],
+   "sign": "ALL AT ONCE",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "When users upload in several rounds on one screen, every file is stored but the outputs hold only the last batch.",
+   "source": "articles/automation/file-upload-screen-component.md",
+   "evidence": "every file is stored but the output collections hold only the last batch"
+  },
+  {
+   "claim": "Because of this, downstream linking misses earlier files.",
+   "source": "articles/automation/file-upload-screen-component.md",
+   "evidence": "so downstream linking misses earlier files"
+  },
+  {
+   "claim": "Users should be asked to select all files together.",
+   "source": "articles/automation/file-upload-screen-component.md",
+   "evidence": "ask users to select all files together"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/file-upload-screen-component.md",
+   "id": "kt:file-upload-screen-component",
+   "title": "File Upload Screen Component",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "1445d594b01334c018b8cd2d29cb5aac0600afd6"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

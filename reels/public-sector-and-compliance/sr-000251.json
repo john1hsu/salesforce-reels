@@ -1,0 +1,137 @@
+{
+ "id": "sr-000251",
+ "title": "Two runways, one airport",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "FedRAMP 20x is a brand-new program that replaces FedRAMP.",
+ "beats": [
+  {
+   "say": "Penny hears about FedRAMP twenty X and wants it by Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 72,
+     "y": 35,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "FEDRAMP 20x",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Myth: it's a brand-new program that replaces FedRAMP.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 72,
+     "y": 40,
+     "anim": "rise"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "boing"
+  },
+  {
+   "say": "Busted. It's one of two certification paths inside FedRAMP, next to the older Rev five path.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "scale": 2
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's rule: one runway per offering. You can't pursue both paths for the same cloud.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 70,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "ONE PATH EACH",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "FedRAMP 20x is not a separate program.",
+   "source": "articles/public-sector-and-compliance/fedramp-20x.md",
+   "evidence": "It is not a separate program"
+  },
+  {
+   "claim": "FedRAMP 20x is one of two certification paths inside FedRAMP, next to the legacy Rev5 path.",
+   "source": "articles/public-sector-and-compliance/fedramp-20x.md",
+   "evidence": "it is one of two certification paths inside FedRAMP, next to the legacy Rev5 path"
+  },
+  {
+   "claim": "A provider must not pursue both Rev5 and 20x certification for the same cloud offering.",
+   "source": "articles/public-sector-and-compliance/fedramp-20x.md",
+   "evidence": "must not pursue both Rev5 and 20x certification for the same cloud offering"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/fedramp-20x.md",
+   "id": "kt:fedramp-20x",
+   "title": "FedRAMP 20x",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "aa35236a35fdaa93016776dc73a82fef5fea3d7e"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

@@ -131,11 +131,12 @@
    "title": "Contacts to Multiple Accounts",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "754451b02e5f70d65983da4e458fe4cf9ec85e0a"
+   "blob": "a5d0183cd6589f4abce51450671adf04d4afc1b0"
   }
  ],
- "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
  "verified_release": "Winter '27",
  "created": "2026-11-29",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-07"
 }

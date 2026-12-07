@@ -1,0 +1,141 @@
+{
+ "id": "sr-000250",
+ "title": "The case closed but the clock didn't",
+ "style": "fact",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's support team closes a case two hours early. Victory lap!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "run",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 75,
+     "y": 50,
+     "anim": "rise"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "But the Resolution Time milestone? Still open.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Milestones don't complete on their own, not even when the case closes.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 52,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "sign": "MILESTONE: OPEN",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "A rep clicks Mark Completed, or an Apex trigger does it. Then the lap counts.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 55,
+     "y": 60
+    }
+   ],
+   "sign": "MARK COMPLETED",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Entitlement milestones do not complete on their own.",
+   "source": "articles/clouds-and-products/entitlement-management.md",
+   "evidence": "Milestones do not complete on their own"
+  },
+  {
+   "claim": "Closing a case leaves the Resolution Time milestone open.",
+   "source": "articles/clouds-and-products/entitlement-management.md",
+   "evidence": "Closing a case leaves Resolution Time open"
+  },
+  {
+   "claim": "An Apex trigger or a rep clicking Mark Completed completes the milestone.",
+   "source": "articles/clouds-and-products/entitlement-management.md",
+   "evidence": "unless an Apex trigger completes it or a rep clicks Mark Completed"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/entitlement-management.md",
+   "id": "kt:entitlement-management",
+   "title": "Entitlement Management",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "4f81b81d21495c8d329d8eb2c95765d5d91687d5"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

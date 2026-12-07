@@ -753,6 +753,25 @@
     "....kbbbbk......",
     ".....kkkk......."
    ]
+  },
+  {
+   "id": "ticket",
+   "description": "Paper ticket with a torn-off stub",
+   "palette": {
+    "k": "#1a1c2c",
+    "y": "#f4c95d",
+    "o": "#d9822b",
+    "w": "#fff3c4"
+   },
+   "rows": [
+    "kkkkkkkkkkkkkk",
+    "kyyyyyyyykwwwk",
+    "kyoooooyy.wkwk",
+    "kyyyyyyyykwwwk",
+    "kyooooyyy.wkwk",
+    "kyyyyyyyykwwwk",
+    "kkkkkkkkkkkkkk"
+   ]
   }
  ]
 }

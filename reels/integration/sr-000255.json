@@ -1,0 +1,144 @@
+{
+ "id": "sr-000255",
+ "title": "Change events ignore the guest list",
+ "style": "myth",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "myth": "Change Data Capture applies sharing, so subscribers only get events for records they could see.",
+ "beats": [
+  {
+   "say": "Penny's partner app subscribes to Account change events.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 72,
+     "anim": "pulse"
+    },
+    {
+     "id": "envelope",
+     "x": 55,
+     "y": 40,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Myth: it only hears about records its user could see in Salesforce.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 72,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. Field-level security limits the fields, but sharing settings aren't applied.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Every changed account flows through. Archie: choose who subscribes before you switch it on.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 35,
+     "anim": "fly-right"
+    },
+    {
+     "id": "envelope",
+     "x": 75,
+     "y": 45,
+     "anim": "fly-right"
+    },
+    {
+     "id": "envelope",
+     "x": 90,
+     "y": 38,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "NO SHARING",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "For Change Data Capture, field-level security limits which fields a subscriber sees, but sharing settings are not applied.",
+   "source": "articles/integration/change-data-capture.md",
+   "evidence": "Field-level security limits which fields a subscriber sees, but sharing settings are not applied"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/change-data-capture.md",
+   "id": "kt:change-data-capture",
+   "title": "Change Data Capture",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "220580af17a586c594c53285e92aa1acd137c2f6"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

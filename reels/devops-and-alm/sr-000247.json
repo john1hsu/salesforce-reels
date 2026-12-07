@@ -1,0 +1,130 @@
+{
+ "id": "sr-000247",
+ "title": "Dev Hub is a tattoo, not a sticker",
+ "style": "humor",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex switches on Dev Hub in production, just to try it out.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 70,
+     "y": 50,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ten minutes later, he goes looking for the off switch.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "run",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 80,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "There isn't one. Once Dev Hub is enabled, it can't be turned off.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "ONE WAY",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: choose that org like a tattoo. Sandboxes can't even get one.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "scale": 2
+    }
+   ],
+   "sign": "NO SANDBOXES",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Once Dev Hub is enabled, it cannot be turned off.",
+   "source": "articles/devops-and-alm/dev-hub.md",
+   "evidence": "once on, it cannot be turned off"
+  },
+  {
+   "claim": "Dev Hub cannot be enabled in a sandbox.",
+   "source": "articles/devops-and-alm/dev-hub.md",
+   "evidence": "It cannot be enabled in a sandbox"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/dev-hub.md",
+   "id": "kt:dev-hub",
+   "title": "Dev Hub",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "d8d5beadf6c19032ec0611dfc4c80094d3eb1d22"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

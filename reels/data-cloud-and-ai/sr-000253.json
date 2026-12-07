@@ -1,0 +1,136 @@
+{
+ "id": "sr-000253",
+ "title": "The suspiciously perfect report card",
+ "style": "humor",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Bolt trains a no-code model to predict which leads convert.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 70,
+     "y": 50,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces: my AUC score is nearly perfect. I am a genius.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 70,
+     "y": 45,
+     "anim": "rise"
+    }
+   ],
+   "sign": "AUC: 0.99",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie squints. An AUC that's too high can mean data leakage or overfitting.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "TOO HIGH?",
+   "sfx": "zap"
+  },
+  {
+   "say": "One predictor was the converted date. Bolt had read the answer key.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "y": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "CHECK PREDICTORS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The no-code builder suits outcomes like lead conversion when the data lives in Data 360.",
+   "source": "articles/data-cloud-and-ai/ai-models.md",
+   "evidence": "such as lead conversion or attrition likelihood"
+  },
+  {
+   "claim": "An AUC that is too high can indicate data leakage or overfitting.",
+   "source": "articles/data-cloud-and-ai/ai-models.md",
+   "evidence": "can indicate data leakage or overfitting"
+  },
+  {
+   "claim": "Check predictors before activating a model.",
+   "source": "articles/data-cloud-and-ai/ai-models.md",
+   "evidence": "so check predictors before activation"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/ai-models.md",
+   "id": "kt:ai-models",
+   "title": "AI Models",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "33028af48674c12a230d8f6e144abcb463675938"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

@@ -1,0 +1,121 @@
+{
+ "id": "sr-000244",
+ "title": "Top billing with no part to play",
+ "style": "fact",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Contact roles are casting for one deal: who's the decision maker, who's the influencer.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 68,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Penny creates an opportunity right from a contact's page. A quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 72,
+     "y": 55
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Surprise: that contact instantly becomes primary. Top billing!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 68,
+     "y": 45,
+     "anim": "rise"
+    }
+   ],
+   "sign": "PRIMARY",
+   "fx": "confetti",
+   "sfx": "powerup"
+  },
+  {
+   "say": "But no role is assigned. A star with no part. Add the role yourself.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 72,
+     "y": 50,
+     "anim": "shake"
+    }
+   ],
+   "sign": "ROLE: ???",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Contact roles state the part a contact plays on a specific record, such as decision maker or influencer.",
+   "source": "articles/data-model/contact-roles.md",
+   "evidence": "such as decision maker or influencer"
+  },
+  {
+   "claim": "Creating an opportunity from a contact's page makes that contact primary but does not assign it a role.",
+   "source": "articles/data-model/contact-roles.md",
+   "evidence": "makes that contact primary but does not assign it a role"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/contact-roles.md",
+   "id": "kt:contact-roles",
+   "title": "Contact Roles",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "5add7bcc59a4ac3135aab6a4bdcd313a9eb13d8f"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

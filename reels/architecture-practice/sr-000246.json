@@ -1,0 +1,141 @@
+{
+ "id": "sr-000246",
+ "title": "Sixty boxes on one whiteboard",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny asks Archie to map the order process. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 25
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie crams sixty boxes onto one whiteboard. Nobody can read it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 82,
+     "flip": true,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55,
+     "scale": 5,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada: UPN maps keep each diagram to no more than eight to ten boxes.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68,
+     "scale": 4
+    }
+   ],
+   "sign": "MAX 8-10 BOXES",
+   "sfx": "zap",
+   "speaker": "ada"
+  },
+  {
+   "say": "Need detail? Drill down into a lower-level map. Archie orders more whiteboards.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 60,
+     "scale": 2,
+     "anim": "drop"
+    },
+    {
+     "id": "whiteboard",
+     "x": 82,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sign": "DRILL DOWN",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Universal Process Notation maps keep each diagram to no more than 8-10 activity boxes.",
+   "source": "articles/architecture-practice/business-process-mapping.md",
+   "evidence": "keep each diagram to no more than 8–10 activity boxes"
+  },
+  {
+   "claim": "Detail is handled by drilling down from an activity box to a lower-level diagram.",
+   "source": "articles/architecture-practice/business-process-mapping.md",
+   "evidence": "drill down from an activity box to a lower level"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/business-process-mapping.md",
+   "id": "kt:business-process-mapping",
+   "title": "Business Process Mapping",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "b46e73871475a03f7410b4d9c5e008e4cfcc80fa"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "sr-000241",
+ "title": "The blank column that failed every test",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex writes a CSV test suite for Bolt, the support agent.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 55,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "He doesn't care about replies, so he leaves Expected Response blank.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 62,
+     "y": 55,
+     "anim": "shake"
+    }
+   ],
+   "sign": "RESPONSE: ___",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Bolt answers beautifully. Response evaluation: fail, on every single row.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 60,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "sign": "FAIL FAIL FAIL",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "An empty expected value counts as a failure. Leave the column out instead of blank.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod",
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 60
+    }
+   ],
+   "sign": "DROP THE COLUMN",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Agentforce Testing Center, an empty expected value counts as a failure.",
+   "source": "articles/data-cloud-and-ai/agentforce-testing-center.md",
+   "evidence": "An empty expected value counts as a failure"
+  },
+  {
+   "claim": "Leave out columns you don't want to check rather than leaving them blank.",
+   "source": "articles/data-cloud-and-ai/agentforce-testing-center.md",
+   "evidence": "leave out columns you don't want to check rather than leaving them blank"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/agentforce-testing-center.md",
+   "id": "kt:agentforce-testing-center",
+   "title": "Agentforce Testing Center",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "66ace15978af5be4acbc1e5692e19471af078432"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

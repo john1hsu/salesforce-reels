@@ -1,0 +1,136 @@
+{
+ "id": "sr-000243",
+ "title": "The secret tunnel with the open door",
+ "style": "myth",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "myth": "A private AWS PrivateLink endpoint is locked down by default.",
+ "beats": [
+  {
+   "say": "Dex digs a private tunnel from his AWS VPC to Salesforce. No public internet.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 72,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Myth: a private tunnel is locked down by default.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. The default endpoint policy allows every action, by every principal.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips coffee and tightens it. Private means off the internet, not off limits.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "y": 50,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TIGHTEN POLICY",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "PrivateLink traffic between the endpoint and the endpoint service stays on the AWS network, off the public internet.",
+   "source": "articles/integration/aws-privatelink.md",
+   "evidence": "stays on the AWS network and never crosses the public internet"
+  },
+  {
+   "claim": "An endpoint policy's default allows every action by every principal.",
+   "source": "articles/integration/aws-privatelink.md",
+   "evidence": "whose default allows every action by every principal"
+  },
+  {
+   "claim": "The endpoint policy should be tightened deliberately.",
+   "source": "articles/integration/aws-privatelink.md",
+   "evidence": "so tighten it deliberately"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/aws-privatelink.md",
+   "id": "kt:aws-privatelink",
+   "title": "AWS PrivateLink",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "52b2f0a2a794357e62e75c713f41ef54042b93a4"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

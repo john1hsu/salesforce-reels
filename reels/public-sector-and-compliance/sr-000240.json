@@ -1,0 +1,139 @@
+{
+ "id": "sr-000240",
+ "title": "The fence around the government cloud",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "A FedRAMP certified Salesforce cloud also certifies every AppExchange app you install in it.",
+ "beats": [
+  {
+   "say": "Penny's agency runs a FedRAMP certified Salesforce cloud. She adds five AppExchange apps.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 60,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 75,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 88,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Myth: they're built on the platform, so they're certified too.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 70,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. Authorization is per offering and boundary. AppExchange apps generally sit outside it, native or not.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 92,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie draws the fence. Can Penny install them? It depends.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sign": "CHECK BOUNDARY",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "FedRAMP authorization is per offering and per boundary, not per vendor.",
+   "source": "articles/public-sector-and-compliance/fedramp.md",
+   "evidence": "Authorization is per offering and per boundary, not per vendor"
+  },
+  {
+   "claim": "AppExchange apps generally fall outside the authorization boundary, even when built natively on the platform.",
+   "source": "articles/public-sector-and-compliance/fedramp.md",
+   "evidence": "generally fall outside the authorization boundary, even when they are built natively on the platform"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/fedramp.md",
+   "id": "kt:fedramp",
+   "title": "FedRAMP",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "28bbf1cda6992323715bc554dc05f590b4d13f72"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

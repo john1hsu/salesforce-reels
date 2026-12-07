@@ -1,0 +1,135 @@
+{
+ "id": "sr-000254",
+ "title": "The stunt double who won't do statics",
+ "style": "fact",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Dex's unit test needs a stunt double for a slow class.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Test dot create stub builds one at run time, as an anonymous subclass.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Every call to it lands in one method: handle method call.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "spin"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 20,
+     "y": 40,
+     "anim": "fly-right"
+    },
+    {
+     "id": "envelope",
+     "x": 80,
+     "y": 40,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "handleMethodCall",
+   "sfx": "coin"
+  },
+  {
+   "say": "But static and private methods can't be stubbed. Some stunts, the double won't do.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "shake",
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 60
+    }
+   ],
+   "sign": "NO STATICS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The platform generates each stub at run time as an anonymous subclass of the class being replaced.",
+   "source": "articles/development/apex-stub-api.md",
+   "evidence": "generates each stub at run time as an anonymous subclass"
+  },
+  {
+   "claim": "Every call to any method on the stub lands in the single handleMethodCall method.",
+   "source": "articles/development/apex-stub-api.md",
+   "evidence": "Every call to any method on the stub lands in that one method"
+  },
+  {
+   "claim": "Static methods and private methods cannot be stubbed.",
+   "source": "articles/development/apex-stub-api.md",
+   "evidence": "Static methods (future methods included), private methods"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-stub-api.md",
+   "id": "kt:apex-stub-api",
+   "title": "Apex Stub API",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "a32724e5ec29acbaec1a14b16817a02428e2a010"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

@@ -1,0 +1,151 @@
+{
+ "id": "sr-000248",
+ "title": "The callout that survived the site switch",
+ "style": "story",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "archie",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Salesforce keeps each instance in two distant sites, ready to switch between them.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "float"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 20,
+     "y": 45,
+     "anim": "pulse"
+    },
+    {
+     "id": "server",
+     "x": 82,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Mid-switch, Dex's org goes read-only.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 68,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sign": "READ ONLY",
+   "sfx": "zap"
+  },
+  {
+   "say": "His Apex callout runs fine. Then he saves the result. Crash.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 65,
+     "y": 35,
+     "anim": "fly-right"
+    },
+    {
+     "id": "bug",
+     "x": 70,
+     "y": 60,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Callouts keep running in read-only mode, but DML after them fails. Check the mode first.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod",
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 54,
+     "y": 60
+    }
+   ],
+   "sign": "CHECK MODE",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce keeps two copies of each customer's systems in two geographically diverse locations.",
+   "source": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "evidence": "in two geographically diverse locations"
+  },
+  {
+   "claim": "A planned site switch puts the org in read-only mode for part of the maintenance window.",
+   "source": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "evidence": "A planned site switch, like an instance refresh, puts the org in read-only mode"
+  },
+  {
+   "claim": "Apex callouts keep running while the org is read-only, but any DML after the callout fails.",
+   "source": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "evidence": "keep running while the org is read-only, but any DML after the callout fails"
+  },
+  {
+   "claim": "Code can check the application read-write mode so integrations can defer writes.",
+   "source": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "evidence": "so integrations can defer writes"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/disaster-recovery-and-site-switching.md",
+   "id": "kt:disaster-recovery-and-site-switching",
+   "title": "Disaster Recovery and Site Switching",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "e36e27af524f0f2b3660383ba9a0f35ce65d4fb7"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

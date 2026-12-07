@@ -1,0 +1,142 @@
+{
+ "id": "sr-000239",
+ "title": "The coat-check ticket that anyone can cash",
+ "style": "humor",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "ada",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Ada drops her coat-check ticket at the gala. Bolt picks it up.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "exit-left"
+    },
+    {
+     "id": "bolt",
+     "x": 66,
+     "anim": "enter-right",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 48,
+     "y": 78,
+     "anim": "drop",
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces: I will now collect a coat.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 62,
+     "y": 55,
+     "anim": "bob",
+     "scale": 2
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "That's a bearer token: whoever holds it can use it. No proof needed.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 70,
+     "y": 45,
+     "anim": "pulse",
+     "scale": 3
+    }
+   ],
+   "sign": "HOLDER = OWNER",
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "Bolt leaves in Ada's coat. Keep tokens out of page URLs. They end up in server logs.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "anim": "exit-right"
+    },
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 62,
+     "anim": "shake"
+    }
+   ],
+   "sign": "NO TOKENS IN URLS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A bearer token is a security token that works for whoever holds it.",
+   "source": "articles/identity/bearer-token-security.md",
+   "evidence": "a security token that works for whoever holds it"
+  },
+  {
+   "claim": "Using a bearer token requires no proof of possession of a cryptographic key.",
+   "source": "articles/identity/bearer-token-security.md",
+   "evidence": "with no need to prove possession of a cryptographic key"
+  },
+  {
+   "claim": "Tokens should never be put in page URLs, which end up in browser history and server logs.",
+   "source": "articles/identity/bearer-token-security.md",
+   "evidence": "never put tokens in page URLs, which end up in browser history and server logs"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/bearer-token-security.md",
+   "id": "kt:bearer-token-security",
+   "title": "Bearer Token Security",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "0dc0c30bce90dce95ce8c521ee561b1d28b198fb"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

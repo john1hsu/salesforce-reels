@@ -1,0 +1,139 @@
+{
+ "id": "sr-000242",
+ "title": "The flag that outlived the chunk",
+ "style": "fact",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "A Bulk API load lands in chunks, and Dex's trigger keeps firing.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 70,
+     "y": 30,
+     "anim": "fly-left"
+    },
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus resets the governor limits between invocations. Fresh start.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 55,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "sign": "LIMITS: RESET",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Surprise: static variables do not reset. Dex's run-once flag is still flipped.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "?"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "STATIC: KEPT",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "So every later chunk skips his logic. A static recursion flag can block re-entry you wanted.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 62,
+     "anim": "none"
+    },
+    {
+     "id": "box",
+     "x": 78,
+     "anim": "none"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "For Bulk API loads, governor limits reset between the trigger invocations of one HTTP request.",
+   "source": "articles/development/apex-static-and-instance-members.md",
+   "evidence": "governor limits reset between the trigger invocations of one HTTP request"
+  },
+  {
+   "claim": "Static variables are not reset between those trigger invocations.",
+   "source": "articles/development/apex-static-and-instance-members.md",
+   "evidence": "but static variables do not"
+  },
+  {
+   "claim": "A static Boolean recursion flag can suppress legitimate re-entry on later chunks of a bulk load.",
+   "source": "articles/development/apex-static-and-instance-members.md",
+   "evidence": "a static Boolean recursion flag can suppress legitimate re-entry"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-static-and-instance-members.md",
+   "id": "kt:apex-static-and-instance-members",
+   "title": "Apex Static and Instance Members",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "d2a2ac4843537168662b1b4044bd23bb36256496"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}

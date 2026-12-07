@@ -1,0 +1,136 @@
+{
+ "id": "sr-000256",
+ "title": "The field called Disc Two",
+ "style": "story",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "bolt",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt is asked for customer discounts. It finds a field called Disc Two.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 68,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "Disc2__c",
+   "sfx": "blip"
+  },
+  {
+   "say": "No description. Bolt announces: I will assume this means discount.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 70,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "It was disc golf scores. Agents read data through names and descriptions.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "faint",
+     "emote": "sweat"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 55,
+     "y": 50
+    }
+   ],
+   "fx": "flash",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada labels it: description, help text, owner and, where needed, a classification.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 68,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "LABEL EVERY FIELD",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "AI agents interpret data through field names, descriptions and classifications.",
+   "source": "articles/architecture-practice/data-dictionary.md",
+   "evidence": "agents interpret data through field names, descriptions and classifications"
+  },
+  {
+   "claim": "Missing or misleading metadata can lead an agent to misread a field.",
+   "source": "articles/architecture-practice/data-dictionary.md",
+   "evidence": "missing or misleading metadata can lead an agent to misread a field"
+  },
+  {
+   "claim": "Every new or changed field should carry a description, help text, an owner and, where relevant, a classification.",
+   "source": "articles/architecture-practice/data-dictionary.md",
+   "evidence": "every new or changed field carry a description, help text, an owner"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/data-dictionary.md",
+   "id": "kt:data-dictionary",
+   "title": "Data Dictionary",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "aa8aa8ad7ff01652fbf0d663156825326c9ff09e"
+  }
+ ],
+ "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "verified_release": "Winter '27",
+ "created": "2026-12-07",
+ "status": "active"
+}
