@@ -1,0 +1,136 @@
+{
+ "id": "sr-000258",
+ "title": "Sandcastles on a Heroku dyno",
+ "style": "myth",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "myth": "Files an app writes to a Heroku dyno's local disk stay there for good.",
+ "beats": [
+  {
+   "say": "Dex saves uploads straight onto his Heroku dyno's disk.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 68,
+     "anim": "drop"
+    },
+    {
+     "id": "server",
+     "x": 85
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Myth: files on a dyno's disk stay put.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. Each restart begins from a fresh copy of the latest deploy. Local files vanish.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "Sandcastle, meet tide. Ada sips coffee and points at a database.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod",
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 55,
+     "y": 45,
+     "anim": "rise"
+    }
+   ],
+   "sign": "STATE: DATABASE",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Each Heroku dyno starts from a fresh copy of the most recent deploy.",
+   "source": "articles/platform-architecture/application-containers.md",
+   "evidence": "Each dyno starts from a fresh copy of the most recent deploy"
+  },
+  {
+   "claim": "Anything written to a dyno's local disk is lost when the dyno stops or restarts.",
+   "source": "articles/platform-architecture/application-containers.md",
+   "evidence": "anything written to local disk is lost when the dyno stops or restarts"
+  },
+  {
+   "claim": "On Heroku, state has to live in an attached database or add-on rather than on dyno disk.",
+   "source": "articles/platform-architecture/application-containers.md",
+   "evidence": "state has to live in an attached database or add-on rather than on dyno disk"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/application-containers.md",
+   "id": "kt:application-containers",
+   "title": "Application Containers",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "0aa231e3431070509e754b5d5296581bff07f9d8"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

@@ -1,0 +1,143 @@
+{
+ "id": "sr-000271",
+ "title": "Checkpoints never hit pause",
+ "style": "myth",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "archie",
+  "bolt"
+ ],
+ "myth": "Developer Console checkpoints pause execution like breakpoints.",
+ "beats": [
+  {
+   "say": "Dex clicks the editor margin in the Developer Console. A checkpoint appears.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70,
+     "y": 52
+    },
+    {
+     "id": "desk",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Myth: checkpoints pause your code, just like breakpoints.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 72
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. They capture variables and heap, but never pause. Holding a transaction open would burden shared servers.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 52
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "The code races past. Dex studies the snapshot afterwards, like a photo finish.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 25,
+     "anim": "run"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "y": 45,
+     "anim": "rise"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Clicking the editor margin sets a checkpoint that captures variables and heap at that line in the next run.",
+   "source": "articles/devops-and-alm/developer-console.md",
+   "evidence": "captures variables and heap at that line in the next run"
+  },
+  {
+   "claim": "Checkpoints are not breakpoints: they record detailed state but never pause execution.",
+   "source": "articles/devops-and-alm/developer-console.md",
+   "evidence": "They record detailed state but never pause execution"
+  },
+  {
+   "claim": "Holding a transaction and its database connections open is a problem on shared multitenant infrastructure.",
+   "source": "articles/devops-and-alm/developer-console.md",
+   "evidence": "a problem on shared multitenant infrastructure"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/developer-console.md",
+   "id": "kt:developer-console",
+   "title": "Developer Console",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "caa256376c4a544e3fac9736a7ce7a8d509385c7"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

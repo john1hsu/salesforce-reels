@@ -1,0 +1,137 @@
+{
+ "id": "sr-000265",
+ "title": "Native apps outside the FedRAMP wall",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "A native AppExchange app is inside Government Cloud Plus's FedRAMP High authorization.",
+ "beats": [
+  {
+   "say": "Dex installs a native AppExchange app in Government Cloud Plus.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "drop"
+    },
+    {
+     "id": "shield",
+     "x": 85,
+     "y": 40
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Myth: it's native, so it's covered by the FedRAMP High authorization too.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 72,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. Salesforce says AppExchange apps sit outside the authorization boundary. Even native ones.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie draws the boundary. Dex's app waves from the wrong side of the wall.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55
+    },
+    {
+     "id": "box",
+     "x": 85,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce lists a FedRAMP High security package for Government Cloud Plus.",
+   "source": "articles/public-sector-and-compliance/fedramp-high.md",
+   "evidence": "a FedRAMP High security package for Government Cloud Plus"
+  },
+  {
+   "claim": "AppExchange apps sit outside the FedRAMP authorization boundary, even native ones.",
+   "source": "articles/public-sector-and-compliance/fedramp-high.md",
+   "evidence": "AppExchange apps sit outside the authorization boundary, even native ones"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/fedramp-high.md",
+   "id": "kt:fedramp-high",
+   "title": "FedRAMP High",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "fe4d7231a5f5373e61e765bdd2bcedf1d0448f5a"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

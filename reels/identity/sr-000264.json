@@ -1,0 +1,125 @@
+{
+ "id": "sr-000264",
+ "title": "Ten million logins a month",
+ "style": "fact",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "archie",
+  "bolt",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "The External Identity license is for people outside your company: customers, partners, dealers.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 70,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Its job is identity. Register once, then sign in everywhere.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 68,
+     "y": 48,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "How big can it go? Salesforce recommends staying under ten million unique logins a month.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "sign": "10M LOGINS/MONTH",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Planning bigger? Talk to Salesforce first. Penny is already dialing.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 45,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 75,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The External Identity license is designed for people outside the company network.",
+   "source": "articles/identity/external-identity-license.md",
+   "evidence": "designed for people outside the company network"
+  },
+  {
+   "claim": "It lets an external person register once and then sign in to your sites and apps with one account.",
+   "source": "articles/identity/external-identity-license.md",
+   "evidence": "register once and then sign in to your sites and apps"
+  },
+  {
+   "claim": "Salesforce recommends staying under 10 million unique logins per month; above that, talk to Salesforce first.",
+   "source": "articles/identity/external-identity-license.md",
+   "evidence": "recommends staying under 10 million unique logins per month"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/external-identity-license.md",
+   "id": "kt:external-identity-license",
+   "title": "External Identity License",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "dd78e04be82116756d66f2c15b7efe36baee5330"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

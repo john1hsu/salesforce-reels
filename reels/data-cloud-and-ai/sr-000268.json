@@ -1,0 +1,141 @@
+{
+ "id": "sr-000268",
+ "title": "Atlas stops filing flight plans",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "bolt",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "The old assistant wrote its whole plan up front, then flew it in order.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 48,
+     "anim": "bob"
+    },
+    {
+     "id": "plane",
+     "x": 85,
+     "y": 25
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Follow-up questions went badly. Every extra action made it slower and worse.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "So Atlas flies a loop instead: reason, act, observe, repeat.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "spin",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 70,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "REASON ACT OBSERVE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Now Bolt checks each result, and can even land to ask Penny a question.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 55,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Before Atlas, the model wrote a multistep plan up front and executed it in order.",
+   "source": "articles/data-cloud-and-ai/atlas-reasoning-engine.md",
+   "evidence": "the model wrote a multistep plan up front and executed it in order"
+  },
+  {
+   "claim": "In testing, follow-up questions went badly and every added action made latency and answer quality worse.",
+   "source": "articles/data-cloud-and-ai/atlas-reasoning-engine.md",
+   "evidence": "every added action made latency and answer quality worse"
+  },
+  {
+   "claim": "Atlas's core is a loop of reasoning, acting and observing.",
+   "source": "articles/data-cloud-and-ai/atlas-reasoning-engine.md",
+   "evidence": "The core is a loop of reasoning, acting and observing"
+  },
+  {
+   "claim": "Atlas may stop to ask the user a clarifying question mid-task.",
+   "source": "articles/data-cloud-and-ai/atlas-reasoning-engine.md",
+   "evidence": "it may stop to ask the user a clarifying question"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/atlas-reasoning-engine.md",
+   "id": "kt:atlas-reasoning-engine",
+   "title": "Atlas Reasoning Engine",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "905c7bd0e2a2d6b7b4671bbe1da6ca7e731515b2"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

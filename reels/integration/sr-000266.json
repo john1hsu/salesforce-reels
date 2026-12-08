@@ -1,0 +1,130 @@
+{
+ "id": "sr-000266",
+ "title": "Route 53 and the private road",
+ "style": "story",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "An app in AWS wants to reach the Salesforce org. Privately, please.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 72,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A Route 53 private hosted zone answers only inside its own VPC.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 48,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "PRIVATE ZONE",
+   "sfx": "zap"
+  },
+  {
+   "say": "It points the org's My Domain name at the Private Connect endpoint's IP address.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 75,
+     "flip": true,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 52
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Same name, private road. Bolt's code doesn't change at all.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "run",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 82,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Route 53 private hosted zone answers only for clients inside the VPCs associated with it.",
+   "source": "articles/integration/amazon-route-53.md",
+   "evidence": "answers only for clients inside the VPCs associated with it"
+  },
+  {
+   "claim": "For Private Connect inbound, a record maps the org's My Domain name to the endpoint subnet's IP address.",
+   "source": "articles/integration/amazon-route-53.md",
+   "evidence": "the org's My Domain name to the endpoint subnet's IP address"
+  },
+  {
+   "claim": "Once the My Domain name resolves to the endpoint, clients need no code change.",
+   "source": "articles/integration/amazon-route-53.md",
+   "evidence": "clients need no code change"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/amazon-route-53.md",
+   "id": "kt:amazon-route-53",
+   "title": "Amazon Route 53",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "0a8cde37c549f2eec7a73b873756b251030c5065"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

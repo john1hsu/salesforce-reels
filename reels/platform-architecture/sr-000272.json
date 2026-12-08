@@ -1,0 +1,136 @@
+{
+ "id": "sr-000272",
+ "title": "Three zones, no shared plug",
+ "style": "fact",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "archie",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Hyperforce copies mission-critical services and data across at least three availability zones.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 60
+    },
+    {
+     "id": "server",
+     "x": 75
+    },
+    {
+     "id": "server",
+     "x": 90
+    }
+   ],
+   "sign": "3+ ZONES",
+   "sfx": "powerup"
+  },
+  {
+   "say": "They sit close enough to act like one system.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Yet they share no single point of failure. Not power, not cooling, not network links.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "y": 40,
+     "anim": "pulse"
+    },
+    {
+     "id": "shield",
+     "x": 85,
+     "y": 45
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex trips over one zone's power cord. The other zones don't even notice.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 75,
+     "anim": "shake"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Hyperforce replicates mission-critical services and data across at least three availability zones.",
+   "source": "articles/platform-architecture/distributed-computing.md",
+   "evidence": "replicated across at least three availability zones"
+  },
+  {
+   "claim": "The zones are close enough to act as one system yet share no single point of failure.",
+   "source": "articles/platform-architecture/distributed-computing.md",
+   "evidence": "close enough to act as one system yet share no single point of failure"
+  },
+  {
+   "claim": "The zones share no single point of failure such as power, cooling or network links.",
+   "source": "articles/platform-architecture/distributed-computing.md",
+   "evidence": "such as power, cooling or network links"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/distributed-computing.md",
+   "id": "kt:distributed-computing",
+   "title": "Distributed Computing",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "dbbe7211a0f20d5fc96ffaa2d8c66fd88aba758d"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

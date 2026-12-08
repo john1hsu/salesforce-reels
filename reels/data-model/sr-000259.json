@@ -1,0 +1,136 @@
+{
+ "id": "sr-000259",
+ "title": "Asset level minus one",
+ "style": "fact",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "archie",
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Every asset in a hierarchy has a level. Root is one, children two.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "sign": "ROOT = LEVEL 1",
+   "sfx": "blip"
+  },
+  {
+   "say": "It's read-only. Salesforce recalculates it on update.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 68,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "But assets older than the field? They show minus one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 75,
+     "anim": "shake"
+    }
+   ],
+   "sign": "LEVEL: -1",
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Not a basement. Ada updates the record once, and the real level appears.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 55,
+     "y": 45,
+     "anim": "rise"
+    }
+   ],
+   "sign": "LEVEL: 2",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In an asset hierarchy the root is level 1 and its children are level 2.",
+   "source": "articles/data-model/asset-hierarchy.md",
+   "evidence": "The root is level 1, its children level 2"
+  },
+  {
+   "claim": "Asset Level is a read-only integer that Salesforce recalculates when the asset is updated.",
+   "source": "articles/data-model/asset-hierarchy.md",
+   "evidence": "a read-only integer that Salesforce recalculates when the asset is updated"
+  },
+  {
+   "claim": "Assets created before the level field existed show a level of -1 until the record is next updated.",
+   "source": "articles/data-model/asset-hierarchy.md",
+   "evidence": "show a level of -1 until the record is next updated"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/asset-hierarchy.md",
+   "id": "kt:asset-hierarchy",
+   "title": "Asset Hierarchy",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "e553927dae3a6858996ae42785dd0514f6888948"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

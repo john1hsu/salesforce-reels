@@ -1,0 +1,138 @@
+{
+ "id": "sr-000261",
+ "title": "Bolt adds four and two",
+ "style": "humor",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "bolt",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny asks Bolt to add two to four. Bolt announces: adding now.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "On a number variable, Add does real arithmetic. Six. Penny cheers.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "4 + 2 = 6",
+   "sfx": "coin"
+  },
+  {
+   "say": "Then Dex hands Bolt a text variable. Same request.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "On text, Add sticks it on the end. Forty-two. Bolt has never been prouder.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "penny",
+     "x": 82,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "sign": "TEXT: 42",
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Add on a number or currency variable in a flow Assignment does real arithmetic.",
+   "source": "articles/automation/flow-assignment-element.md",
+   "evidence": "on a number or currency variable it does real arithmetic"
+  },
+  {
+   "claim": "Add on a text variable appends text to the end.",
+   "source": "articles/automation/flow-assignment-element.md",
+   "evidence": "on a text variable appends text to the end"
+  },
+  {
+   "claim": "With numbers, 4 plus 2 gives 6, not 42.",
+   "source": "articles/automation/flow-assignment-element.md",
+   "evidence": "4 plus 2 gives 6, not 42"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-assignment-element.md",
+   "id": "kt:flow-assignment-element",
+   "title": "Assignment Element",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "b2f062e767422759b014119bca216611a91b2a70"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

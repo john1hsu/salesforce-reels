@@ -1,0 +1,133 @@
+{
+ "id": "sr-000257",
+ "title": "The test suite guest list",
+ "style": "story",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex groups his billing tests into one named suite.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SUITE: BILLING",
+   "sfx": "coin"
+  },
+  {
+   "say": "Later he writes a new test and runs the suite. It never runs.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 72
+    },
+    {
+     "id": "scroll",
+     "x": 55,
+     "y": 50
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: a suite is a guest list. New tests stay out unless added, or caught by a wildcard.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "NOT ON THE LIST",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex adds his name. Velvet rope lifted.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "enter-left",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 75,
+     "anim": "grow"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An Apex test suite is a named collection of Apex test classes run together as one unit.",
+   "source": "articles/devops-and-alm/apex-test-suites.md",
+   "evidence": "a named collection of Apex test classes that you run together"
+  },
+  {
+   "claim": "A suite lists class names, so new test classes are left out unless someone adds them or a wildcard pattern catches them.",
+   "source": "articles/devops-and-alm/apex-test-suites.md",
+   "evidence": "new test classes are left out unless someone adds them"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/apex-test-suites.md",
+   "id": "kt:apex-test-suites",
+   "title": "Apex Test Suites",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "682b6ac55bdfce3942565fb1d56aa4a54c83960a"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

@@ -1,0 +1,134 @@
+{
+ "id": "sr-000267",
+ "title": "Safety net, not a miracle",
+ "style": "humor",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex queries one account by Id and grabs its name. No match? Exception.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 70,
+     "y": 50,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie suggests a question mark before the dot. Safe navigation.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "sign": "?.",
+   "sfx": "blip"
+  },
+  {
+   "say": "Now zero rows simply return null. No crash.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 45,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 75,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Two rows, though? Still throws. It's a safety net, not a miracle.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 55,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sign": "2 ROWS = BOOM",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Assigning a zero-row query result to a single sObject normally raises an exception.",
+   "source": "articles/development/apex-safe-navigation-operator.md",
+   "evidence": "assigning a zero-row query result to a single sObject normally raises an exception"
+  },
+  {
+   "claim": "With the safe navigation operator, a single-row SOQL query returns null when no row matches.",
+   "source": "articles/development/apex-safe-navigation-operator.md",
+   "evidence": "returns null when no row matches, where the unguarded form throws"
+  },
+  {
+   "claim": "A query that returns more than one row still throws, even with the operator.",
+   "source": "articles/development/apex-safe-navigation-operator.md",
+   "evidence": "a query that returns more than one row still throws"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-safe-navigation-operator.md",
+   "id": "kt:apex-safe-navigation-operator",
+   "title": "Apex Safe Navigation Operator",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "ffa0db72f88b6af59073394d3e31d9b88e991918"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

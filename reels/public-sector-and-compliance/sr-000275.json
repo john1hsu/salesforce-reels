@@ -1,0 +1,142 @@
+{
+ "id": "sr-000275",
+ "title": "Approved algorithm, uncertified module",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "Using a FIPS-approved algorithm such as AES makes a product FIPS 140-3 compliant.",
+ "beats": [
+  {
+   "say": "Dex proudly presents his app. It uses AES, a FIPS-approved algorithm.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Myth: an approved algorithm makes the product compliant.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72,
+     "anim": "rise"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. The specific module, version and operating environment need a certificate, and must run in approved mode.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Is Dex compliant now? Archie: it depends. On a certificate.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An algorithm such as AES being FIPS-approved does not make a product compliant.",
+   "source": "articles/public-sector-and-compliance/fips-140-3.md",
+   "evidence": "does not make a product compliant"
+  },
+  {
+   "claim": "What matters is that the specific module, version and operating environment hold a certificate.",
+   "source": "articles/public-sector-and-compliance/fips-140-3.md",
+   "evidence": "the specific module, version and operating environment hold a certificate"
+  },
+  {
+   "claim": "The certified module must also run in its approved mode.",
+   "source": "articles/public-sector-and-compliance/fips-140-3.md",
+   "evidence": "run in their approved mode"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/fips-140-3.md",
+   "id": "kt:fips-140-3",
+   "title": "FIPS 140-3",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "eb2475160663a96e9898a43b13f6f008149d300a"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

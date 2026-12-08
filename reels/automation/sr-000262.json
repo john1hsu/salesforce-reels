@@ -1,0 +1,134 @@
+{
+ "id": "sr-000262",
+ "title": "An Assignment is not a save",
+ "style": "myth",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "myth": "Setting fields on a record variable in a flow Assignment saves them to the record.",
+ "beats": [
+  {
+   "say": "Dex sets the Status field in a flow Assignment. Job done, he declares.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70,
+     "y": 52
+    },
+    {
+     "id": "desk",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Myth: an Assignment saves the change to the record.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 72,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. It only changes values in the flow's memory. The record never noticed.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "anim": "none"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada adds an Update Records element. Now it's written. She sips her coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 72,
+     "anim": "grow"
+    }
+   ],
+   "sign": "UPDATE RECORDS",
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An Assignment changes values only in the flow's memory.",
+   "source": "articles/automation/flow-assignment-element.md",
+   "evidence": "an Assignment changes values only in the flow's memory"
+  },
+  {
+   "claim": "To save field changes on a record variable you still need an Update Records element.",
+   "source": "articles/automation/flow-assignment-element.md",
+   "evidence": "you still need an Update Records element to write the change"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-assignment-element.md",
+   "id": "kt:flow-assignment-element",
+   "title": "Assignment Element",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "b2f062e767422759b014119bca216611a91b2a70"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

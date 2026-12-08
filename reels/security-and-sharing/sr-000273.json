@@ -1,0 +1,148 @@
+{
+ "id": "sr-000273",
+ "title": "The bounce nobody saw",
+ "style": "story",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "archie",
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Since Spring twenty-six, Salesforce won't send mail from a domain your org hasn't verified.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45
+    },
+    {
+     "id": "stop",
+     "x": 88
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "In the email composer, you get an error. Fair enough.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70,
+     "y": 52
+    },
+    {
+     "id": "desk",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sign": "UNAUTHORIZED",
+   "sfx": "error"
+  },
+  {
+   "say": "But Apex, Flow and alerts can fail without a word on screen.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada searches the email logs for the five-fifty bounce. There they all are.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 65,
+     "y": 45,
+     "anim": "pulse"
+    },
+    {
+     "id": "envelope",
+     "x": 85,
+     "y": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "550 5.7.1",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Under the requirement introduced with Spring '26, delivery fails for Salesforce-sent mail from an unverified domain.",
+   "source": "articles/security-and-sharing/email-domain-verification.md",
+   "evidence": "Under the requirement introduced with Spring '26, delivery fails for Salesforce-sent mail"
+  },
+  {
+   "claim": "In the email composer an unverified domain is blocked with an unauthorized domain error.",
+   "source": "articles/security-and-sharing/email-domain-verification.md",
+   "evidence": "In the email composer an unverified domain is blocked"
+  },
+  {
+   "claim": "Apex, Flow and alerts can fail with no UI message.",
+   "source": "articles/security-and-sharing/email-domain-verification.md",
+   "evidence": "but Apex, Flow and alerts can fail with no UI message"
+  },
+  {
+   "claim": "Admins should search email logs for the 550 5.7.1 bounce to find silent failures.",
+   "source": "articles/security-and-sharing/email-domain-verification.md",
+   "evidence": "search email logs for the 550 5.7.1"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/email-domain-verification.md",
+   "id": "kt:email-domain-verification",
+   "title": "Email Domain Verification",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "f843e9b6232c460bfe108861cc3bd0f3aec66f85"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

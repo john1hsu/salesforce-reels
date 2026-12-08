@@ -1,0 +1,150 @@
+{
+ "id": "sr-000260",
+ "title": "ARC seals for forwarded mail",
+ "style": "story",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "bolt",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "A message passes through a mailing list, which rewrites it.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 65,
+     "y": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "SPF and DKIM break on the trail. DMARC frowns.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 50,
+     "anim": "shake"
+    },
+    {
+     "id": "stop",
+     "x": 85
+    }
+   ],
+   "sign": "DMARC: FAIL",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Enter ARC. Each forwarder adds a sealed note: here's what I saw on arrival.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 68,
+     "y": 50,
+     "anim": "pulse"
+    },
+    {
+     "id": "shield",
+     "x": 85,
+     "y": 40
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Up to fifty seals per chain. Receivers may trust them. Not must.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod",
+     "emote": "..."
+    },
+    {
+     "id": "bolt",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 58,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ARC: 50 MAX",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Forwarders and mailing lists can break SPF and DKIM, and with them DMARC.",
+   "source": "articles/security-and-sharing/email-authentication.md",
+   "evidence": "which can break SPF and DKIM and, with them, DMARC"
+  },
+  {
+   "claim": "ARC records a chain of custody so authentication results survive forwarders and mailing lists.",
+   "source": "articles/security-and-sharing/email-authentication.md",
+   "evidence": "records a chain of custody so results survive forwarders and mailing lists"
+  },
+  {
+   "claim": "An ARC chain can hold up to 50 instances.",
+   "source": "articles/security-and-sharing/email-authentication.md",
+   "evidence": "A chain can hold up to 50 instances"
+  },
+  {
+   "claim": "A receiver may use a valid ARC chain but is not obliged to trust the intermediaries that sealed it.",
+   "source": "articles/security-and-sharing/email-authentication.md",
+   "evidence": "is not obliged to trust the intermediaries that sealed it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/email-authentication.md",
+   "id": "kt:email-authentication",
+   "title": "Email Authentication",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "d9dc37c09b0df38b0d641d5ef801f0b0d39cfe57"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

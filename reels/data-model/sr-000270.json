@@ -1,0 +1,135 @@
+{
+ "id": "sr-000270",
+ "title": "Last seven days has eight",
+ "style": "myth",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "myth": "The SOQL date literal LAST_N_DAYS:7 covers exactly seven days.",
+ "beats": [
+  {
+   "say": "Dex writes a query filter for the last seven days. Easy week.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sign": "LAST_N_DAYS:7",
+   "sfx": "blip"
+  },
+  {
+   "say": "Myth: that's exactly seven days.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "y": 45
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Busted. Last N days includes today, so seven gives you eight. Next N days starts tomorrow.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sign": "BUSTED: 7 + 1",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex recounts his week. It had a bonus day all along. Ada sips her coffee.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "sulk",
+     "emote": "sweat"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 85,
+     "y": 50
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "LAST_N_DAYS:n includes today, so it spans n+1 days.",
+   "source": "articles/data-model/date-and-date-time-fields.md",
+   "evidence": "so it spans n+1 days, while"
+  },
+  {
+   "claim": "NEXT_N_DAYS:n starts tomorrow.",
+   "source": "articles/data-model/date-and-date-time-fields.md",
+   "evidence": "while NEXT_N_DAYS:n starts tomorrow"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/date-and-date-time-fields.md",
+   "id": "kt:date-and-date-time-fields",
+   "title": "Date and Date/Time Fields",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "db9e4f9bbf5b29e16cf1a22737d6a4757a6fa5ee"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

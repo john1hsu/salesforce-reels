@@ -1,0 +1,131 @@
+{
+ "id": "sr-000269",
+ "title": "The capability map that survived the reorg",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny draws a capability map. Every box is named after a department.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Monday: a reorganization. Half the boxes are suddenly wrong.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70,
+     "anim": "shake"
+    },
+    {
+     "id": "calendar",
+     "x": 88,
+     "y": 35
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: a capability says what the business does. Not who does it, or how.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 72,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "WHAT, NOT WHO",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny renames the boxes. Will it survive the next reorg? Archie, for once: yes.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "y": 45,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A business capability is what the business does, stated without saying how, why or where it is done.",
+   "source": "articles/architecture-practice/business-architecture.md",
+   "evidence": "what the business does, stated without saying how, why or where it is done"
+  },
+  {
+   "claim": "Keep capabilities independent of today's org chart and system names, or the map changes with every reorganization.",
+   "source": "articles/architecture-practice/business-architecture.md",
+   "evidence": "keep capabilities independent of today's org chart and system names"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/business-architecture.md",
+   "id": "kt:business-architecture",
+   "title": "Business Architecture",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "a6aa1e5ec4c7542e5adf8c56a65a6c02be594303"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}

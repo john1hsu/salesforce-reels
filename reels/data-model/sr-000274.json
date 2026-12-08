@@ -1,0 +1,131 @@
+{
+ "id": "sr-000274",
+ "title": "Midnight GMT is yesterday afternoon",
+ "style": "fact",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "archie",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Date/Time values live in GMT and show in each viewer's time zone.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny turns today's date into a Date/Time. It lands at midnight GMT.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sign": "00:00 GMT",
+   "sfx": "coin"
+  },
+  {
+   "say": "For a San Francisco user in daylight time, that's five p.m. yesterday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "sign": "5:00 PM YESTERDAY",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Her Friday deadline is now Thursday. She is thrilled.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "anger"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true,
+     "anim": "nod",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 58,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Date/Time values are stored in GMT and displayed in the time zone of whoever is viewing them.",
+   "source": "articles/data-model/date-and-date-time-fields.md",
+   "evidence": "stored in GMT and displayed in the time zone of whoever is viewing it"
+  },
+  {
+   "claim": "DATETIMEVALUE(TODAY()) sets midnight GMT, so a San Francisco user in daylight time sees 5:00 p.m. on the previous day.",
+   "source": "articles/data-model/date-and-date-time-fields.md",
+   "evidence": "sets midnight GMT, so a San Francisco user in daylight time sees 5:00 p.m."
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/date-and-date-time-fields.md",
+   "id": "kt:date-and-date-time-fields",
+   "title": "Date and Date/Time Fields",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "db9e4f9bbf5b29e16cf1a22737d6a4757a6fa5ee"
+  }
+ ],
+ "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "verified_release": "Winter '27",
+ "created": "2026-12-08",
+ "status": "active"
+}
