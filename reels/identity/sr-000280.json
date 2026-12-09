@@ -1,0 +1,140 @@
+{
+ "id": "sr-000280",
+ "title": "The mystery guest at the Apple ball",
+ "style": "humor",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "bolt",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt guards the guest list. Announcing: I will match every Apple sign-in by email.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 62,
+     "y": 45,
+     "anim": "bob"
+    },
+    {
+     "id": "door",
+     "x": 85
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A guest arrives with their Apple ID hidden.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "emote": "?"
+    },
+    {
+     "id": "penny",
+     "x": 85,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 92
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Apple sends an anonymized user ID instead. Nothing to match.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sign": "ANON ID",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada tweaks the registration handler for hidden IDs. Bolt bows to the mystery guest.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 20,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 48,
+     "anim": "spin"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "If a user hides their Apple ID, Apple sends the org an anonymized user ID.",
+   "source": "articles/identity/apple-authentication-provider.md",
+   "evidence": "Apple sends the org an anonymized user ID"
+  },
+  {
+   "claim": "Registration handlers that match users by email or Apple identifier have to allow for hidden Apple IDs.",
+   "source": "articles/identity/apple-authentication-provider.md",
+   "evidence": "Handlers that match users by email or Apple identifier have to allow for this"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/apple-authentication-provider.md",
+   "id": "kt:apple-authentication-provider",
+   "title": "Apple Authentication Provider",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "f6ff285dafc301e7581f0b75288cc3465ab351e7"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

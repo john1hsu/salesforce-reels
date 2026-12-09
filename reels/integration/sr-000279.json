@@ -1,0 +1,151 @@
+{
+ "id": "sr-000279",
+ "title": "The private line that isn't encrypted",
+ "style": "fact",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex runs a private fiber line from his data center into AWS. Totally secret, right?",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 55
+    },
+    {
+     "id": "cloud",
+     "x": 82,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Surprise. Direct Connect isn't encrypted by default.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 60,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "sign": "NOT ENCRYPTED",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Dedicated ten and one hundred gigabit links offer MACsec. At one gigabit or below, add a VPN.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 48,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "MACsec 10/100G",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada sips coffee. His Salesforce API calls use TLS anyway.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 46,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "AWS Direct Connect is not encrypted by default.",
+   "source": "articles/integration/aws-direct-connect.md",
+   "evidence": "Direct Connect is not encrypted by default"
+  },
+  {
+   "claim": "MACsec is offered on dedicated 10 and 100 Gbps connections; at 1 Gbps or below, run a VPN over the link.",
+   "source": "articles/integration/aws-direct-connect.md",
+   "evidence": "MACsec is offered on dedicated 10 and 100 Gbps connections"
+  },
+  {
+   "claim": "At 1 Gbps or below, the guidance is to run a VPN over the Direct Connect link instead.",
+   "source": "articles/integration/aws-direct-connect.md",
+   "evidence": "at 1 Gbps or below, run a VPN over the link instead"
+  },
+  {
+   "claim": "Salesforce API calls on this path still use TLS, so the payload is encrypted end to end even without MACsec.",
+   "source": "articles/integration/aws-direct-connect.md",
+   "evidence": "Salesforce API calls on this path still use TLS"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/aws-direct-connect.md",
+   "id": "kt:aws-direct-connect",
+   "title": "AWS Direct Connect",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "04badb239688c89832061ff0a06c6dc30bcc164e"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

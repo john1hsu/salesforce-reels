@@ -1,0 +1,140 @@
+{
+ "id": "sr-000284",
+ "title": "The Dev Hub left drifting in space",
+ "style": "story",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex makes his free Developer Edition org his Dev Hub, and builds package versions there.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 66,
+     "anim": "rise"
+    },
+    {
+     "id": "box",
+     "x": 82,
+     "y": 60,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Then he stops logging in.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "float",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 66,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "none"
+  },
+  {
+   "say": "Developer Edition orgs can expire from inactivity, and package versions belong to their Dev Hub.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "anim": "fly-right"
+    },
+    {
+     "id": "box",
+     "x": 55,
+     "y": 55,
+     "scale": 2,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "No hub, no versions. Next time, Dex keeps his hub in an active production org.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Developer Edition orgs can expire due to inactivity.",
+   "source": "articles/devops-and-alm/developer-edition.md",
+   "evidence": "Developer Edition orgs can expire due to inactivity"
+  },
+  {
+   "claim": "Package versions belong to their Dev Hub, so if a Developer Edition Dev Hub expires you lose access to them.",
+   "source": "articles/devops-and-alm/developer-edition.md",
+   "evidence": "if a Developer Edition Dev Hub expires you lose access to them"
+  },
+  {
+   "claim": "Salesforce recommends an active production org as Dev Hub for unlocked packages.",
+   "source": "articles/devops-and-alm/developer-edition.md",
+   "evidence": "recommends an active production org for unlocked packages"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/developer-edition.md",
+   "id": "kt:developer-edition",
+   "title": "Developer Edition",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "5649db289346b848970727aea8cb7963a80967e4"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

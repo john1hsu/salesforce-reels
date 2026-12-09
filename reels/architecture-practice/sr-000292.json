@@ -1,0 +1,156 @@
+{
+ "id": "sr-000292",
+ "title": "Moving day with the doors wide open",
+ "style": "story",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Moving day. Dex loads legacy data with triggers on and sharing set to Private.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 55,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 72,
+     "anim": "drop"
+    },
+    {
+     "id": "server",
+     "x": 90
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Each save drags automation and sharing math along. The load crawls.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 62,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "box",
+     "x": 78
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's plan: set the defaults to Public Read Write, and suspend automation first.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 48,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "OPEN, THEN LOAD",
+   "sfx": "blip"
+  },
+  {
+   "say": "Then load, tighten the defaults, and switch automation back on.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "y": 40,
+     "anim": "fly-right"
+    },
+    {
+     "id": "lock",
+     "x": 85,
+     "anim": "drop"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Before loading, set organization-wide defaults on the target objects to Public Read/Write so no sharing rows are computed during the load.",
+   "source": "articles/architecture-practice/data-migration-strategy.md",
+   "evidence": "set organization-wide defaults on the target objects to Public Read/Write"
+  },
+  {
+   "claim": "Apex triggers, workflow and validation rules multiply the cost of every save, so automation is suspended during the load.",
+   "source": "articles/architecture-practice/data-migration-strategy.md",
+   "evidence": "Apex triggers, workflow and validation rules multiply the cost of every save"
+  },
+  {
+   "claim": "After loading, tighten the defaults to Private or Public Read Only and re-enable the automation that was switched off.",
+   "source": "articles/architecture-practice/data-migration-strategy.md",
+   "evidence": "re-enable the automation that was switched off"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/data-migration-strategy.md",
+   "id": "kt:data-migration-strategy",
+   "title": "Data Migration Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "1ed4603dba6832d9cb6646c789873c963da0b37e"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

@@ -1,0 +1,140 @@
+{
+ "id": "sr-000294",
+ "title": "The switch that stays off in the government cloud",
+ "style": "myth",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "bolt"
+ ],
+ "myth": "DevOps Center appears in Government Cloud Plus Setup, so it's fine to turn on there.",
+ "beats": [
+  {
+   "say": "Penny spots DevOps Center in her Government Cloud Plus Setup.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 66,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "It's right there in Setup, so it must be safe to switch on!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 66,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Busted. It's unavailable there, and the guide says don't enable it.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "That can send data outside the authorization boundary. Bolt announces: I will not touch it.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 50,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "DevOps Center is not available in Government Cloud Plus or the EU Operating Zone.",
+   "source": "articles/devops-and-alm/devops-center.md",
+   "evidence": "Not available in Government Cloud Plus or the EU Operating Zone"
+  },
+  {
+   "claim": "The developer guide says DevOps Center appears in Government Cloud Setup but should not be enabled there.",
+   "source": "articles/devops-and-alm/devops-center.md",
+   "evidence": "appears in Government Cloud Setup but should not be enabled there"
+  },
+  {
+   "claim": "Turning on the managed package in Government Cloud Plus can send data outside the authorization boundary.",
+   "source": "articles/devops-and-alm/devops-center.md",
+   "evidence": "can send data outside the authorization boundary"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/devops-center.md",
+   "id": "kt:devops-center",
+   "title": "DevOps Center",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "ed05756cb12d28086b0ed52b831f9736cb942614"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

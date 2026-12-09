@@ -1,0 +1,165 @@
+{
+ "id": "sr-000281",
+ "title": "Who spent, not what sold",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a big-spender segment. A quick one.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex builds a calculated insight: total spend, grouped by order number.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 62,
+     "y": 50
+    },
+    {
+     "id": "desk",
+     "x": 62,
+     "scale": 4
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Classic mistake: grouping only by a business key.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 66,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: join Unified Individual and make its primary key a dimension.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 48,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "KEY = DIMENSION",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Now the insight knows who spent, not just what sold.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "For segmentation, the most common calculated insight mistake is grouping only by a business key.",
+   "source": "articles/data-cloud-and-ai/calculated-insights.md",
+   "evidence": "the most common mistake is grouping only by a business key"
+  },
+  {
+   "claim": "A segment-ready insight must join the object you segment on, such as Unified Individual, and include its primary key as a dimension.",
+   "source": "articles/data-cloud-and-ai/calculated-insights.md",
+   "evidence": "include that object's primary key as a dimension"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/calculated-insights.md",
+   "id": "kt:calculated-insights",
+   "title": "Calculated Insights",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "42d5fa8208d01bbde49a79f94d32c95260758e42"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

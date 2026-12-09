@@ -1,0 +1,173 @@
+{
+ "id": "sr-000277",
+ "title": "Global is a one-way door",
+ "style": "humor",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex makes every class in his managed package global. More doors, more friends!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    },
+    {
+     "id": "door",
+     "x": 68
+    },
+    {
+     "id": "door",
+     "x": 86
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Archie says global members become a public API that subscribers compile against.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 48,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "After release, you can't delete or rename them.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 60,
+     "scale": 4,
+     "anim": "shake"
+    },
+    {
+     "id": "lock",
+     "x": 60,
+     "y": 55,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sign": "NO TAKEBACKS",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Or even downgrade them.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 65,
+     "scale": 4
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips her coffee. Global is a one-way door.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 60,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In a managed package, global members form a public API that subscribers compile against.",
+   "source": "articles/development/apex-access-modifiers.md",
+   "evidence": "global members form a public API that subscribers compile against"
+  },
+  {
+   "claim": "Once a managed package version is released, you can't delete or rename a global class, method or variable.",
+   "source": "articles/development/apex-access-modifiers.md",
+   "evidence": "you can't delete or rename a global class, method, variable or enum"
+  },
+  {
+   "claim": "After release you can't downgrade a global member to a narrower access modifier.",
+   "source": "articles/development/apex-access-modifiers.md",
+   "evidence": "or downgrade global to a narrower modifier"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-access-modifiers.md",
+   "id": "kt:apex-access-modifiers",
+   "title": "Apex Access Modifiers",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "69ebc876a4094823190ea159bf31f7bcf8085568"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

@@ -1,0 +1,137 @@
+{
+ "id": "sr-000282",
+ "title": "Dex votes for Dex",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex proposes a change to the sharing model. Then he raises his hand to approve it.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie objects. A change control board keeps proposers and approvers apart.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Developers and admins shouldn't approve their own changes.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 65,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "NO SELF-APPROVAL",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex lowers his hand. Even a tiny board needs at least two members.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "sweat"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 78,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sign": "BOARD: 2+",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A change control board's central rule is separation of duties: administrators and developers should not both propose and approve their own changes.",
+   "source": "articles/architecture-practice/change-control-board.md",
+   "evidence": "administrators and developers should not be able to both propose and approve their own changes"
+  },
+  {
+   "claim": "A low-impact system may need as few as two board members.",
+   "source": "articles/architecture-practice/change-control-board.md",
+   "evidence": "a low-impact system may need as few as two members"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/change-control-board.md",
+   "id": "kt:change-control-board",
+   "title": "Change Control Board",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "939ed68a68aaa67eb6b461bcf0b8d98215cf3fb4"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

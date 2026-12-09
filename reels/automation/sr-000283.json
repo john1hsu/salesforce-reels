@@ -1,0 +1,163 @@
+{
+ "id": "sr-000283",
+ "title": "The delegate's suspiciously empty inbox",
+ "style": "fact",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Archie leaves on holiday and names Ada his delegated approver.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "exit-right"
+    },
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 40,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada opens Items to Approve. Empty. Suspiciously empty.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 62,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "sign": "0 ITEMS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Delegates can approve, but pending records don't show in their Items to Approve list.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 62,
+     "y": 40,
+     "anim": "pulse"
+    },
+    {
+     "id": "envelope",
+     "x": 78,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Salesforce calls this expected behaviour.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 40,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  },
+  {
+   "say": "So Ada sips her coffee and switches on delegated approval emails.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 65,
+     "y": 40,
+     "anim": "fly-left"
+    },
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 50,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A delegate can approve, but pending records do not show in their Items to Approve list.",
+   "source": "articles/automation/delegated-approvers.md",
+   "evidence": "pending records do not show in their Items to Approve list"
+  },
+  {
+   "claim": "Salesforce calls the missing Items to Approve entries for delegates expected behaviour.",
+   "source": "articles/automation/delegated-approvers.md",
+   "evidence": "Salesforce calls this expected behaviour"
+  },
+  {
+   "claim": "Setting the delegate's Receive Approval Request Emails option to include delegated approvals makes Salesforce email them.",
+   "source": "articles/automation/delegated-approvers.md",
+   "evidence": "to include delegated approvals makes Salesforce email them"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/delegated-approvers.md",
+   "id": "kt:delegated-approvers",
+   "title": "Delegated Approvers",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "5b82aa5335509388788ca1844f2a2a037d661973"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

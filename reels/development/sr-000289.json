@@ -1,0 +1,129 @@
+{
+ "id": "sr-000289",
+ "title": "The test that found an empty dungeon",
+ "style": "fact",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's test hunts for his org's favourite account. The treasure room is empty.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 68,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Since API version twenty-four, test methods can't see existing org records, only data they create.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 68,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "API 24.0",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "A few setup objects, like User and Profile, stay visible.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 62,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Ada sips coffee. Bring your own treasure: create data in each test.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Since API version 24.0, test methods cannot see pre-existing org records, only the data they create.",
+   "source": "articles/development/apex-testing.md",
+   "evidence": "test methods cannot see pre-existing org records"
+  },
+  {
+   "claim": "A handful of setup-style objects such as User and Profile remain visible to tests.",
+   "source": "articles/development/apex-testing.md",
+   "evidence": "such as User, Profile, Organization, RecordType and ApexClass remain visible"
+  },
+  {
+   "claim": "Salesforce recommends creating test data inside each test wherever possible.",
+   "source": "articles/development/apex-testing.md",
+   "evidence": "recommends creating test data inside each test wherever possible"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-testing.md",
+   "id": "kt:apex-testing",
+   "title": "Apex Testing",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "d52c3ce27e56d2ee4af95f5fff416b83eccf4ba2"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

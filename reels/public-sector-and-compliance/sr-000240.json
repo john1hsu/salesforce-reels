@@ -129,11 +129,12 @@
    "title": "FedRAMP",
    "domain": "public-sector-and-compliance",
    "release": "Winter '27",
-   "blob": "28bbf1cda6992323715bc554dc05f590b4d13f72"
+   "blob": "b98a0b2dede6b99c5fefee66afa8bdd4bec6eb6f"
   }
  ],
- "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
  "verified_release": "Winter '27",
  "created": "2026-12-07",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-09"
 }

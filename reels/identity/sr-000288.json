@@ -1,0 +1,148 @@
+{
+ "id": "sr-000288",
+ "title": "The one-minute boarding gate",
+ "style": "humor",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "bolt",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Bolt fetches Penny a frontdoor link into Salesforce. One minute, one use.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 50,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "1 MIN, 1 USE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt dawdles. Announcing: I will request a fresh one.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Same link. Calls within that minute return the same URL, with no extra time.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 55,
+     "y": 40,
+     "anim": "shake"
+    },
+    {
+     "id": "clock",
+     "x": 75,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Penny sprints for the gate. Bolt announces: you have eleven seconds.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 60,
+     "anim": "run"
+    },
+    {
+     "id": "bolt",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 85,
+     "anim": "bob"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A frontdoor URL is valid for up to one minute after it is returned.",
+   "source": "articles/identity/frontdoor-jsp-session-bridging.md",
+   "evidence": "valid for up to one minute after it is returned"
+  },
+  {
+   "claim": "A frontdoor URL can be used only once.",
+   "source": "articles/identity/frontdoor-jsp-session-bridging.md",
+   "evidence": "and can be used only once"
+  },
+  {
+   "claim": "Calling the endpoint again inside that minute returns the same URL without extending its expiry.",
+   "source": "articles/identity/frontdoor-jsp-session-bridging.md",
+   "evidence": "returns the same URL without extending its expiry"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/frontdoor-jsp-session-bridging.md",
+   "id": "kt:frontdoor-jsp-session-bridging",
+   "title": "Frontdoor.jsp Session Bridging",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "23d622653a9541660c0c216d17b1196dfd60c003"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

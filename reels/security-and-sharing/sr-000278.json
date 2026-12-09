@@ -1,0 +1,151 @@
+{
+ "id": "sr-000278",
+ "title": "The relay riders and the honest stamp",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "bolt",
+  "penny",
+  "archie"
+ ],
+ "myth": "A valid ARC chain proves the forwarded message and everyone who handled it can be trusted.",
+ "beats": [
+  {
+   "say": "Each mail hop stamps what the seals looked like on arrival. That's ARC.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 62,
+     "y": 50,
+     "anim": "fly-right"
+    },
+    {
+     "id": "cactus",
+     "x": 85
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Penny says the chain checks out, so the letter is trustworthy!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 52,
+     "y": 45,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "blip"
+  },
+  {
+   "say": "Busted. It proves who sealed it, and that nobody tampered with the stamps.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Not that the riders are honest. Trust the custodians first.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "ARC lets each mail intermediary record and sign the authentication results it saw on arrival.",
+   "source": "articles/security-and-sharing/authenticated-received-chain.md",
+   "evidence": "record and sign the authentication results it saw on arrival"
+  },
+  {
+   "claim": "A passing ARC chain proves which domains sealed the message and that the recorded results were not tampered with.",
+   "source": "articles/security-and-sharing/authenticated-received-chain.md",
+   "evidence": "proves which domains sealed the message and that the recorded results were not tampered with"
+  },
+  {
+   "claim": "A passing chain does not prove the sealing domains are honest; the evidence is only useful if the custodians can be trusted.",
+   "source": "articles/security-and-sharing/authenticated-received-chain.md",
+   "evidence": "it does not prove those domains are honest"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/authenticated-received-chain.md",
+   "id": "kt:authenticated-received-chain",
+   "title": "Authenticated Received Chain (ARC)",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "8571b7447b823d1946f80b24a628d7dff79e484f"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

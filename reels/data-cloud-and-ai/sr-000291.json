@@ -1,0 +1,140 @@
+{
+ "id": "sr-000291",
+ "title": "Consent doesn't pack its bags",
+ "style": "myth",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "archie",
+  "bolt"
+ ],
+ "myth": "When a customer changes email address, their opt-in consent carries over to the new address.",
+ "beats": [
+  {
+   "say": "Penny's customer switches email addresses. Penny cheers: her newsletter opt-in comes along!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 62,
+     "y": 45,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Busted. In Data 360, consent hangs off the contact point, not the person.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "The old consent stays with the old address. The new address needs its own consent record.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 55,
+     "y": 45,
+     "anim": "none"
+    },
+    {
+     "id": "scroll",
+     "x": 78,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Bolt announces: emailing nobody until they say yes.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 85
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "If a customer's address changes, the old consent does not carry over.",
+   "source": "articles/data-cloud-and-ai/consent-management-in-data-cloud.md",
+   "evidence": "if a customer's address changes, the old consent does not carry over"
+  },
+  {
+   "claim": "A new consent record is needed for the new address, because consent is anchored to the contact point.",
+   "source": "articles/data-cloud-and-ai/consent-management-in-data-cloud.md",
+   "evidence": "a new consent record is needed for the new address"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/consent-management-in-data-cloud.md",
+   "id": "kt:consent-management-in-data-cloud",
+   "title": "Consent Management in Data 360",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "e50cab0e2272af12bc9a7aa6e33180285276448f"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}

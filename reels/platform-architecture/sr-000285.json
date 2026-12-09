@@ -1,0 +1,133 @@
+{
+ "id": "sr-000285",
+ "title": "The vanishing refund button trick",
+ "style": "myth",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "myth": "A dynamic action filter on a field users can't read reliably hides the action from them.",
+ "beats": [
+  {
+   "say": "Dex hides the Refund button with a dynamic action filter on a field interns can't read.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "spin",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 68
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Interns can't read it, so they'll never see the button.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 68,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Busted. If the user can't read that field, the criterion counts as true.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap",
+   "props": [
+    {
+     "id": "coffee",
+     "x": 80,
+     "y": 55,
+     "scale": 2
+    }
+   ]
+  },
+  {
+   "say": "Ta-da. The button can still appear. Filters shape pages, not access.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 68,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "If a user cannot access the field a dynamic action filter checks, that criterion evaluates to true, so the action can still appear.",
+   "source": "articles/platform-architecture/dynamic-actions.md",
+   "evidence": "If a user cannot access the field a filter checks, that criterion evaluates to true"
+  },
+  {
+   "claim": "Visibility filters shape the page rather than enforce access.",
+   "source": "articles/platform-architecture/dynamic-actions.md",
+   "evidence": "Visibility filters shape the page rather than enforce access"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/dynamic-actions.md",
+   "id": "kt:dynamic-actions",
+   "title": "Dynamic Actions",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "4f84e91519850839b8d00ad0c2b5805f1b2b94e2"
+  }
+ ],
+ "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "verified_release": "Winter '27",
+ "created": "2026-12-09",
+ "status": "active"
+}
