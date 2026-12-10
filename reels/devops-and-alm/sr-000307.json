@@ -1,0 +1,158 @@
+{
+ "id": "sr-000307",
+ "title": "The quality gate that never opens",
+ "style": "humor",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex sets a DevOps Testing quality gate: perfection, forever, or nothing ships.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70
+    },
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Promotion triggers the stage's suites. One tiny warning. The gate slams shut.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70,
+     "anim": "shake"
+    },
+    {
+     "id": "bug",
+     "x": 50,
+     "y": 55,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "GATE: FAILED",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Penny needs it by Friday. Nothing has moved since Tuesday.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "shake"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 35,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada sips coffee. Gates should be strict but achievable. Unreachable ones just stall promotion.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 48,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sign": "STRICT, NOT STUCK",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In DevOps Testing, a failed quality gate blocks the change from advancing.",
+   "source": "articles/devops-and-alm/devops-testing.md",
+   "evidence": "A failed gate blocks the change from advancing"
+  },
+  {
+   "claim": "Creating a review for a work item, or promoting it, triggers every suite assigned to that stage.",
+   "source": "articles/devops-and-alm/devops-testing.md",
+   "evidence": "or promoting it, triggers every suite assigned to that stage"
+  },
+  {
+   "claim": "Salesforce advises gates that are strict but achievable.",
+   "source": "articles/devops-and-alm/devops-testing.md",
+   "evidence": "Gates should be strict but achievable"
+  },
+  {
+   "claim": "An unreachable quality gate simply stalls promotion.",
+   "source": "articles/devops-and-alm/devops-testing.md",
+   "evidence": "an unreachable gate simply stalls promotion"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/devops-testing.md",
+   "id": "kt:devops-testing",
+   "title": "DevOps Testing",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "cfc4a5cb72b136f65b8124ddb56da37650be8c48"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

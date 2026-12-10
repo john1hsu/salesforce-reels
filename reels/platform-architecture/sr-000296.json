@@ -1,0 +1,141 @@
+{
+ "id": "sr-000296",
+ "title": "The highlights panel curtain",
+ "style": "myth",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "myth": "Hiding a field in the Dynamic Highlights Panel with a visibility rule stops users from accessing it.",
+ "beats": [
+  {
+   "say": "Penny hides a secret discount field in the highlights panel with a visibility rule. Locked away!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "blip"
+  },
+  {
+   "say": "Busted. A visibility rule only decides what the page displays. Access is untouched.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "That rule is a curtain, not a dungeon door.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada brings the real lock. Field-level security is what protects the data.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 78,
+     "y": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FACT: USE FLS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Dynamic Highlights Panel visibility rules change what the page shows, not what a user can access.",
+   "source": "articles/platform-architecture/dynamic-highlights-panel.md",
+   "evidence": "Visibility rules change what the page shows, not what a user can access"
+  },
+  {
+   "claim": "Data protection still comes from field-level security.",
+   "source": "articles/platform-architecture/dynamic-highlights-panel.md",
+   "evidence": "data protection still comes from field-level security"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/dynamic-highlights-panel.md",
+   "id": "kt:dynamic-highlights-panel",
+   "title": "Dynamic Highlights Panel",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "a7a0eab01d41e04e409d27bc67a559108afc4709"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

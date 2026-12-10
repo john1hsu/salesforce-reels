@@ -1,0 +1,153 @@
+{
+ "id": "sr-000295",
+ "title": "Ten thousand cookies and the burnt three",
+ "style": "story",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny needs ten thousand cookies by Friday. Just a quick one.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada uses Batch Management trays: up to two thousand records per Flow batch.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 58,
+     "y": 55,
+     "scale": 2
+    },
+    {
+     "id": "cookie",
+     "x": 72,
+     "y": 55,
+     "scale": 2
+    },
+    {
+     "id": "cookie",
+     "x": 86,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sign": "BATCH: 2,000",
+   "sfx": "coin"
+  },
+  {
+   "say": "Three cookies burn. Dex grabs the oven mitts to redo everything.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "run",
+     "emote": "sweat"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 60,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips her coffee. Submit Failed Records reruns only the burnt ones.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 50,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "RERUN FAILED ONLY",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Flow-type Batch Management jobs accept a batch size of up to 2,000 records.",
+   "source": "articles/automation/batch-management.md",
+   "evidence": "Flow-type jobs accept up to 2,000 records"
+  },
+  {
+   "claim": "The Submit Failed Records Batch Job action reruns only chosen failed record IDs instead of the whole job.",
+   "source": "articles/automation/batch-management.md",
+   "evidence": "reruns only the chosen failed record IDs from a parent batch job"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/batch-management.md",
+   "id": "kt:batch-management",
+   "title": "Batch Management",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "6edd2a5903203b97573296d0bdc30d62269cb58a"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

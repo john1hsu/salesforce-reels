@@ -1,0 +1,155 @@
+{
+ "id": "sr-000298",
+ "title": "Passport control for csmith and CSmith",
+ "style": "humor",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "bolt",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "SAML airport, passport control. Salesforce can match each arriving assertion to a user by Federation ID.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 30,
+     "y": 30,
+     "anim": "fly-right"
+    },
+    {
+     "id": "ticket",
+     "x": 45,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Dex plans a sneaky second user: CSmith, right beside lowercase csmith.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 48,
+     "y": 50,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt stamps it denied. The case-insensitive option, on by default, blocks it.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 68,
+     "flip": true,
+     "anim": "shake"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sign": "csmith = CSmith",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Salesforce says keep it on. One traveller, one passport.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "flip": true,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 48,
+     "y": 50,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Federation ID is one of the ways Salesforce decides which user an incoming SAML assertion belongs to.",
+   "source": "articles/identity/federation-id.md",
+   "evidence": "one of the ways Salesforce decides which user an incoming assertion belongs to"
+  },
+  {
+   "claim": "The Make Federation ID case-insensitive option is on by default the first time SAML is enabled.",
+   "source": "articles/identity/federation-id.md",
+   "evidence": "It is switched on by default the first time SAML is enabled"
+  },
+  {
+   "claim": "The option stops admins creating separate users whose Federation IDs differ only in case.",
+   "source": "articles/identity/federation-id.md",
+   "evidence": "stops admins from creating separate users whose IDs differ only in case"
+  },
+  {
+   "claim": "Salesforce recommends leaving the case-insensitive option on.",
+   "source": "articles/identity/federation-id.md",
+   "evidence": "Salesforce recommends leaving it on"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/federation-id.md",
+   "id": "kt:federation-id",
+   "title": "Federation ID",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "ca7d3b4be2f352416c9a992cea2fa7248d40b4e3"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

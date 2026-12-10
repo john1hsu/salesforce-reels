@@ -1,0 +1,155 @@
+{
+ "id": "sr-000304",
+ "title": "Where the engine does its lifting",
+ "style": "fact",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex searches the server room for where Data Processing Engine does its lifting.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70
+    },
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Not here. DPE's work doesn't run on the core transaction engine.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "NOT CORE",
+   "sfx": "zap"
+  },
+  {
+   "say": "It runs on CRM Analytics or Data 360, then writes results back.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 30,
+     "y": 40,
+     "scale": 2
+    },
+    {
+     "id": "cloud",
+     "x": 50,
+     "y": 25,
+     "anim": "bob"
+    },
+    {
+     "id": "database",
+     "x": 30,
+     "y": 65,
+     "scale": 2
+    }
+   ],
+   "sign": "CRMA / DATA 360",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie sums it up: read, reshape, write back. Somewhere else does the sweating.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Data Processing Engine's work does not run on the core transaction engine.",
+   "source": "articles/automation/data-processing-engine.md",
+   "evidence": "The work itself does not run on the core transaction engine"
+  },
+  {
+   "claim": "CRM Analytics and Data 360 are DPE's two run-time platforms.",
+   "source": "articles/automation/data-processing-engine.md",
+   "evidence": "Trailhead names CRM Analytics and Data 360 as DPE's two run-time platforms"
+  },
+  {
+   "claim": "A DPE definition writes its results back to the org as new or updated records.",
+   "source": "articles/automation/data-processing-engine.md",
+   "evidence": "writes the results back to the org as new or updated records"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/data-processing-engine.md",
+   "id": "kt:data-processing-engine",
+   "title": "Data Processing Engine",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "2d42cc9239d8912360f86dbf50d9b2a726013c2e"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

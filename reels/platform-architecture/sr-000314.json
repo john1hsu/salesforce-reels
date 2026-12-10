@@ -1,0 +1,158 @@
+{
+ "id": "sr-000314",
+ "title": "Two keys, one lock, ten seconds",
+ "style": "story",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "ada",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "End of quarter. Dex's integration reshuffles roles while Ada moves a role.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "run"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 30,
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Both need the group membership lock. Moving a role blocks almost everything else.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "?"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 45,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "zap"
+  },
+  {
+   "say": "The platform waits up to ten seconds. Then Gus whistles: could not acquire lock.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 20,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 80,
+     "y": 30,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "sign": "WAIT: 10s",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: group jobs take turns, and integrations retry.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 42,
+     "y": 40,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce guidance describes the platform waiting up to 10 seconds for the group membership lock.",
+   "source": "articles/platform-architecture/group-membership-locking.md",
+   "evidence": "the platform waiting up to 10 seconds for the lock"
+  },
+  {
+   "claim": "An operation that cannot get the lock fails with 'could not acquire lock'.",
+   "source": "articles/platform-architecture/group-membership-locking.md",
+   "evidence": "it fails with \"could not acquire lock\""
+  },
+  {
+   "claim": "Role reparenting still blocks almost every other group update, even with granular locking.",
+   "source": "articles/platform-architecture/group-membership-locking.md",
+   "evidence": "still blocks almost every other group update"
+  },
+  {
+   "claim": "Mitigation: schedule group maintenance jobs so they don't overlap and build retry logic into integrations.",
+   "source": "articles/platform-architecture/group-membership-locking.md",
+   "evidence": "Schedule group maintenance jobs so they do not overlap"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/group-membership-locking.md",
+   "id": "kt:group-membership-locking",
+   "title": "Group Membership Locking",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "e17bdf01a436ea9fc4643f6df432107ae96ae022"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

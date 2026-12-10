@@ -1,0 +1,142 @@
+{
+ "id": "sr-000297",
+ "title": "Bolt builds a relay and waits",
+ "style": "story",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt builds a shiny relay to the company mail server, then waits.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 72
+    },
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 45,
+     "scale": 2
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Nothing moves. A relay does nothing on its own.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada adds an active email domain filter that points at it, by sender or recipient domain.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FILTER -> RELAY",
+   "sfx": "blip"
+  },
+  {
+   "say": "Envelopes whoosh out. Bolt files it, very literally, under: relays need filters.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 40,
+     "anim": "fly-right"
+    },
+    {
+     "id": "envelope",
+     "x": 75,
+     "y": 55,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An email relay does nothing on its own.",
+   "source": "articles/security-and-sharing/email-relay.md",
+   "evidence": "A relay does nothing on its own"
+  },
+  {
+   "claim": "A relay takes effect only when an active email domain filter points at it.",
+   "source": "articles/security-and-sharing/email-relay.md",
+   "evidence": "takes effect only when an active email domain filter points at it"
+  },
+  {
+   "claim": "Email domain filters can restrict the relay by sender domains and by recipient domains.",
+   "source": "articles/security-and-sharing/email-relay.md",
+   "evidence": "can restrict it by sender domains and by recipient domains"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/email-relay.md",
+   "id": "kt:email-relay",
+   "title": "Email Relay",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "41775c9403c92cf4e6cec712f376a5375aefc1b0"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

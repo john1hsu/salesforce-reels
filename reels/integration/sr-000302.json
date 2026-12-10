@@ -1,0 +1,137 @@
+{
+ "id": "sr-000302",
+ "title": "The rocket that ran on first-hour fuel",
+ "style": "story",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex deploys a tiny 0.1 vCore CloudHub worker and benchmarks it at once.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70
+    }
+   ],
+   "sign": "0.1 vCore",
+   "sfx": "powerup"
+  },
+  {
+   "say": "It rockets! Dex declares the smallest size is plenty.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "anim": "rise"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie explains: fractional workers run unlimited for their first hour, then only burst briefly.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 35,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "HOUR 1: UNLIMITED",
+   "sfx": "blip"
+  },
+  {
+   "say": "The advice: wait an hour before performance testing. Dex's rocket coasts.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 55,
+     "y": 40,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Fractional CloudHub worker sizes run in unlimited mode for their first hour.",
+   "source": "articles/integration/cloudhub.md",
+   "evidence": "run in unlimited mode for their first hour"
+  },
+  {
+   "claim": "The 0.1 and 0.2 vCore sizes have limited CPU and I/O and can only burst briefly.",
+   "source": "articles/integration/cloudhub.md",
+   "evidence": "have limited CPU and I/O and can only burst briefly"
+  },
+  {
+   "claim": "MuleSoft advises waiting an hour after deployment before performance testing.",
+   "source": "articles/integration/cloudhub.md",
+   "evidence": "waiting an hour after deployment before performance testing"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/cloudhub.md",
+   "id": "kt:cloudhub",
+   "title": "CloudHub",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "c98f62c793949db25a901c21c9114e22128aab31"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

@@ -1,0 +1,138 @@
+{
+ "id": "sr-000299",
+ "title": "The three sandcastle changes",
+ "style": "fact",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "FedRAMP sorts changes into three piles. Archie explains with a sandcastle.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 65
+    },
+    {
+     "id": "box",
+     "x": 82,
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Routine recurring, like patching or firewall rules, needs no agency review.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 65,
+     "anim": "bob"
+    }
+   ],
+   "sign": "ROUTINE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Adaptive tweaks what's there, like swapping a crypto module for an equivalent one.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 62,
+     "y": 45,
+     "anim": "spin"
+    },
+    {
+     "id": "lock",
+     "x": 78,
+     "y": 55
+    }
+   ],
+   "sign": "ADAPTIVE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Transformative moves major parts, like a large datacenter migration. Penny calls it a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "TRANSFORMATIVE",
+   "fx": "shake",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Routine recurring FedRAMP changes such as firewall rule updates or routine patching need no agency review.",
+   "source": "articles/public-sector-and-compliance/fedramp-significant-change-request.md",
+   "evidence": "updating firewall rules or routine patching, need no agency review"
+  },
+  {
+   "claim": "Adaptive changes adjust existing components, such as swapping a cryptographic module for an equivalent one.",
+   "source": "articles/public-sector-and-compliance/fedramp-significant-change-request.md",
+   "evidence": "swapping a cryptographic module for an equivalent one"
+  },
+  {
+   "claim": "Transformative changes add, replace or remove major parts, such as a large datacenter migration.",
+   "source": "articles/public-sector-and-compliance/fedramp-significant-change-request.md",
+   "evidence": "Transformative changes add, replace or remove major parts"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/fedramp-significant-change-request.md",
+   "id": "kt:fedramp-significant-change-request",
+   "title": "FedRAMP Significant Change Request (SCR)",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "16d70c2857c1e7e8d0b8646dcca1fb8e638bac23"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

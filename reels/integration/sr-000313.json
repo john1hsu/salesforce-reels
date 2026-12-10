@@ -1,0 +1,139 @@
+{
+ "id": "sr-000313",
+ "title": "A Canadian runway is not a passport",
+ "style": "story",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex deploys his CloudHub 2.0 app to a Canadian region from the US control plane.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 65,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "He announces the app now lives in Canada Cloud. Passport stamped!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 60,
+     "y": 45,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie: the region sets the app's domain. It isn't the control plane. Not Canada Cloud.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "sign": "REGION != PLANE",
+   "sfx": "zap"
+  },
+  {
+   "say": "Want another region? Redeploy. Planes don't swap countries mid-flight.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 50,
+     "y": 30,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In CloudHub 2.0 the chosen region sets the app's domain and is not the same as the control plane.",
+   "source": "articles/integration/cloudhub-2.md",
+   "evidence": "sets the app's domain and is not the same as the control plane"
+  },
+  {
+   "claim": "Deploying to a Canadian region from the US control plane does not make the app Canada Cloud.",
+   "source": "articles/integration/cloudhub-2.md",
+   "evidence": "does not make the app Canada Cloud"
+  },
+  {
+   "claim": "Moving a CloudHub 2.0 app to another region means redeploying.",
+   "source": "articles/integration/cloudhub-2.md",
+   "evidence": "moving regions means redeploying"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/cloudhub-2.md",
+   "id": "kt:cloudhub-2",
+   "title": "CloudHub 2.0",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "a997e7d87e61410e42b9a2e6e49e40e171d905d9"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

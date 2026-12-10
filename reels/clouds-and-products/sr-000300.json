@@ -1,0 +1,150 @@
+{
+ "id": "sr-000300",
+ "title": "One bar of signal on the mountain",
+ "style": "humor",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Up the mountain, Dex's phone shows one bar. Online or not?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "enter-left",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 62,
+     "y": 45,
+     "scale": 2,
+     "anim": "shake"
+    },
+    {
+     "id": "tree",
+     "x": 85
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The Field Service app ignores the bars and pings the Salesforce API every fifteen seconds.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 62,
+     "y": 45,
+     "scale": 2,
+     "anim": "pulse"
+    },
+    {
+     "id": "clock",
+     "x": 82,
+     "y": 30,
+     "scale": 2
+    }
+   ],
+   "sign": "CHECK: 15s",
+   "sfx": "blip"
+  },
+  {
+   "say": "Three failed checks and it goes offline.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 60,
+     "y": 25,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "3 FAILS = OFFLINE",
+   "fx": "snow",
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex keeps working offline. An app that admits it's lost beats one that pretends.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 55,
+     "y": 50,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Field Service app decides it is offline by repeatedly checking the Salesforce API, not just looking for signal.",
+   "source": "articles/clouds-and-products/field-service-mobile-app.md",
+   "evidence": "checking the Salesforce API rather than just looking for Wi-Fi or cellular signal"
+  },
+  {
+   "claim": "By default the app checks the connection every 15 seconds while online.",
+   "source": "articles/clouds-and-products/field-service-mobile-app.md",
+   "evidence": "A connection check every 15 seconds while online"
+  },
+  {
+   "claim": "By default the app goes offline after 3 failed checks.",
+   "source": "articles/clouds-and-products/field-service-mobile-app.md",
+   "evidence": "Offline after 3 failed checks"
+  },
+  {
+   "claim": "Offline priming lets the worker keep working without signal.",
+   "source": "articles/clouds-and-products/field-service-mobile-app.md",
+   "evidence": "so the worker keeps working without signal"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/field-service-mobile-app.md",
+   "id": "kt:field-service-mobile-app",
+   "title": "Field Service Mobile App",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "d0c3cdb6015ca97c039737ee498bb469d3024d54"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

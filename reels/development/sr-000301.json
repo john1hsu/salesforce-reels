@@ -1,0 +1,157 @@
+{
+ "id": "sr-000301",
+ "title": "One fan, one ticket, one trigger",
+ "style": "myth",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "An Apex trigger always runs for exactly one record at a time.",
+ "beats": [
+  {
+   "say": "Dex's trigger assumes one record per run. One fan, one ticket.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 65,
+     "y": 45,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "blip"
+  },
+  {
+   "say": "Busted. A trigger can receive one record or many.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 45,
+     "y": 40,
+     "anim": "fly-left"
+    },
+    {
+     "id": "ticket",
+     "x": 55,
+     "y": 55,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "zap"
+  },
+  {
+   "say": "Save more than two hundred records and they're split into batches, one trigger call per batch.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 45
+    },
+    {
+     "id": "box",
+     "x": 55,
+     "y": 60
+    }
+   ],
+   "sign": "200+ = BATCHES",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So loop over Trigger dot new. Every fan gets scanned.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 55,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An Apex trigger may receive one record or many.",
+   "source": "articles/development/apex-triggers.md",
+   "evidence": "A trigger may receive one record or many"
+  },
+  {
+   "claim": "DML on more than 200 records is processed in batches, with the trigger invoked once per batch.",
+   "source": "articles/development/apex-triggers.md",
+   "evidence": "DML on more than 200 records is processed in batches"
+  },
+  {
+   "claim": "Trigger code must loop over Trigger.new rather than assume a single record.",
+   "source": "articles/development/apex-triggers.md",
+   "evidence": "loop over Trigger.new rather than assume a single record"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-triggers.md",
+   "id": "kt:apex-triggers",
+   "title": "Apex Triggers",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "b1377e97b677b1564b10f0ecfcae55635189ccb7"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

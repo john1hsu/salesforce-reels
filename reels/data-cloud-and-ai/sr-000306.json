@@ -1,0 +1,161 @@
+{
+ "id": "sr-000306",
+ "title": "The guest list nobody checks",
+ "style": "myth",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "archie",
+  "dex",
+  "bolt"
+ ],
+ "myth": "A new granular allow policy in Data 360 restricts access straight away, even with Allow All active.",
+ "beats": [
+  {
+   "say": "Penny writes a careful allow policy in Data 360. Only Finance gets in!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70
+    },
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 45,
+     "scale": 2
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "blip"
+  },
+  {
+   "say": "Busted. Every org starts with an Allow All policy already switched on.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "With Allow All active, a guest list changes nothing. Only deny policies bite.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "run"
+    },
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "run"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 60
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie's plan: test the new policies first, then retire Allow All.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45,
+     "y": 40,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FACT: DENY BITES",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Every new and existing Data 360 org starts with a preactivated Allow All policy.",
+   "source": "articles/data-cloud-and-ai/data-360-access-policies.md",
+   "evidence": "Every new and existing Data 360 org starts with a preactivated Allow All policy"
+  },
+  {
+   "claim": "While Allow All is active, a granular allow policy has no visible effect.",
+   "source": "articles/data-cloud-and-ai/data-360-access-policies.md",
+   "evidence": "any granular allow policy you write has no visible effect"
+  },
+  {
+   "claim": "While Allow All is active, only deny policies change anything.",
+   "source": "articles/data-cloud-and-ai/data-360-access-policies.md",
+   "evidence": "only deny policies change anything"
+  },
+  {
+   "claim": "Trailhead recommends building and testing new policies while Allow All is still active, then removing it.",
+   "source": "articles/data-cloud-and-ai/data-360-access-policies.md",
+   "evidence": "Build and test the new allow and deny policies while Allow All is still active"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-access-policies.md",
+   "id": "kt:data-360-access-policies",
+   "title": "Data 360 Access Policies",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "53f8fbfb00ff5e5deb07a22b45b318ffeac73a43"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

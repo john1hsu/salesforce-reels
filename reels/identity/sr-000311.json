@@ -1,0 +1,168 @@
+{
+ "id": "sr-000311",
+ "title": "One disguise at a time",
+ "style": "story",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny's dashboard looks wrong. She grants Ada login access for a chosen time.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 45,
+     "anim": "fly-right"
+    },
+    {
+     "id": "clock",
+     "x": 52,
+     "y": 25,
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada clicks Login beside Penny's name and sees exactly what Penny sees.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 50,
+     "scale": 2,
+     "anim": "pulse"
+    },
+    {
+     "id": "magnifier",
+     "x": 85,
+     "y": 40
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Dex suggests logging in as Bolt from inside Penny's session. Nesting!",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "jump",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "y": 55,
+     "scale": 2
+    },
+    {
+     "id": "box",
+     "x": 50,
+     "y": 45,
+     "scale": 1
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Nope. No second Log In As while you're already someone else.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "shake"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sign": "ONE DISGUISE",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A user can grant an admin or support party login access for a chosen duration.",
+   "source": "articles/identity/grant-login-access.md",
+   "evidence": "give an admin or support party access for a chosen duration"
+  },
+  {
+   "claim": "Logging in as a user is usually done to reproduce a problem exactly as the user sees it.",
+   "source": "articles/identity/grant-login-access.md",
+   "evidence": "usually to reproduce a problem exactly as the user sees it"
+  },
+  {
+   "claim": "The admin clicks the Login link beside the user's name in Setup > Users.",
+   "source": "articles/identity/grant-login-access.md",
+   "evidence": "clicks the Login link beside the user's name"
+  },
+  {
+   "claim": "An admin can't start a second Log In As while already logged in as someone.",
+   "source": "articles/identity/grant-login-access.md",
+   "evidence": "can't start a second Log In As while already logged in as someone"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/grant-login-access.md",
+   "id": "kt:grant-login-access",
+   "title": "Grant Login Access",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "dc6bc4618d383486b52fd384a1ea616ca390e045"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

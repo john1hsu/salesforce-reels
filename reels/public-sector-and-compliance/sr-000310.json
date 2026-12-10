@@ -1,0 +1,165 @@
+{
+ "id": "sr-000310",
+ "title": "A smoke alarm, not a group vote",
+ "style": "fact",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "archie",
+  "penny",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "FIPS 199 grades a system on confidentiality, integrity and availability.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "sign": "C / I / A",
+   "sfx": "blip"
+  },
+  {
+   "say": "Each gets low, moderate or high.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 68,
+     "y": 45,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny's system: low, low, high. Average it to moderate?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 45,
+     "scale": 2
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Gus blows the whistle. Under FIPS 200, any single high makes it high-impact.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 20,
+     "y": 40,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sign": "ANY HIGH = HIGH",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Highest wins. A smoke alarm, not a group vote.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "gus",
+     "x": 65,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 48,
+     "y": 50,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "FIPS 199 rates confidentiality, integrity and availability separately.",
+   "source": "articles/public-sector-and-compliance/fips-199.md",
+   "evidence": "FIPS 199 rates three security objectives separately"
+  },
+  {
+   "claim": "Each objective gets one of three potential impact levels: low, moderate or high.",
+   "source": "articles/public-sector-and-compliance/fips-199.md",
+   "evidence": "Each objective gets one of three potential impact levels"
+  },
+  {
+   "claim": "Under FIPS 200, a system is high-impact if any objective is high.",
+   "source": "articles/public-sector-and-compliance/fips-199.md",
+   "evidence": "a system is high-impact if any objective is high"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/fips-199.md",
+   "id": "kt:fips-199",
+   "title": "FIPS 199",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "9f6966e781a0e1b50ac2c764cc9b1dc875dce2e7"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

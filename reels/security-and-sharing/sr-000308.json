@@ -1,0 +1,165 @@
+{
+ "id": "sr-000308",
+ "title": "STARTTLS is a polite suggestion",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "If a mail server offers STARTTLS, every message to it is guaranteed to travel encrypted.",
+ "beats": [
+  {
+   "say": "Dex: our server offers STARTTLS, so all mail is encrypted. Done.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 65,
+     "y": 45,
+     "anim": "fly-right"
+    },
+    {
+     "id": "lock",
+     "x": 80,
+     "y": 45,
+     "scale": 2
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "blip"
+  },
+  {
+   "say": "Busted. STARTTLS is usually opportunistic, and something in the path can strip the offer.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 50,
+     "y": 55,
+     "scale": 2,
+     "anim": "shake"
+    },
+    {
+     "id": "lock",
+     "x": 55,
+     "y": 35,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "And when certificates fail, many servers shrug and fall back to cleartext.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 45,
+     "anim": "bob"
+    },
+    {
+     "id": "tree",
+     "x": 85
+    }
+   ],
+   "fx": "rain",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: MTA-STS or DANE lets the receiver insist on TLS.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 48,
+     "y": 45,
+     "scale": 2,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FACT: ENFORCE TLS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "STARTTLS is usually opportunistic.",
+   "source": "articles/security-and-sharing/email-security.md",
+   "evidence": "the weakness is that STARTTLS is usually opportunistic"
+  },
+  {
+   "claim": "An attacker in the path can strip the server's STARTTLS offer.",
+   "source": "articles/security-and-sharing/email-security.md",
+   "evidence": "an attacker in the path can strip the server's offer"
+  },
+  {
+   "claim": "Many mail servers fall back to cleartext when certificate validation fails.",
+   "source": "articles/security-and-sharing/email-security.md",
+   "evidence": "many mail servers fall back to cleartext when certificate validation fails"
+  },
+  {
+   "claim": "DANE and MTA-STS let a receiving domain signal that TLS must be used.",
+   "source": "articles/security-and-sharing/email-security.md",
+   "evidence": "Two mechanisms let a receiving domain signal that TLS must be used"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/email-security.md",
+   "id": "kt:email-security",
+   "title": "Email Security",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "233a8f44ef248407f98e0b4ab9e5bfd6197d0ac4"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

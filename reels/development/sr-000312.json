@@ -1,0 +1,151 @@
+{
+ "id": "sr-000312",
+ "title": "Bottles that never leave the beach",
+ "style": "humor",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex writes three notes, corks them in bottles, and queues them for later. Asynchronous Apex!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 55,
+     "y": 55,
+     "scale": 2
+    },
+    {
+     "id": "envelope",
+     "x": 68,
+     "y": 55,
+     "scale": 2
+    },
+    {
+     "id": "envelope",
+     "x": 81,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Then his transaction hits an error and rolls back.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 65,
+     "y": 50,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "The bottles never float out. Jobs from a rolled-back transaction are discarded, not run.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 65,
+     "y": 60,
+     "scale": 2,
+     "anim": "shake"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 82
+    }
+   ],
+   "sign": "ROLLBACK = NO JOBS",
+   "fx": "rain",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada sips coffee. Nothing sails until the commit.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Asynchronous Apex queues work that runs later in a separate transaction from the caller.",
+   "source": "articles/development/asynchronous-apex.md",
+   "evidence": "in a separate transaction from the caller"
+  },
+  {
+   "claim": "If the originating transaction rolls back, the jobs it queued are discarded rather than executed.",
+   "source": "articles/development/asynchronous-apex.md",
+   "evidence": "the jobs it queued are discarded rather than executed"
+  },
+  {
+   "claim": "A queued job only runs after the originating transaction commits.",
+   "source": "articles/development/asynchronous-apex.md",
+   "evidence": "a queued job only runs after the originating transaction commits"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/asynchronous-apex.md",
+   "id": "kt:asynchronous-apex",
+   "title": "Asynchronous Apex",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "b1f2a5fd9a92ca425e18fbb4a889e54973141936"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

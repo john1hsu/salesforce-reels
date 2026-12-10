@@ -1,0 +1,149 @@
+{
+ "id": "sr-000305",
+ "title": "Counting the herd after the drive",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "bolt",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Data migration cattle drive. The herd leaves the old ranch.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 55,
+     "scale": 2,
+     "anim": "fly-right"
+    },
+    {
+     "id": "box",
+     "x": 70,
+     "scale": 2,
+     "anim": "fly-right"
+    },
+    {
+     "id": "cactus",
+     "x": 88
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Data Loader returns two ledgers: successes with new IDs, errors with reasons.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 55,
+     "y": 45,
+     "scale": 2,
+     "anim": "drop"
+    },
+    {
+     "id": "scroll",
+     "x": 75,
+     "y": 45,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Bolt adds them up. Loaded plus failed must equal what was sent.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 68,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "OK + ERR = SENT",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny asks where the missing cow went. Bolt points: row forty-two, error file.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "?"
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Data Loader writes a success file with the new Salesforce IDs for every operation.",
+   "source": "articles/architecture-practice/data-reconciliation.md",
+   "evidence": "writes a success file (with the new Salesforce IDs)"
+  },
+  {
+   "claim": "Data Loader writes an error file with the reason each row was rejected.",
+   "source": "articles/architecture-practice/data-reconciliation.md",
+   "evidence": "an error file (with the reason each row was rejected)"
+  },
+  {
+   "claim": "In reconciliation, loaded plus failed rows should equal the rows submitted.",
+   "source": "articles/architecture-practice/data-reconciliation.md",
+   "evidence": "loaded plus failed rows should equal the rows submitted"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/data-reconciliation.md",
+   "id": "kt:data-reconciliation",
+   "title": "Data Reconciliation",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "a35c3d74e0627940291e01864c657f2748cec481"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}

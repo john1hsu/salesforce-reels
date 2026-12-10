@@ -1,0 +1,145 @@
+{
+ "id": "sr-000303",
+ "title": "Activate and fix a typo in one go",
+ "style": "fact",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Ballroom signing ceremony. Dex activates a contract and fixes a typo in the same update.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Denied. When activating, Status must be the only field you change.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 65,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sign": "STATUS ONLY",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips her coffee. Edit first, activate second.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "And once activated, the API won't move it back, and it can't be deleted. Commitment.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 68,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "NO UNDO",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "When activating a contract, Status is the only field you may change in that update.",
+   "source": "articles/data-model/contracts.md",
+   "evidence": "Status is the only field you may change in that update"
+  },
+  {
+   "claim": "Field edits must happen before the activation update.",
+   "source": "articles/data-model/contracts.md",
+   "evidence": "so field edits must happen first"
+  },
+  {
+   "claim": "Once a contract is activated, its status can't be moved back through the API.",
+   "source": "articles/data-model/contracts.md",
+   "evidence": "the status can't be moved back through the API"
+  },
+  {
+   "claim": "An activated contract can't be deleted.",
+   "source": "articles/data-model/contracts.md",
+   "evidence": "an activated contract can't be deleted"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/contracts.md",
+   "id": "kt:contracts",
+   "title": "Contracts",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "456f4cf7d2b2dbbc391b142ea3737c8e8d8f7fe3"
+  }
+ ],
+ "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-10",
+ "status": "active"
+}
