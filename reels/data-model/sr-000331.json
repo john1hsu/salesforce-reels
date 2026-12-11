@@ -1,0 +1,175 @@
+{
+ "id": "sr-000331",
+ "title": "The suitcase on every carousel",
+ "style": "humor",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "archie",
+  "ada",
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Divisions split records into segments, like US, EMEA and APAC terminals.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 70,
+     "y": 35,
+     "anim": "fly-left"
+    },
+    {
+     "id": "box",
+     "x": 60,
+     "scale": 2
+    }
+   ],
+   "sign": "US  EMEA  APAC",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Search one terminal, and you get a smaller pile.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "scale": 2
+    },
+    {
+     "id": "magnifier",
+     "x": 80,
+     "y": 45,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "But the global division shows up in every terminal's search.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "scale": 2,
+     "anim": "spin"
+    },
+    {
+     "id": "box",
+     "x": 75,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sign": "GLOBAL: EVERYWHERE",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex parked everything in global. Every carousel, same suitcases.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 55,
+     "scale": 2,
+     "anim": "bob"
+    },
+    {
+     "id": "box",
+     "x": 70,
+     "scale": 2,
+     "anim": "bob"
+    },
+    {
+     "id": "box",
+     "x": 85,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Bolt announces: your bag is everywhere.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 60,
+     "flip": true,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "faint"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Divisions split records into segments such as US, EMEA and APAC so each segment is smaller.",
+   "source": "articles/data-model/divisions.md",
+   "evidence": "splitting records into, for example, US, EMEA and APAC divisions"
+  },
+  {
+   "claim": "A search scoped to one division also returns records in the global division.",
+   "source": "articles/data-model/divisions.md",
+   "evidence": "A search scoped to one division also returns records in the global division"
+  },
+  {
+   "claim": "Leaving many records in the global division reduces the filtering benefit.",
+   "source": "articles/data-model/divisions.md",
+   "evidence": "leaving many records in the global division reduces the filtering benefit"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/divisions.md",
+   "id": "kt:divisions",
+   "title": "Divisions",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "6980ce9920150bb5bcc9629ce3edbbe9f3cd1af4"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

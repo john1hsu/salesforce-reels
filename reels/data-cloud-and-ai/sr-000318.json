@@ -1,0 +1,170 @@
+{
+ "id": "sr-000318",
+ "title": "Comparing customers without swapping lists",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "archie",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny and a partner want their shared customers. Neither can share a list.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 55,
+     "y": 50,
+     "scale": 2
+    },
+    {
+     "id": "lock",
+     "x": 75,
+     "y": 50,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "So they meet in a Data 360 clean room.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "sign": "CLEAN ROOM",
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Hashed emails match. Raw records stay home.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 30,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    },
+    {
+     "id": "database",
+     "x": 52,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Only aggregated answers come out, above a minimum size.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 60,
+     "y": 45,
+     "anim": "grow"
+    }
+   ],
+   "sign": "MIN GROUP SIZE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny asks about three shoppers. Bolt declines: too few.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "anger"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 48,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In a Data 360 clean room, two companies compare customer groups without handing each other their customer records.",
+   "source": "articles/data-cloud-and-ai/data-360-clean-rooms.md",
+   "evidence": "two companies compare customer groups without handing each other their customer records"
+  },
+  {
+   "claim": "Match keys are usually hashed email or phone, and neither side's raw records leave its control.",
+   "source": "articles/data-cloud-and-ai/data-360-clean-rooms.md",
+   "evidence": "neither side's raw records leave its control"
+  },
+  {
+   "claim": "Providers set minimum thresholds on aggregate results so small groups can't be singled out.",
+   "source": "articles/data-cloud-and-ai/data-360-clean-rooms.md",
+   "evidence": "set minimum thresholds on aggregate results to stop small groups being singled out"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-clean-rooms.md",
+   "id": "kt:data-360-clean-rooms",
+   "title": "Data 360 Clean Rooms",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "4202a393ab1de529532d19cf389e1d8b5aacdd54"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

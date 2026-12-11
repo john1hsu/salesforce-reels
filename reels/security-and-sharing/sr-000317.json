@@ -1,0 +1,171 @@
+{
+ "id": "sr-000317",
+ "title": "The strongest vault with the key taped on",
+ "style": "humor",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex builds the strongest vault in town. Two hundred fifty-six bit.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 68,
+     "scale": 4
+    },
+    {
+     "id": "lock",
+     "x": 68,
+     "y": 52,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "256-BIT",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Then he tapes the key to the door.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70
+    },
+    {
+     "id": "key",
+     "x": 70,
+     "y": 55,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie sighs. Protection rests on keeping the key secret.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "fx": "flash"
+  },
+  {
+   "say": "That is key management: generating, storing and rotating keys.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 35,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 50
+    }
+   ],
+   "sign": "KEY MANAGEMENT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Ada peels off the key and sips her coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 20,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 80
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "NIST's approved security strengths are 112, 128, 192 and 256 bits.",
+   "source": "articles/security-and-sharing/cryptography.md",
+   "evidence": "NIST's approved strengths are 112, 128, 192 and 256 bits"
+  },
+  {
+   "claim": "Algorithm strength alone is not enough; protection rests on keeping the key secret.",
+   "source": "articles/security-and-sharing/cryptography.md",
+   "evidence": "the protection rests on keeping the key secret"
+  },
+  {
+   "claim": "Key management covers handling keys across their whole life cycle, including generation, storage and rotation.",
+   "source": "articles/security-and-sharing/cryptography.md",
+   "evidence": "the handling of keys across their whole life cycle (generation, storage, rotation"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/cryptography.md",
+   "id": "kt:cryptography",
+   "title": "Cryptography",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "b7eb7cc7b31837004d620ec0706d55b4dceb194b"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

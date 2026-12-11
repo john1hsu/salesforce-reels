@@ -1,0 +1,150 @@
+{
+ "id": "sr-000324",
+ "title": "Why Apex says when instead of case",
+ "style": "fact",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Dex writes his first Apex switch and types case. Old habits.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 52,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Apex says when instead.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 68,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sign": "WHEN, NOT CASE",
+   "sfx": "error"
+  },
+  {
+   "say": "Why? Case was already taken. It's a standard sObject in Apex.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "And no fall-through. The first match wins, no break needed.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FIRST MATCH WINS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny bursts in shouting: new case! Dex: when, Penny. When.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Apex switch uses the keyword when rather than case.",
+   "source": "articles/development/apex-switch-statement.md",
+   "evidence": "chose the keyword `when` rather than the familiar `case`"
+  },
+  {
+   "claim": "Salesforce chose when because Case is already a standard sObject class in Apex.",
+   "source": "articles/development/apex-switch-statement.md",
+   "evidence": "because `Case` is already the name of a standard sObject class in Apex"
+  },
+  {
+   "claim": "Apex switch has no fall-through: the first match wins and no break is needed.",
+   "source": "articles/development/apex-switch-statement.md",
+   "evidence": "the first match wins and no `break` is needed"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-switch-statement.md",
+   "id": "kt:apex-switch-statement",
+   "title": "Apex Switch Statement",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "39092b682251fe628acadac6b9de88f7fc4ce455"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

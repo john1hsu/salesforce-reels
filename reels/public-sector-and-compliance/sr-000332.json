@@ -1,0 +1,152 @@
+{
+ "id": "sr-000332",
+ "title": "Same acronym, new law",
+ "style": "fact",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "archie",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Pop quiz: what does the M in FISMA stand for?",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 48,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "sign": "FIS?A",
+   "sfx": "blip"
+  },
+  {
+   "say": "In 2002, Management. The Federal Information Security Management Act.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 35,
+     "y": 45,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sign": "2002: MANAGEMENT",
+   "sfx": "coin"
+  },
+  {
+   "say": "In 2014, a new law amended it: the Modernization Act.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 35,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sign": "MODERNIZATION",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "New name, same acronym. Nobody had to reprint the binders.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada's quiz answer: yes.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 62,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The original Federal Information Security Management Act was passed in December 2002.",
+   "source": "articles/public-sector-and-compliance/fisma.md",
+   "evidence": "The original Federal Information Security Management Act was passed in December 2002"
+  },
+  {
+   "claim": "The Federal Information Security Modernization Act of 2014 amended that law and kept the acronym.",
+   "source": "articles/public-sector-and-compliance/fisma.md",
+   "evidence": "The Federal Information Security Modernization Act of 2014 amended that law, keeping the acronym"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/fisma.md",
+   "id": "kt:fisma",
+   "title": "FISMA",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "6e4a0c4cc83f1ff34fea8ce28ffa866e1e792160"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

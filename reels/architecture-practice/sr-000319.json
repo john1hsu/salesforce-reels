@@ -1,0 +1,154 @@
+{
+ "id": "sr-000319",
+ "title": "Almost done is not a status",
+ "style": "myth",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "myth": "A nearly finished item still counts as done and can be shown at the Sprint Review.",
+ "beats": [
+  {
+   "say": "Penny's favourite status is almost done. Surely that counts at the demo?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex presents a half-baked cookie. Archie frowns.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 48,
+     "y": 50,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Done is binary. Short of the Definition of Done, it can't be shown.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 35,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Back to the backlog it goes.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 60,
+     "y": 50,
+     "scale": 2,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Penny asks: done by Friday? Archie: it depends.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Definition of Done is binary: an item either meets it or it does not.",
+   "source": "articles/architecture-practice/definition-of-done.md",
+   "evidence": "The rule is binary."
+  },
+  {
+   "claim": "An item that falls short of the Definition of Done cannot be released or even shown at the Sprint Review.",
+   "source": "articles/architecture-practice/definition-of-done.md",
+   "evidence": "cannot be released or even shown at the Sprint Review"
+  },
+  {
+   "claim": "Such an item goes back to the Product Backlog.",
+   "source": "articles/architecture-practice/definition-of-done.md",
+   "evidence": "goes back to the Product Backlog for later consideration"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/definition-of-done.md",
+   "id": "kt:definition-of-done",
+   "title": "Definition of Done",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "fe2a8bb7534a7620a592491c94a9e5f86945ae6b"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

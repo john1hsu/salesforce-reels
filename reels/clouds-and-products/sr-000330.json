@@ -1,0 +1,122 @@
+{
+ "id": "sr-000330",
+ "title": "Linked as family, from one side only",
+ "style": "humor",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "In Financial Services Cloud, Penny links Dex as her brother.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 52,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "From Penny's side, lovely. From Dex's side? Nothing. Awkward.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Relationships between people must be created both ways to read right from each side.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 25,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "sign": "BOTH WAYS",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex adds the reverse link. Family dinner restored.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 50,
+     "y": 50,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Financial Services Cloud, relationships between people must be created reciprocally so they read correctly from both sides.",
+   "source": "articles/clouds-and-products/financial-services-cloud.md",
+   "evidence": "relationships between people must be created reciprocally so they read correctly from both sides"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/financial-services-cloud.md",
+   "id": "kt:financial-services-cloud",
+   "title": "Financial Services Cloud",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "8d34ab3d51b6a44a8d9351a66b679d4bd3630768"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

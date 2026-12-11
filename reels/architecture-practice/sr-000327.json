@@ -1,0 +1,152 @@
+{
+ "id": "sr-000327",
+ "title": "It depends, now with paperwork",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny asks: Flow or Apex? Archie answers: it depends.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A design authority sets guidelines for exactly that question.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 38,
+     "y": 40,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FLOW VS APEX",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Big calls get a decision record: what, why, and what it constrains.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 40,
+     "y": 45,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Without becoming a gate that slows every change.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "At last, it depends, written down with reasons.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 35,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Design Authority sets guidelines such as when to build with Flow versus Apex.",
+   "source": "articles/architecture-practice/design-authority.md",
+   "evidence": "when to build with Flow versus Apex"
+  },
+  {
+   "claim": "Its main output is a decision record stating what was decided, why, and what it enables or constrains.",
+   "source": "articles/architecture-practice/design-authority.md",
+   "evidence": "what was decided, why that option beat the alternatives, and what it enables or constrains"
+  },
+  {
+   "claim": "The most common failure is turning the DA into a delivery gate that slows every change.",
+   "source": "articles/architecture-practice/design-authority.md",
+   "evidence": "delivery gate or code-review bottleneck that slows every change"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/design-authority.md",
+   "id": "kt:design-authority",
+   "title": "Design Authority",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "0086b6f0998e11bc8aeaf54b69f4231490685bd6"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

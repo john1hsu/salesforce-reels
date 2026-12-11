@@ -1,0 +1,150 @@
+{
+ "id": "sr-000315",
+ "title": "The child trigger that never heard a thing",
+ "style": "myth",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "myth": "Deleting a parent fires the Apex triggers on every child record the cascade removes.",
+ "beats": [
+  {
+   "say": "Dex believes a parent's delete fires every child's trigger.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada deletes a master record. Its details go too.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 65,
+     "scale": 4,
+     "anim": "shake"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 85,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Dex's child trigger, the one keeping count? Silent.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 72,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "fx": "dark"
+  },
+  {
+   "say": "Cascaded children skip their triggers. Only the record that started it runs.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips. Put that logic in the parent's delete trigger.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 60,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 40,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Deleting a master record also deletes its detail records.",
+   "source": "articles/data-model/cascade-delete-behavior.md",
+   "evidence": "Removing a master record also removes its detail and subdetail records"
+  },
+  {
+   "claim": "Cascading deletes don't invoke Apex triggers on the removed children; only the initiating record is evaluated.",
+   "source": "articles/data-model/cascade-delete-behavior.md",
+   "evidence": "Cascading deletes don't invoke Apex triggers on the removed children"
+  },
+  {
+   "claim": "Logic that must run when a child disappears belongs in the parent's delete trigger or a cleanup job.",
+   "source": "articles/data-model/cascade-delete-behavior.md",
+   "evidence": "belongs in the parent's delete trigger or in a separate cleanup job"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/cascade-delete-behavior.md",
+   "id": "kt:cascade-delete-behavior",
+   "title": "Cascade Delete Behavior",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "4e9aaaf7dfb8d1aee23ebf246ad0207470e3003a"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

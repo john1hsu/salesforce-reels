@@ -1,0 +1,155 @@
+{
+ "id": "sr-000323",
+ "title": "Headless does not mean all at once",
+ "style": "myth",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "Going headless means tearing down the whole storefront and replacing it in one go.",
+ "beats": [
+  {
+   "say": "Penny thinks going headless means tearing down the whole store at once.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie keeps the main site running.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 35,
+     "scale": 4
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "New touchpoints like mobile and social go headless first.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 30,
+     "y": 45,
+     "scale": 2,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 48,
+     "y": 40,
+     "scale": 2,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Full headless can be a later goal.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie produces a whiteboard from nowhere. Naturally.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 40,
+     "y": 40,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Moving to headless commerce need not happen all at once.",
+   "source": "articles/platform-architecture/headless-commerce.md",
+   "evidence": "The move need not be all at once"
+  },
+  {
+   "claim": "Trailhead's example keeps the main site on SFRA while new touchpoints such as mobile and social go headless.",
+   "source": "articles/platform-architecture/headless-commerce.md",
+   "evidence": "while new touchpoints such as mobile, social and connected vehicles go headless"
+  },
+  {
+   "claim": "Full headless can be a later goal.",
+   "source": "articles/platform-architecture/headless-commerce.md",
+   "evidence": "with full headless as a later goal"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/headless-commerce.md",
+   "id": "kt:headless-commerce",
+   "title": "Headless Commerce",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "121026a7e5385bede8c704af36e6638fc5b245eb"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

@@ -1,0 +1,163 @@
+{
+ "id": "sr-000322",
+ "title": "Rolling back to version six",
+ "style": "story",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex tweaks Ada's flow and activates version seven.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "anim": "rise"
+    }
+   ],
+   "sign": "V7: ACTIVE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Orders start failing. Penny panics.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 60,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 85,
+     "y": 45,
+     "anim": "bob"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada doesn't touch any code. The older versions are still saved.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 72,
+     "y": 52,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "She reactivates version six. Rolled back, no code required.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 20,
+     "y": 40,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sign": "V6: ACTIVE",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Activate chooses which version users run. Ada sips her coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 15,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 62,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Save As New Version in Flow Builder keeps the earlier versions.",
+   "source": "articles/automation/flow-builder.md",
+   "evidence": "Save As New Version keeps the earlier versions"
+  },
+  {
+   "claim": "An admin can roll back a flow by reactivating an older version.",
+   "source": "articles/automation/flow-builder.md",
+   "evidence": "an admin can roll back by reactivating an older version"
+  },
+  {
+   "claim": "Activate chooses which flow version users run.",
+   "source": "articles/automation/flow-builder.md",
+   "evidence": "Activate chooses which version users run"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-builder.md",
+   "id": "kt:flow-builder",
+   "title": "Flow Builder",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "8dae100959873fdc07424265f85367629e05485e"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

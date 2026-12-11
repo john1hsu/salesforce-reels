@@ -1,0 +1,161 @@
+{
+ "id": "sr-000320",
+ "title": "The biggest slice of the Experience Cloud exam",
+ "style": "fact",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Experience Cloud Consultant exam. Penny guesses branding is the biggest section.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Nope. One study guide puts setup and configuration first, at twenty-five percent.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "sign": "SETUP: 25%",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Sharing, visibility and licensing follows, at seventeen.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 40,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sign": "SHARING: 17%",
+   "sfx": "coin"
+  },
+  {
+   "say": "And Platform Administrator comes first. It's the prerequisite.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 72,
+     "y": 45,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ada sips. Knowing where settings live finally pays.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 65,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In the April 2025 study guide, Administration, Setup and Configuration is the largest section at 25%.",
+   "source": "articles/clouds-and-products/experience-cloud-consultant-certification.md",
+   "evidence": "Administration, Setup and Configuration (25%)"
+  },
+  {
+   "claim": "Sharing, Visibility, and Licensing is weighted at 17%.",
+   "source": "articles/clouds-and-products/experience-cloud-consultant-certification.md",
+   "evidence": "Sharing, Visibility, and Licensing (17%)"
+  },
+  {
+   "claim": "Salesforce Certified Platform Administrator is the prerequisite.",
+   "source": "articles/clouds-and-products/experience-cloud-consultant-certification.md",
+   "evidence": "lists Salesforce Certified Platform Administrator as the prerequisite"
+  },
+  {
+   "claim": "Exam questions often ask where a particular setting lives.",
+   "source": "articles/clouds-and-products/experience-cloud-consultant-certification.md",
+   "evidence": "questions often ask where a particular setting lives"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/experience-cloud-consultant-certification.md",
+   "id": "kt:experience-cloud-consultant-certification",
+   "title": "Experience Cloud Consultant Certification",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "806a86c9a9f99c450c4df00f49a2f00f490cde49"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

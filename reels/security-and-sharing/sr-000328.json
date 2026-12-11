@@ -1,0 +1,161 @@
+{
+ "id": "sr-000328",
+ "title": "Spoof-proof, she declares",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "myth": "DMARC protects against every kind of email spoofing, including lookalike domains.",
+ "beats": [
+  {
+   "say": "Penny sets up DMARC. Spoof-proof, she declares.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Then mail arrives from a lookalike domain, one letter off.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 40,
+     "scale": 2,
+     "anim": "fly-left"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "DMARC stops forgery of your exact domain. Lookalike domains? Not its job.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 48,
+     "scale": 2
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Fake display names slip past it too.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 35,
+     "y": 45,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada sips. Read the address, not just the name.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "enter-left"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 60,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Exact-domain spoofing, forging the real domain in the From header, is the case DMARC is designed to stop.",
+   "source": "articles/security-and-sharing/email-spoofing.md",
+   "evidence": "this is the case DMARC is designed to stop"
+  },
+  {
+   "claim": "DMARC explicitly does not address lookalike or cousin domains.",
+   "source": "articles/security-and-sharing/email-spoofing.md",
+   "evidence": "register visually similar names; DMARC explicitly does not address them"
+  },
+  {
+   "claim": "Display-name attacks, a trusted name in front of an unrelated address, are out of scope for DMARC.",
+   "source": "articles/security-and-sharing/email-spoofing.md",
+   "evidence": "Display-name attacks put a trusted name in front of an unrelated address"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/email-spoofing.md",
+   "id": "kt:email-spoofing",
+   "title": "Email Spoofing",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "0838710de25ff3924e103e6113b948c39b96fc72"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

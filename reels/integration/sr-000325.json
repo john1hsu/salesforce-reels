@@ -1,0 +1,168 @@
+{
+ "id": "sr-000325",
+ "title": "Status two hundred, delivered",
+ "style": "myth",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "bolt",
+  "ada"
+ ],
+ "myth": "A 200 response from a Composite API call means every subrequest succeeded.",
+ "beats": [
+  {
+   "say": "Dex sends one composite call. Response: two hundred. All good?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45,
+     "scale": 2,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Bolt announces: status two hundred, delivered!",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "flip": true,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 35,
+     "scale": 3
+    }
+   ],
+   "sign": "HTTP 200",
+   "sfx": "coin"
+  },
+  {
+   "say": "Inside, subrequest four failed. The two hundred just means the envelope arrived.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 55,
+     "y": 45,
+     "scale": 2,
+     "anim": "shake"
+    },
+    {
+     "id": "bug",
+     "x": 75,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Errors come back per subrequest. Check every item.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 75,
+     "y": 45,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Bolt opens all twenty-five letters. Proudly. One by one.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 25,
+     "y": 40,
+     "scale": 2,
+     "anim": "spin"
+    },
+    {
+     "id": "envelope",
+     "x": 75,
+     "y": 40,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sign": "MAX 25",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With Composite, the top-level HTTP status is 200 whether or not subrequests fail.",
+   "source": "articles/integration/composite-api.md",
+   "evidence": "the top-level HTTP status is 200 either way"
+  },
+  {
+   "claim": "Composite, Collections and Batch report errors per subrequest or per record, so clients must inspect each item.",
+   "source": "articles/integration/composite-api.md",
+   "evidence": "Composite, Collections and Batch all report errors per subrequest or per record"
+  },
+  {
+   "claim": "A Composite call can hold at most 25 subrequests.",
+   "source": "articles/integration/composite-api.md",
+   "evidence": "at most 25 subrequests per call"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/composite-api.md",
+   "id": "kt:composite-api",
+   "title": "Composite API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "8e67578a881b2a48f8e1b948305fc3cefbec0b25"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

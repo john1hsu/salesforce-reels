@@ -1,0 +1,139 @@
+{
+ "id": "sr-000334",
+ "title": "The site nobody sees",
+ "style": "fact",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "archie",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny's app has its own gorgeous login screen.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 68,
+     "y": 45,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "That's Headless Identity: your UI up front, Salesforce authenticating behind it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 35,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Surprise: an Experience Cloud site is still mandatory, even if nobody ever sees it.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 50
+    }
+   ],
+   "sign": "SITE REQUIRED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "It stores the customer accounts and controls app access. The backstage crew.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "float",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 25
+    },
+    {
+     "id": "lock",
+     "x": 78,
+     "y": 45,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Headless Identity decouples the back-end authentication service from the front-end sign-in experience.",
+   "source": "articles/identity/headless-identity.md",
+   "evidence": "decouples the back-end authentication service from the front-end sign-in experience"
+  },
+  {
+   "claim": "An Experience Cloud site is mandatory even if end users never see it.",
+   "source": "articles/identity/headless-identity.md",
+   "evidence": "Experience Cloud site is mandatory even if end users never see it"
+  },
+  {
+   "claim": "The site stores the customer accounts and contacts and controls app access.",
+   "source": "articles/identity/headless-identity.md",
+   "evidence": "the site stores the customer accounts and contacts and controls app access"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/headless-identity.md",
+   "id": "kt:headless-identity",
+   "title": "Headless Identity",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "b77b652ada0524114f1f3b308bd3290366763d77"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

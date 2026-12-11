@@ -1,0 +1,159 @@
+{
+ "id": "sr-000326",
+ "title": "Flawless on a thousand rows",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex tests his Python transform locally. Flawless.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 52,
+     "scale": 3
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "But local runs only sample the first thousand rows.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 68,
+     "scale": 2
+    }
+   ],
+   "sign": "LOCAL: 1,000 ROWS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Deployed, there's no default read limit. Everything shows up.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 60,
+     "scale": 5,
+     "anim": "grow"
+    },
+    {
+     "id": "server",
+     "x": 85
+    }
+   ],
+   "fx": "shake",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus blows the whistle. Deployed jobs run under fixed memory limits.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "faint"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Memory surprises often wait for the deployed run.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 55,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Local Code Extension runs sample the first 1,000 rows.",
+   "source": "articles/data-cloud-and-ai/data-360-code-extension.md",
+   "evidence": "Local runs sample the first 1,000 rows"
+  },
+  {
+   "claim": "Deployed runs have no default read limit.",
+   "source": "articles/data-cloud-and-ai/data-360-code-extension.md",
+   "evidence": "deployed runs have no default read limit"
+  },
+  {
+   "claim": "Deployed jobs run under fixed memory, timeout and dependency-size limits.",
+   "source": "articles/data-cloud-and-ai/data-360-code-extension.md",
+   "evidence": "Deployed jobs also run under fixed memory, timeout and dependency-size limits"
+  },
+  {
+   "claim": "Partition skew and out-of-memory errors often show up only on the deployed run.",
+   "source": "articles/data-cloud-and-ai/data-360-code-extension.md",
+   "evidence": "out-of-memory errors therefore often show up only on the deployed run"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-code-extension.md",
+   "id": "kt:data-360-code-extension",
+   "title": "Data 360 Code Extension",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "a78e71d4e1b16cf8c4b6d6fd2f985bfc971c065c"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

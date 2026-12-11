@@ -1,0 +1,151 @@
+{
+ "id": "sr-000329",
+ "title": "Org number twenty-one",
+ "style": "fact",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dex discovers Environment Hub: one org to create and reach all the others.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Dev org, demo org, test org.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 55,
+     "anim": "drop"
+    },
+    {
+     "id": "server",
+     "x": 70,
+     "anim": "drop"
+    },
+    {
+     "id": "server",
+     "x": 85,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Org number twenty-one? Gus blows the whistle.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "sweat"
+    }
+   ],
+   "sign": "20 ORGS / DAY",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "A hub creates up to twenty member orgs a day. More takes a support case.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 35,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex starts scripting the support case.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 52,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Environment Hub connects, creates, views and logs in to many orgs from one central org.",
+   "source": "articles/devops-and-alm/environment-hub.md",
+   "evidence": "connecting, creating, viewing and logging in to many orgs from one central org"
+  },
+  {
+   "claim": "A hub can create up to 20 member orgs per day.",
+   "source": "articles/devops-and-alm/environment-hub.md",
+   "evidence": "A hub can create up to 20 member orgs per day"
+  },
+  {
+   "claim": "Creating more than 20 per day requires a support case.",
+   "source": "articles/devops-and-alm/environment-hub.md",
+   "evidence": "more requires a support case in the Partner Community"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/environment-hub.md",
+   "id": "kt:environment-hub",
+   "title": "Environment Hub",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "fdaa281460c3fc4538bafdf1f46d5a6aa1e6090e"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

@@ -1,0 +1,147 @@
+{
+ "id": "sr-000316",
+ "title": "Bolt the session bouncer",
+ "style": "humor",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants one login per person. Dex hunts Setup for a checkbox.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 65,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 85,
+     "y": 45,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "There is no single checkbox that caps sessions.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "sign": "NO CHECKBOX",
+   "sfx": "error"
+  },
+  {
+   "say": "Instead, a login flow works the door, counting existing sessions.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 72
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Over the limit? Blocked. The sample limit is one.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 72
+    },
+    {
+     "id": "stop",
+     "x": 85,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sign": "LIMIT: 1",
+   "fx": "alarm",
+   "sfx": "zap"
+  },
+  {
+   "say": "Bolt announces: you are already inside. Stop knocking.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce has no single Setup checkbox that caps concurrent sessions per user.",
+   "source": "articles/identity/concurrent-session-limits.md",
+   "evidence": "Salesforce has no single Setup checkbox that caps how many sessions"
+  },
+  {
+   "claim": "The documented pattern is a login flow that counts the user's existing sessions and blocks the new login over the limit.",
+   "source": "articles/identity/concurrent-session-limits.md",
+   "evidence": "blocks the new login when the count would exceed a configured maximum"
+  },
+  {
+   "claim": "In the sample, the limit defaults to 1.",
+   "source": "articles/identity/concurrent-session-limits.md",
+   "evidence": "which defaults to 1 in the sample"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/concurrent-session-limits.md",
+   "id": "kt:concurrent-session-limits",
+   "title": "Concurrent Session Limits",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "b451f5f480dd5d6772df84764fa8c5fd8f8431fe"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}

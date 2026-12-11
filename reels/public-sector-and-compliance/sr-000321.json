@@ -1,0 +1,151 @@
+{
+ "id": "sr-000321",
+ "title": "One peak sets the altitude",
+ "style": "fact",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Archie rates a federal system. Confidentiality: low. Integrity: low.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Availability: high.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 70,
+     "y": 30,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Under FIPS 200, one high rating makes the whole system high.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52,
+     "y": 45,
+     "anim": "grow"
+    }
+   ],
+   "sign": "ANY HIGH = HIGH",
+   "fx": "flash",
+   "sfx": "powerup"
+  },
+  {
+   "say": "That level then picks the high control baseline.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 68,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "800-53: HIGH"
+  },
+  {
+   "say": "Low only counts when all three are low. One peak sets the altitude.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 35,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "fx": "snow",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Under FIPS 200, a system is low only when confidentiality, integrity and availability are all low.",
+   "source": "articles/public-sector-and-compliance/fips-200.md",
+   "evidence": "low only when all of confidentiality, integrity and availability are low"
+  },
+  {
+   "claim": "The system is high when any of the three ratings is high.",
+   "source": "articles/public-sector-and-compliance/fips-200.md",
+   "evidence": "and high when any is high"
+  },
+  {
+   "claim": "That level selects the low, moderate or high control baseline from NIST SP 800-53.",
+   "source": "articles/public-sector-and-compliance/fips-200.md",
+   "evidence": "selects the low, moderate or high control baseline from NIST SP 800-53"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/fips-200.md",
+   "id": "kt:fips-200",
+   "title": "FIPS 200",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "b7f8209d9c79be31a56fcb82a8651c40ba7319cf"
+  }
+ ],
+ "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "verified_release": "Winter '27",
+ "created": "2026-12-11",
+ "status": "active"
+}
