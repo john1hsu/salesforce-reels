@@ -1,0 +1,154 @@
+{
+ "id": "sr-000338",
+ "title": "Aura is dead, said nobody official",
+ "style": "myth",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "myth": "Aura is dead, so every Aura component must be rewritten in LWC right away.",
+ "beats": [
+  {
+   "say": "Penny heard Aura is dead. Rewrite every component, she says. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 55,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie: Aura is still supported. Migration is optional and can go bit by bit.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 45,
+     "scale": 2
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Global actions still need a thin Aura wrapper around a Lightning web component.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "scale": 4
+    },
+    {
+     "id": "gear",
+     "x": 65,
+     "y": 60,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sign": "WRAPPER",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny downgrades it to a medium one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 85,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Aura remains a supported, current technology even though LWC is the default for new work.",
+   "source": "articles/development/aura-components.md",
+   "evidence": "Aura remains a supported, current technology"
+  },
+  {
+   "claim": "Migration from Aura to LWC is optional and incremental.",
+   "source": "articles/development/aura-components.md",
+   "evidence": "Migration is optional and incremental"
+  },
+  {
+   "claim": "Global actions don't take an LWC directly and need an Aura wrapper.",
+   "source": "articles/development/aura-components.md",
+   "evidence": "don't take an LWC directly and need an Aura wrapper"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/aura-components.md",
+   "id": "kt:aura-components",
+   "title": "Aura Components",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "20caef8cc05aa70eaa5e35af9d13814353bd2c76"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

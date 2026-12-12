@@ -1,0 +1,147 @@
+{
+ "id": "sr-000351",
+ "title": "The fast lane has no segments",
+ "style": "fact",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex picks the direct Data 360 API. Straight to the tenant, built for speed.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "scale": 3,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Then Penny asks him to publish a segment. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 50,
+     "y": 25,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Surprise: the direct API doesn't expose segments or identity resolution rulesets.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 70,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sign": "NO SEGMENTS HERE",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "That work goes through the Connect REST API, via My Domain.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "float"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 55,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The direct Data 360 API talks straight to the Data 360 tenant.",
+   "source": "articles/data-cloud-and-ai/data-360-connect-rest-api.md",
+   "evidence": "talks straight to the Data 360 tenant"
+  },
+  {
+   "claim": "The direct API is positioned for optimized performance but does not expose segments or identity resolution rulesets.",
+   "source": "articles/data-cloud-and-ai/data-360-connect-rest-api.md",
+   "evidence": "does not expose segments or identity resolution rulesets"
+  },
+  {
+   "claim": "Segment and identity-resolution work must go through the Data 360 Connect REST API.",
+   "source": "articles/data-cloud-and-ai/data-360-connect-rest-api.md",
+   "evidence": "Segment and identity-resolution work must go through this API"
+  },
+  {
+   "claim": "Connect REST API calls go to the Salesforce org's My Domain.",
+   "source": "articles/data-cloud-and-ai/data-360-connect-rest-api.md",
+   "evidence": "Connect REST API calls go to the Salesforce org's My Domain"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-connect-rest-api.md",
+   "id": "kt:data-360-connect-rest-api",
+   "title": "Data 360 Connect REST API",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "735b536e995d04241d78c955c03c0d68f962e8a9"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

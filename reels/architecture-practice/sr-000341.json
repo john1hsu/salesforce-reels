@@ -1,0 +1,138 @@
+{
+ "id": "sr-000341",
+ "title": "Not a coding exam, Dex",
+ "style": "myth",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "The Development Lifecycle and Deployment Architect exam is a coding exam.",
+ "beats": [
+  {
+   "say": "Dex books the Development Lifecycle architect exam. Time to flex his Apex.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 72,
+     "y": 55,
+     "scale": 3
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie: it's a release management and DevOps exam, not a coding test.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 50,
+     "y": 25,
+     "scale": 2,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Eight sections, from planning to operating, and none is over fifteen percent.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 68,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MAX 15%",
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex swaps his keyboard for a release calendar.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "nod",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 68,
+     "y": 45,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In practice it is the release-management and DevOps exam of the architect track rather than a coding exam.",
+   "source": "articles/architecture-practice/development-lifecycle-and-deployment-architect-certification.md",
+   "evidence": "the release-management and DevOps exam of the architect track rather than a coding exam"
+  },
+  {
+   "claim": "The exam is divided into eight lifecycle-shaped sections.",
+   "source": "articles/architecture-practice/development-lifecycle-and-deployment-architect-certification.md",
+   "evidence": "The guide divides the exam into eight lifecycle-shaped sections"
+  },
+  {
+   "claim": "No section of the exam exceeds 15%.",
+   "source": "articles/architecture-practice/development-lifecycle-and-deployment-architect-certification.md",
+   "evidence": "no section exceeds 15%"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/development-lifecycle-and-deployment-architect-certification.md",
+   "id": "kt:development-lifecycle-and-deployment-architect-certification",
+   "title": "Development Lifecycle and Deployment Architect Certification",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "4e2cf09bfe177ee549aa68387348d06317635ebf"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

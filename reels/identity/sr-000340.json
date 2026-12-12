@@ -1,0 +1,151 @@
+{
+ "id": "sr-000340",
+ "title": "Attack of the cloned profile",
+ "style": "story",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex clones the admin profile for his integration user. Same powers, he figures.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 90,
+     "scale": 3
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Monday, the integration fails. Its connected app was never installed.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "faint"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sign": "INVALID CLIENT",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "The Approve Uninstalled Connected Apps permission went to the standard admin profile, not to clones.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 25,
+     "y": 45,
+     "scale": 2,
+     "anim": "pulse"
+    },
+    {
+     "id": "box",
+     "x": 78,
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada clicks Install. Problem gone. Dex glares at his clone.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "bolt",
+     "x": 60,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 85,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 42,
+     "y": 56,
+     "scale": 2
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce denies most attempts to use connected apps that aren't installed in the org.",
+   "source": "articles/identity/connected-apps-oauth-usage.md",
+   "evidence": "denies most attempts to use connected apps that aren't installed"
+  },
+  {
+   "claim": "Approve Uninstalled Connected Apps was added to the standard System Administrator profile but not to custom or cloned profiles.",
+   "source": "articles/identity/connected-apps-oauth-usage.md",
+   "evidence": "but not to custom or cloned profiles"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/connected-apps-oauth-usage.md",
+   "id": "kt:connected-apps-oauth-usage",
+   "title": "Connected Apps OAuth Usage",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "edd11131b23758c49a67fb2967c5259e98c1f4ee"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

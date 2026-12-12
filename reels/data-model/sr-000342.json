@@ -1,0 +1,139 @@
+{
+ "id": "sr-000342",
+ "title": "Bolt versus the read-only checkbox",
+ "style": "humor",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt announces it will mark a guest as responded. It grabs the checkbox.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 70,
+     "y": 50,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The box will not budge. It is read only. Bolt beeps in protest.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 50,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "sign": "READ ONLY",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips and sets the status to Attended, a status marked as a response.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "bolt",
+     "x": 75,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 42,
+     "y": 56,
+     "scale": 2
+    }
+   ],
+   "sign": "STATUS: ATTENDED",
+   "sfx": "coin"
+  },
+  {
+   "say": "Has Responded flips to true. Status is the only lever.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "CampaignMember has a read-only HasResponded field.",
+   "source": "articles/data-model/campaigns-and-campaign-members.md",
+   "evidence": "read-only HasResponded and first-responded date fields"
+  },
+  {
+   "claim": "Setting Status is the only way to change HasResponded, which follows whether the status counts as responded.",
+   "source": "articles/data-model/campaigns-and-campaign-members.md",
+   "evidence": "Setting Status is the only way to change HasResponded"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/campaigns-and-campaign-members.md",
+   "id": "kt:campaigns-and-campaign-members",
+   "title": "Campaigns and Campaign Members",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "6909c0c6243d95f6af9aec8c40acad729f778b9e"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

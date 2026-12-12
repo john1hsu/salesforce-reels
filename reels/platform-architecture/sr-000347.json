@@ -1,0 +1,156 @@
+{
+ "id": "sr-000347",
+ "title": "Migration night on Hyperforce",
+ "style": "story",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's org gets its Hyperforce migration notice, thirty days ahead. She can't push it back.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45,
+     "scale": 2,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "30 DAYS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Migration night. Production goes read-only for about three hours.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 70,
+     "y": 30,
+     "scale": 3,
+     "anim": "fly-right"
+    },
+    {
+     "id": "lock",
+     "x": 55,
+     "y": 60,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sign": "READ ONLY ~3H",
+   "fx": "dark",
+   "sfx": "zap"
+  },
+  {
+   "say": "Penny forgets her password. Resets don't work while the org is read-only.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "y": 50,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips. Some nights you just wait for the clouds to move.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "enter-left"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 60,
+     "y": 22,
+     "scale": 3,
+     "anim": "bob"
+    },
+    {
+     "id": "coffee",
+     "x": 47,
+     "y": 56,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Customers get notice 30 days ahead of a Salesforce-scheduled Hyperforce migration.",
+   "source": "articles/platform-architecture/hyperforce.md",
+   "evidence": "Customers get notice 30 days ahead"
+  },
+  {
+   "claim": "Starting July 1, 2026, Hyperforce migrations can no longer be deferred.",
+   "source": "articles/platform-architecture/hyperforce.md",
+   "evidence": "migrations can no longer be deferred"
+  },
+  {
+   "claim": "During the move, a production org is read-only for about three hours.",
+   "source": "articles/platform-architecture/hyperforce.md",
+   "evidence": "a production org is read-only for about three hours"
+  },
+  {
+   "claim": "Password resets don't work while the org is read-only during migration.",
+   "source": "articles/platform-architecture/hyperforce.md",
+   "evidence": "password resets don't work while the org is read-only"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/hyperforce.md",
+   "id": "kt:hyperforce",
+   "title": "Hyperforce",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "6170510c17cee881b9ca8f179b32557302aa7b92"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

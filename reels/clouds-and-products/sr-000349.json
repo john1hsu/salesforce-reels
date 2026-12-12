@@ -1,0 +1,148 @@
+{
+ "id": "sr-000349",
+ "title": "The license that is not a license",
+ "style": "humor",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "ada",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Deep in the setup dungeon, Ada finds Health Cloud Permission Set License.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "enter-left",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex peeks in. So it's a license? Ada shakes her head. It's a permission set.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sign": "NOT A LICENSE",
+   "fx": "flash",
+   "sfx": "boing"
+  },
+  {
+   "say": "The real licenses are two others, Health Cloud and Health Cloud Platform. You need both.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 22,
+     "y": 50,
+     "scale": 2
+    },
+    {
+     "id": "scroll",
+     "x": 78,
+     "y": 50,
+     "scale": 2,
+     "flip": true
+    }
+   ],
+   "sign": "LICENSES: 2",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada sips. Names are just suggestions.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "y": 56,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The permission set named Health Cloud Permission Set License is a permission set, not a license.",
+   "source": "articles/clouds-and-products/health-cloud.md",
+   "evidence": "which is a permission set, not a license"
+  },
+  {
+   "claim": "Two permission set licenses, Health Cloud and Health Cloud Platform, are both required for the product to work.",
+   "source": "articles/clouds-and-products/health-cloud.md",
+   "evidence": "Two permission set licenses are both required for the product to work"
+  },
+  {
+   "claim": "The Health Cloud Platform license grants Health Cloud standard objects for core features.",
+   "source": "articles/clouds-and-products/health-cloud.md",
+   "evidence": "Health Cloud Platform grants Health Cloud standard objects"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/health-cloud.md",
+   "id": "kt:health-cloud",
+   "title": "Health Cloud",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "db0193872498c12fbe2d61be9c58df4dd5be728e"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

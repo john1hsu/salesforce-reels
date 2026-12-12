@@ -1,0 +1,137 @@
+{
+ "id": "sr-000352",
+ "title": "A matching rule with no say",
+ "style": "fact",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "bolt",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt plays a matching rule. It compares new leads and spots a likely duplicate.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 72,
+     "y": 50,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "It announces the match... and nothing happens. No alert, no block.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "shake",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 72,
+     "scale": 3
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: a matching rule alone does nothing. An active duplicate rule decides what happens.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 25,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45,
+     "y": 30,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sign": "MATCH + DUPE RULE",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada activates one. Bolt finally gets to raise the alarm.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 42,
+     "y": 56,
+     "scale": 2
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A matching rule does nothing on its own; it must be referenced by an active duplicate rule.",
+   "source": "articles/data-model/duplicate-management.md",
+   "evidence": "A matching rule does nothing on its own"
+  },
+  {
+   "claim": "A duplicate rule defines what happens when a potential duplicate is found.",
+   "source": "articles/data-model/duplicate-management.md",
+   "evidence": "a duplicate rule defines what happens when one is found"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/duplicate-management.md",
+   "id": "kt:duplicate-management",
+   "title": "Duplicate Management",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "a100dfaac943f9b3253378bb7075b2165199cac3"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

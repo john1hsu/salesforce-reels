@@ -1,0 +1,140 @@
+{
+ "id": "sr-000337",
+ "title": "The AI exam is mostly not about robots",
+ "style": "fact",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex crams for the Salesforce AI Associate exam. Neural networks, all night.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "nod",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 65,
+     "scale": 4
+    },
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 52,
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Surprise. AI fundamentals is only seventeen percent of the exam.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 72,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FUNDAMENTALS 17%",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Ethics is thirty-nine percent. Data for AI, thirty-six.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "y": 30,
+     "scale": 3
+    }
+   ],
+   "sign": "ETHICS 39%",
+   "sfx": "coin"
+  },
+  {
+   "say": "Ada sips. Good AI is mostly good data and good judgment.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 58,
+     "y": 56,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "AI fundamentals is 17% of the Salesforce AI Associate exam.",
+   "source": "articles/data-cloud-and-ai/artificial-intelligence.md",
+   "evidence": "That section is 17% of the exam"
+  },
+  {
+   "claim": "Ethical considerations make up 39% and data for AI 36% of the AI Associate exam.",
+   "source": "articles/data-cloud-and-ai/artificial-intelligence.md",
+   "evidence": "ethical considerations (39%) and data for AI (36%)"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/artificial-intelligence.md",
+   "id": "kt:artificial-intelligence",
+   "title": "Artificial Intelligence",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "7922502b7a4a9a8735e2c9cfa750ad0fb32fbf5b"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

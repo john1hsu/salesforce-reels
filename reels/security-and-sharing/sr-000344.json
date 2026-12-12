@@ -1,0 +1,143 @@
+{
+ "id": "sr-000344",
+ "title": "No take-backs on territory models",
+ "style": "fact",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "ada",
+  "dex",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Ada builds a territory model. In Planning, it grants no access. Safe to tinker.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 70,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "sign": "PLANNING",
+   "sfx": "blip"
+  },
+  {
+   "say": "She activates it, and reps see their territory accounts. Only one model is active at a time.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sign": "ACTIVE: 1",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Penny wants the old model back. It's archived.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 60,
+     "anim": "talk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 25,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Surprise: archived models can never be reactivated. Archive with care.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 60,
+     "anim": "faint"
+    },
+    {
+     "id": "ada",
+     "x": 30,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 45,
+     "y": 45,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sign": "NO REACTIVATION",
+   "fx": "shake",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Planning is the default state for a new territory model and grants no access.",
+   "source": "articles/security-and-sharing/enterprise-territory-management.md",
+   "evidence": "the default for a new model, granting no access"
+  },
+  {
+   "claim": "Only one territory model can be active at a time.",
+   "source": "articles/security-and-sharing/enterprise-territory-management.md",
+   "evidence": "Only one model can be active at a time"
+  },
+  {
+   "claim": "Archived territory models cannot be reactivated.",
+   "source": "articles/security-and-sharing/enterprise-territory-management.md",
+   "evidence": "archived models cannot be reactivated"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/enterprise-territory-management.md",
+   "id": "kt:enterprise-territory-management",
+   "title": "Sales Territories",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "d0297cd325960870105f35dfbef9663467c45ad2"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

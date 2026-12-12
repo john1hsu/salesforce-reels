@@ -1,0 +1,150 @@
+{
+ "id": "sr-000345",
+ "title": "Flow does not bulkify your loop",
+ "style": "myth",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "bolt",
+  "archie"
+ ],
+ "myth": "Flow bulkifies every element automatically, even data elements placed inside a loop.",
+ "beats": [
+  {
+   "say": "Bolt announces: Flow bulkifies everything, so it puts Create Records inside a loop.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 72,
+     "y": 50,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Five team members, five DML operations, one per pass.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "spin"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 65,
+     "scale": 2,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 80,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sign": "DML x5",
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: Flow merges work across interviews, not inside one. Collect in the loop, save once after.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 25,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 45,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "One Create Records, one statement. Bolt is proud anyway.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 75,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 58,
+     "scale": 2
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Flow consolidates database work across interviews, not within one.",
+   "source": "articles/automation/flow-bulkification.md",
+   "evidence": "Consolidation happens across interviews, not within one"
+  },
+  {
+   "claim": "An opportunity with five team members needs five DML operations when tasks are created inside the loop.",
+   "source": "articles/automation/flow-bulkification.md",
+   "evidence": "needs five DML operations when tasks are created inside the loop"
+  },
+  {
+   "claim": "Collecting the records first and saving after the loop needs only one DML operation.",
+   "source": "articles/automation/flow-bulkification.md",
+   "evidence": "only one when they are collected first"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-bulkification.md",
+   "id": "kt:flow-bulkification",
+   "title": "Flow Bulkification",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "51f261f3e765580eb91ced0a8c126bb0c80d5fa0"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

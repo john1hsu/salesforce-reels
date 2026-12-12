@@ -1,0 +1,148 @@
+{
+ "id": "sr-000354",
+ "title": "Last week is long gone",
+ "style": "fact",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants to know who exported that report last week. Ada opens Event Monitoring.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "?"
+    },
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 45,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Without Shield or the add-on, she gets seven free log types, kept for one day.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "7 TYPES / 1 DAY",
+   "sfx": "coin"
+  },
+  {
+   "say": "Login and logout make the list. Other types cost extra.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 65,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 35,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "And last week? With one-day retention, that's long gone. Ada sips.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 42,
+     "y": 56,
+     "scale": 2
+    },
+    {
+     "id": "clock",
+     "x": 55,
+     "y": 30,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Enterprise, Unlimited and Performance Editions get seven Event Monitoring log types free with one-day retention.",
+   "source": "articles/security-and-sharing/event-monitoring.md",
+   "evidence": "seven log types free with one-day retention"
+  },
+  {
+   "claim": "The free log types include Login and Logout.",
+   "source": "articles/security-and-sharing/event-monitoring.md",
+   "evidence": "Login, Logout and API Total Usage"
+  },
+  {
+   "claim": "Log types beyond the free seven require extra cost, via Shield or the Event Monitoring add-on.",
+   "source": "articles/security-and-sharing/event-monitoring.md",
+   "evidence": "Other types require extra cost"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/event-monitoring.md",
+   "id": "kt:event-monitoring",
+   "title": "Event Monitoring",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "a4e2b62b03db77d1d99d4b8f4e22a30316affc72"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

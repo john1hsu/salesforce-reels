@@ -1,0 +1,139 @@
+{
+ "id": "sr-000346",
+ "title": "Milestone eleven draws a whistle",
+ "style": "humor",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "ada",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny designs the ultimate support promise. Eleven milestones. Just a quick one.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Ada starts building. On milestone eleven, a whistle blows.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 55,
+     "y": 40,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Gus appears. Each entitlement process gets at most ten milestones. An org, at most one thousand processes.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 18,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 82,
+     "scale": 2
+    }
+   ],
+   "sign": "MAX 10 MILESTONES",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Penny merges two milestones. Gus vanishes as fast as he came.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "gus",
+     "x": 78,
+     "anim": "exit-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 60,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Each entitlement process can have at most 10 milestones.",
+   "source": "articles/devops-and-alm/entitlement-process-metadata.md",
+   "evidence": "each process can have at most 10 milestones"
+  },
+  {
+   "claim": "An org can have at most 1,000 entitlement processes.",
+   "source": "articles/devops-and-alm/entitlement-process-metadata.md",
+   "evidence": "an org can have at most 1,000 entitlement processes"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/entitlement-process-metadata.md",
+   "id": "kt:entitlement-process-metadata",
+   "title": "EntitlementProcess Metadata Type",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "624edf71232ef8b14838dec8827056c40a0d2f62"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

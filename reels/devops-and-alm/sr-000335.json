@@ -1,0 +1,142 @@
+{
+ "id": "sr-000335",
+ "title": "Mount Debug Log",
+ "style": "story",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny's page is slow. Dex opens the debug log and starts climbing.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "scale": 5,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "jump"
+  },
+  {
+   "say": "Ada opens Apex Log Analyzer. The whole log becomes a flame chart.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 65,
+     "y": 55,
+     "scale": 3
+    },
+    {
+     "id": "flame",
+     "x": 82,
+     "y": 45,
+     "scale": 2,
+     "anim": "rise"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "The Database view points at the culprit: one query, repeated over and over.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 62,
+     "scale": 3,
+     "anim": "shake"
+    },
+    {
+     "id": "magnifier",
+     "x": 82,
+     "y": 50,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SAME QUERY x50",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex is still climbing. Ada sips.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "anim": "faint",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 42,
+     "y": 58,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Apex Log Analyzer turns an Apex debug log into a flame-chart timeline.",
+   "source": "articles/devops-and-alm/apex-log-analyzer.md",
+   "evidence": "turns an Apex debug log into a flame-chart timeline"
+  },
+  {
+   "claim": "The analyzer's Database view makes repeated queries obvious.",
+   "source": "articles/devops-and-alm/apex-log-analyzer.md",
+   "evidence": "The Database view makes repeated queries obvious"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/apex-log-analyzer.md",
+   "id": "kt:apex-log-analyzer",
+   "title": "Apex Log Analyzer",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "25021d0100d95c765c2f0cca630baf7ef5e2ceff"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

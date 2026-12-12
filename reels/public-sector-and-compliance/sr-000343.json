@@ -1,0 +1,145 @@
+{
+ "id": "sr-000343",
+ "title": "DORA is not outsourced",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "If a bank runs on Salesforce, Salesforce takes care of the bank's DORA obligations.",
+ "beats": [
+  {
+   "say": "Penny's bank runs on Salesforce. So Salesforce handles our DORA duties, she says.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45,
+     "scale": 2,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie: Salesforce is your ICT third-party provider. It brings contract terms and assurance documents.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 45,
+     "y": 50,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "But your own ICT risk framework, incident classification, testing and exit plan? Still yours.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 30,
+     "y": 62,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Penny adds exit plan to her Friday list.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "nod",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "y": 40,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce describes itself as an ICT third-party service provider to EU financial entities.",
+   "source": "articles/public-sector-and-compliance/dora.md",
+   "evidence": "Salesforce describes itself as an ICT third-party service provider to EU financial entities"
+  },
+  {
+   "claim": "Salesforce provides contractual resources and a per-service table of applicable assurance documents for DORA.",
+   "source": "articles/public-sector-and-compliance/dora.md",
+   "evidence": "a per-service table of applicable assurance documents"
+  },
+  {
+   "claim": "The customer still owns its own ICT risk framework, incident classification, testing scope and exit planning.",
+   "source": "articles/public-sector-and-compliance/dora.md",
+   "evidence": "own ICT risk framework, incident classification, testing scope and exit planning"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/dora.md",
+   "id": "kt:dora",
+   "title": "Digital Operational Resilience Act (DORA)",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "945051e2b6d76bb0fa2c66f508723c58a0134e70"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

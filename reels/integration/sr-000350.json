@@ -1,0 +1,141 @@
+{
+ "id": "sr-000350",
+ "title": "Ingredients versus the plated dish",
+ "style": "humor",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants a Chatter feed in her mobile app. Dex grabs the REST API and starts assembling records.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 55,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada orders from Connect REST API instead. The feed arrives localized and ready to display.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 65,
+     "y": 48,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "REST API hands you ingredients. Connect serves the plated dish.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 22,
+     "scale": 2
+    },
+    {
+     "id": "cookie",
+     "x": 80,
+     "y": 55,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FEATURES > RECORDS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex is still chopping objects.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Connect REST API responses are localized and structured for presentation.",
+   "source": "articles/integration/connect-api.md",
+   "evidence": "responses are localized and structured for presentation"
+  },
+  {
+   "claim": "REST API returns sObject data while Connect returns presentation-shaped feature resources.",
+   "source": "articles/integration/connect-api.md",
+   "evidence": "REST API returns sObject data while Connect returns presentation-shaped feature resources"
+  },
+  {
+   "claim": "Salesforce singles out mobile feed display as a typical Connect REST API use case.",
+   "source": "articles/integration/connect-api.md",
+   "evidence": "Salesforce singles out mobile feed display as a typical case"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/connect-api.md",
+   "id": "kt:connect-api",
+   "title": "Connect REST API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "366cfae652c549fa1c194d3a11d8e52ea0a6141c"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

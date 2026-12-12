@@ -1,0 +1,130 @@
+{
+ "id": "sr-000348",
+ "title": "The secret door everyone can knock on",
+ "style": "story",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex writes an Aura Enabled method. Only my component knows it exists, he grins.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces it will call that method directly. With unusual input.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "anim": "enter-right",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 85,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: treat every Aura Enabled method like a web service an attacker can call with any input.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 80,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "PUBLIC ENDPOINT",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex adds input checks. Bolt is disappointed.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 50,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce says each AuraEnabled method should be handled like a web service that an attacker can call with any input.",
+   "source": "articles/development/auraenabled-annotation.md",
+   "evidence": "handled like a web service that an attacker can call with any input"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/auraenabled-annotation.md",
+   "id": "kt:auraenabled-annotation",
+   "title": "AuraEnabled Annotation",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "12d353b1f0d454e736b26b8d6d0504674350ca4b"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

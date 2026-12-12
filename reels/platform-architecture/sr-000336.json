@@ -1,0 +1,152 @@
+{
+ "id": "sr-000336",
+ "title": "Duel of the dictionaries",
+ "style": "humor",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "dex",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny rides into town shouting about the Employee record.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "enter-left",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 85
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "HR and Service draw their dictionaries. Each means something different by Employee.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 22,
+     "anim": "shake",
+     "emote": "anger"
+    },
+    {
+     "id": "ada",
+     "x": 78,
+     "flip": true,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 35,
+     "y": 50,
+     "scale": 2
+    },
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 50,
+     "scale": 2,
+     "flip": true
+    }
+   ],
+   "sign": "EMPLOYEE?",
+   "fx": "shake",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie unrolls a whiteboard. Bounded contexts. Inside each border, one model, one language.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BOUNDED CONTEXT",
+   "sfx": "blip"
+  },
+  {
+   "say": "Same word, two meanings, zero duels. Each town keeps its own definition.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 20,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 80,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 92
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In the Salesforce example, Employee means one thing in HR and another in service management.",
+   "source": "articles/platform-architecture/domain-driven-design.md",
+   "evidence": "means one thing in HR and another in service management"
+  },
+  {
+   "claim": "A bounded context is a boundary inside which one model and one language apply.",
+   "source": "articles/platform-architecture/domain-driven-design.md",
+   "evidence": "a boundary inside which one model and one language apply"
+  },
+  {
+   "claim": "Each bounded context keeps its own definition of a shared term.",
+   "source": "articles/platform-architecture/domain-driven-design.md",
+   "evidence": "so each context keeps its own definition"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/domain-driven-design.md",
+   "id": "kt:domain-driven-design",
+   "title": "Domain-Driven Design",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "50116ba5c83e6e2e4a13c08535615e56f833144f"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}

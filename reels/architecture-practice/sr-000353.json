@@ -1,0 +1,137 @@
+{
+ "id": "sr-000353",
+ "title": "When is the architecture finished",
+ "style": "story",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny asks Archie for the enterprise architecture. By Friday, please.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 35,
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie produces a whiteboard. Here's today, the as-is. Here's where we're going, the to-be.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "AS-IS > TO-BE",
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "And between them, a transition road map.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "y": 50,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny: great, when is it finished? Archie: never. It's a living document you keep current.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "faint",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 90,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An enterprise architecture includes a baseline architecture, a target architecture and a sequencing plan.",
+   "source": "articles/architecture-practice/enterprise-architecture.md",
+   "evidence": "includes a baseline architecture, a target architecture and a sequencing plan"
+  },
+  {
+   "claim": "GAO describes EA as as-is and to-be snapshots with a transition road map between them.",
+   "source": "articles/architecture-practice/enterprise-architecture.md",
+   "evidence": "a transition road map between them"
+  },
+  {
+   "claim": "GAO calls the EA a living document that has to be kept current.",
+   "source": "articles/architecture-practice/enterprise-architecture.md",
+   "evidence": "a living document that has to be kept current"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/enterprise-architecture.md",
+   "id": "kt:enterprise-architecture",
+   "title": "Enterprise Architecture",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "ee3a2d57ba3ab2d8fb3d63539a8499a7f8c38154"
+  }
+ ],
+ "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "verified_release": "Winter '27",
+ "created": "2026-12-12",
+ "status": "active"
+}
