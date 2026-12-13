@@ -1,0 +1,140 @@
+{
+ "id": "sr-000357",
+ "title": "The dyno disk is a sandcastle",
+ "style": "humor",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex runs his app on Heroku and saves files to the dyno's local disk.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70,
+     "scale": 3
+    },
+    {
+     "id": "box",
+     "x": 85,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "That disk is a sandcastle. Heroku cycles every dyno at least daily.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 40,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "sign": "DAILY",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Restart, deploy or daily cycle. Whoosh. The files are gone.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "scale": 2,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie draws a diagram: anything you need to keep goes in a database.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 45,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "USE A DB",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A dyno's local disk is wiped on restart, daily cycling or deploy.",
+   "source": "articles/clouds-and-products/heroku.md",
+   "evidence": "wiped on restart, daily cycling or deploy"
+  },
+  {
+   "claim": "The dyno manager cycles every dyno at least daily.",
+   "source": "articles/clouds-and-products/heroku.md",
+   "evidence": "cycles every dyno at least daily"
+  },
+  {
+   "claim": "Durable state belongs in a database or queue, not the dyno disk.",
+   "source": "articles/clouds-and-products/heroku.md",
+   "evidence": "Durable state belongs in a database or queue"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/heroku.md",
+   "id": "kt:heroku",
+   "title": "Heroku",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "6745aba70b1fa1019d55f90f96b09aaafcc7f83f"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

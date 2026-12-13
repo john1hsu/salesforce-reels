@@ -1,0 +1,148 @@
+{
+ "id": "sr-000355",
+ "title": "Feature flags are a surprise party",
+ "style": "humor",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex deploys a new feature. Nobody can see it. On purpose.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "It shipped dark behind a custom permission. Surprise party, lights off.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 68,
+     "y": 45,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "SHIPPED DARK",
+   "fx": "dark",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny wants a quick pilot. Ada assigns a permission set. Lights on!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Remove the permission set and it switches off again. No new deployment.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sign": "NO DEPLOY",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With a feature flag the new path ships dark and a runtime check decides who sees it.",
+   "source": "articles/devops-and-alm/feature-flags.md",
+   "evidence": "the new path ships dark"
+  },
+  {
+   "claim": "With a custom permission as the switch, turning the feature on for a pilot group is just assigning a permission set.",
+   "source": "articles/devops-and-alm/feature-flags.md",
+   "evidence": "Turning the feature on for a pilot group is then just assigning a permission set"
+  },
+  {
+   "claim": "Removing the permission set turns the feature off again.",
+   "source": "articles/devops-and-alm/feature-flags.md",
+   "evidence": "removing it turns the feature off again"
+  },
+  {
+   "claim": "A flagged feature can be released, piloted or turned off without a new deployment.",
+   "source": "articles/devops-and-alm/feature-flags.md",
+   "evidence": "released, piloted or turned off without a new deployment"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/feature-flags.md",
+   "id": "kt:feature-flags",
+   "title": "Feature Flags",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "dc76809c1c9ece9d0cec2a9449cd59bed94f1c27"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

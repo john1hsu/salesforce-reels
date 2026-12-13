@@ -1,0 +1,145 @@
+{
+ "id": "sr-000359",
+ "title": "HOTP codes drift when you press for fun",
+ "style": "story",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Bolt makes a login code. No clock involved, just a counter both sides share.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "y": 45,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "COUNTER",
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt presses the button again and again. Nothing gets sent.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 65,
+     "y": 50,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Now the counters drift. So the server checks the next few values, a look-ahead window.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 25,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 85,
+     "scale": 2
+    }
+   ],
+   "sign": "LOOK-AHEAD",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie adds: keep that window as small as possible.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 25,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 45,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In HOTP the counter, not a clock, is the moving factor.",
+   "source": "articles/identity/hmac-based-one-time-password.md",
+   "evidence": "the counter, not a clock, is the moving factor"
+  },
+  {
+   "claim": "A token's counter advances each time the user generates a code, even if it is never submitted.",
+   "source": "articles/identity/hmac-based-one-time-password.md",
+   "evidence": "advances each time the user generates a code, even if the code is never submitted"
+  },
+  {
+   "claim": "The verifier checks the submitted value against the next few counter values, the look-ahead window.",
+   "source": "articles/identity/hmac-based-one-time-password.md",
+   "evidence": "checks the submitted value against the next s counter values"
+  },
+  {
+   "claim": "The RFC says the look-ahead window should be as low as possible.",
+   "source": "articles/identity/hmac-based-one-time-password.md",
+   "evidence": "s should be as low as possible"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/hmac-based-one-time-password.md",
+   "id": "kt:hmac-based-one-time-password",
+   "title": "HMAC-Based One-Time Password",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "baa5a5f17d76cf3e02a667dea785fbe8c8b3402c"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

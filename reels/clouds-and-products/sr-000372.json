@@ -1,0 +1,143 @@
+{
+ "id": "sr-000372",
+ "title": "Journey Builder takes a photo at the door",
+ "style": "humor",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Every contact entering a journey gets a photo at the door. That's entry data.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 15,
+     "scale": 3
+    },
+    {
+     "id": "phone",
+     "x": 65,
+     "y": 45,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "ENTRY DATA",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "That photo never changes, no matter what happens next.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "spin"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 68,
+     "y": 45,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Mid-journey, Penny changes her city. Contact data shows the new value.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 40,
+     "scale": 2,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "CONTACT DATA",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Compare the two, and a split spots what changed. Photo booth analytics.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 40,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Entry data is a snapshot taken when the contact enters a journey and never changes.",
+   "source": "articles/clouds-and-products/journey-builder.md",
+   "evidence": "is a snapshot taken at entry and never changes"
+  },
+  {
+   "claim": "Contact data reflects the current values in Contact Builder.",
+   "source": "articles/clouds-and-products/journey-builder.md",
+   "evidence": "reflects the current values in Contact Builder"
+  },
+  {
+   "claim": "Comparing entry data with contact data lets a split detect an attribute that changed mid-journey.",
+   "source": "articles/clouds-and-products/journey-builder.md",
+   "evidence": "Comparing the two lets a split detect an attribute that changed mid-journey"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/journey-builder.md",
+   "id": "kt:journey-builder",
+   "title": "Journey Builder",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "2852b742258fcfff7f0db227adbd40d80bd7be64"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

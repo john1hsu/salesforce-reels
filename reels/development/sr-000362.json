@@ -1,0 +1,142 @@
+{
+ "id": "sr-000362",
+ "title": "Gus counts regex steps to a million",
+ "style": "fact",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dex writes a fancy regular expression and unleashes it on a giant string.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 68,
+     "y": 45,
+     "scale": 3,
+     "anim": "bob"
+    },
+    {
+     "id": "scroll",
+     "x": 85,
+     "scale": 2
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "It scans, backtracks, scans again. Around it goes.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 65,
+     "y": 45,
+     "scale": 3,
+     "anim": "spin"
+    },
+    {
+     "id": "gear",
+     "x": 82,
+     "y": 40,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus appears. Whistle! A regex may touch its input one million times. That's the cap.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "!"
+    }
+   ],
+   "sign": "1,000,000",
+   "fx": "alarm",
+   "sfx": "zap"
+  },
+  {
+   "say": "Cross it, and Apex throws a runtime error. Dex blames the string.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "anger"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 50,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce caps how many times a regex can access its input sequence at 1,000,000.",
+   "source": "articles/development/apex-pattern-and-matcher-classes.md",
+   "evidence": "caps how many times a regex can access its input sequence at 1,000,000"
+  },
+  {
+   "claim": "Hitting the regex access cap throws a runtime error.",
+   "source": "articles/development/apex-pattern-and-matcher-classes.md",
+   "evidence": "hitting the cap throws a runtime error"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-pattern-and-matcher-classes.md",
+   "id": "kt:apex-pattern-and-matcher-classes",
+   "title": "Apex Pattern and Matcher Classes",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "eb4ae716a5edab51114b692ae6f12c11ad63712c"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

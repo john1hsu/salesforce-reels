@@ -1,0 +1,145 @@
+{
+ "id": "sr-000366",
+ "title": "Dynamic Forms hiding is not security",
+ "style": "myth",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie"
+ ],
+ "myth": "Hiding a field with a Dynamic Forms visibility rule keeps its data secure.",
+ "beats": [
+  {
+   "say": "Dex hides a secret field with a Dynamic Forms visibility rule. Locked down, right?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 45,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt opens a report and announces: the field is right here.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 45,
+     "y": 45,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Hidden fields still hold data that shows in reports, list views and dashboards.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 48,
+     "y": 45,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Visibility rules are for usability, not security. Archie sighs.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod",
+     "emote": "..."
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Fields hidden by Dynamic Forms still hold data that shows in reports, list views and dashboards.",
+   "source": "articles/data-model/dynamic-forms.md",
+   "evidence": "Hidden fields still hold data that shows in reports, list views and dashboards"
+  },
+  {
+   "claim": "Dynamic Forms visibility rules are a usability tool, not a security control.",
+   "source": "articles/data-model/dynamic-forms.md",
+   "evidence": "visibility rules are a usability tool, not a security control"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/dynamic-forms.md",
+   "id": "kt:dynamic-forms",
+   "title": "Dynamic Forms",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "aa280b1367501929cb75246c1a0c3a1879e5cedd"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

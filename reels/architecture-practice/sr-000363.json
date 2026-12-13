@@ -1,0 +1,155 @@
+{
+ "id": "sr-000363",
+ "title": "Just a quick change order",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny strolls in: just a quick one. A whole new integration?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 90,
+     "scale": 2
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie hands her a change form. Leaving the signed scope needs a formal request.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 50,
+     "scale": 2,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "CHANGE FORM",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The team weighs scope, schedule, cost and risk before anyone decides.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Verdict: deferred. Penny pouts. Even rejected requests stay in the log.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "anger"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 40,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sign": "DEFERRED",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Departures from the signed statement of work need a formal change request.",
+   "source": "articles/architecture-practice/change-order-process.md",
+   "evidence": "departures from it need a formal change request"
+  },
+  {
+   "claim": "A change request is assessed for impact on scope, schedule, cost and risk before a decision.",
+   "source": "articles/architecture-practice/change-order-process.md",
+   "evidence": "A single request can touch scope, schedule, cost, risk, quality"
+  },
+  {
+   "claim": "A change request ends up implemented, deferred or rejected.",
+   "source": "articles/architecture-practice/change-order-process.md",
+   "evidence": "The outcome is one of three states: implemented, deferred or rejected"
+  },
+  {
+   "claim": "Every request, including rejected ones, stays in a change log.",
+   "source": "articles/architecture-practice/change-order-process.md",
+   "evidence": "Every request, including rejected ones, stays in a change log"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/change-order-process.md",
+   "id": "kt:change-order-process",
+   "title": "Change Order Process",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "a33a9d4d95185ecc6dcefc0c9c5ad8b3d6baab24"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

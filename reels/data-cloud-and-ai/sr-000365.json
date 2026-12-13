@@ -1,0 +1,153 @@
+{
+ "id": "sr-000365",
+ "title": "Data Explorer's Boolean poker face",
+ "style": "humor",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Data Explorer has a poker face. Ask a Boolean field anything, it says false.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 50,
+     "scale": 3
+    },
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 40,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FALSE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex: so every customer said no? Ada sips coffee.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 55,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Null or empty Booleans always show as false in that view.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 45,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BLANK = FALSE",
+   "sfx": "zap"
+  },
+  {
+   "say": "For an audit, copy the SOQL and run it in a query tool.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 50,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "sign": "COPY SOQL",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Data Explorer, null or empty Boolean fields always display as false.",
+   "source": "articles/data-cloud-and-ai/data-360-data-explorer.md",
+   "evidence": "Null or empty Boolean fields always display as false"
+  },
+  {
+   "claim": "Don't use the Data Explorer view to audit missing Booleans.",
+   "source": "articles/data-cloud-and-ai/data-360-data-explorer.md",
+   "evidence": "don't use the view to audit missing Booleans"
+  },
+  {
+   "claim": "For reconciliation, copy the SOQL and run it in a query tool.",
+   "source": "articles/data-cloud-and-ai/data-360-data-explorer.md",
+   "evidence": "copy the SOQL and run it in a query tool"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-data-explorer.md",
+   "id": "kt:data-360-data-explorer",
+   "title": "Data Explorer (Data 360)",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "dd373a06ae099c0689a74d3472895ae81bb8b5fd"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

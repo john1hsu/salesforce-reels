@@ -1,0 +1,153 @@
+{
+ "id": "sr-000364",
+ "title": "DANE ignores the expiry date",
+ "style": "fact",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex spots it: the mail server's certificate expired last year. Panic!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "y": 45,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: it depends. Is it a DANE record with usage three?",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 88,
+     "scale": 2
+    }
+   ],
+   "sign": "USAGE 3",
+   "sfx": "blip"
+  },
+  {
+   "say": "Then the expiry date is ignored. Trust comes from DNSSEC signatures on the record.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 35,
+     "scale": 3,
+     "anim": "pulse"
+    },
+    {
+     "id": "key",
+     "x": 20,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sign": "DNSSEC",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "No certificate authority needed. Dex un-panics, slowly.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 55,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With DANE usage 3, the server counts as authenticated even if no name matches.",
+   "source": "articles/security-and-sharing/dane.md",
+   "evidence": "With usage 3, the server counts as authenticated"
+  },
+  {
+   "claim": "With usage 3, the certificate's expiry date is ignored.",
+   "source": "articles/security-and-sharing/dane.md",
+   "evidence": "the certificate's expiry date is ignored"
+  },
+  {
+   "claim": "Validity is carried by the DNSSEC signatures on the TLSA record.",
+   "source": "articles/security-and-sharing/dane.md",
+   "evidence": "validity is carried by the DNSSEC signatures on the record"
+  },
+  {
+   "claim": "DANE trust comes from DNSSEC, not from a certificate authority.",
+   "source": "articles/security-and-sharing/dane.md",
+   "evidence": "Trust comes from DNSSEC, not from a certificate authority"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/dane.md",
+   "id": "kt:dane",
+   "title": "DANE (DNS-Based Authentication of Named Entities)",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "9a81bb738e9fcc4b6d9043ad3b81bb88687aef9a"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

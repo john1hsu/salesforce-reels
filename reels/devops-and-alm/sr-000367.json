@@ -1,0 +1,143 @@
+{
+ "id": "sr-000367",
+ "title": "Feature parameters travel without strings",
+ "style": "fact",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Feature parameters fly between an ISV's license org and subscriber orgs.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 25,
+     "anim": "idle",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 65,
+     "y": 30,
+     "scale": 3,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Allowed cargo: a Boolean, an Integer, or a Date. That's the whole list.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 30,
+     "scale": 2,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 45,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BOOL INT DATE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt tries to pack a text string with a customer name.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 50,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Rejected. Strings are left out on purpose, so no personal data can travel.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "..."
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "NO STRINGS",
+   "fx": "flash",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A feature parameter also exists as a hidden record in each subscriber org, alongside the partner's license org.",
+   "source": "articles/devops-and-alm/feature-management-app.md",
+   "evidence": "a hidden record in each subscriber org"
+  },
+  {
+   "claim": "A feature parameter's value is a Boolean, Integer or Date.",
+   "source": "articles/devops-and-alm/feature-management-app.md",
+   "evidence": "the value is a Boolean, Integer or Date"
+  },
+  {
+   "claim": "String values are excluded on purpose so no personally identifiable information travels between orgs.",
+   "source": "articles/devops-and-alm/feature-management-app.md",
+   "evidence": "String values are deliberately excluded so that no personally identifiable information can travel between orgs"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/feature-management-app.md",
+   "id": "kt:feature-management-app",
+   "title": "Feature Management App",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "388795a03294896255a11d61155e9ffe873303b4"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

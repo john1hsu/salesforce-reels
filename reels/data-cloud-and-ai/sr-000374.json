@@ -1,0 +1,150 @@
+{
+ "id": "sr-000374",
+ "title": "Document AI says null when it can't find it",
+ "style": "fact",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "penny",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny drops an invoice on Bolt. Bolt announces: extracting the fields you asked for.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 45,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Document AI returns them as JSON. Missing a field? It comes back null.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 35,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "NULL",
+   "sfx": "boing"
+  },
+  {
+   "say": "Each request takes up to ten megabytes. Bigger files get rejected.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "flip": true,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 35,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "sign": "10 MB MAX",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Accuracy isn't guaranteed, so Ada routes low-confidence results to a human.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 40,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The transactional API returns extracted fields as JSON, and fields not found come back null.",
+   "source": "articles/data-cloud-and-ai/data-360-document-ai.md",
+   "evidence": "returns the extracted fields as JSON synchronously; fields that are not found come back null"
+  },
+  {
+   "claim": "Document AI accepts up to 10 MB per request and rejects larger files.",
+   "source": "articles/data-cloud-and-ai/data-360-document-ai.md",
+   "evidence": "up to 10 MB per request; larger files are rejected"
+  },
+  {
+   "claim": "Document AI accuracy is not guaranteed.",
+   "source": "articles/data-cloud-and-ai/data-360-document-ai.md",
+   "evidence": "Accuracy is not guaranteed"
+  },
+  {
+   "claim": "The guide suggests sending low-confidence results to a human reviewer.",
+   "source": "articles/data-cloud-and-ai/data-360-document-ai.md",
+   "evidence": "using confidence scores to send low-confidence results to a human reviewer"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-document-ai.md",
+   "id": "kt:data-360-document-ai",
+   "title": "Document AI (Data 360)",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "d522153f91f8d05ae5eeb56eb23c9efc7100c9d5"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

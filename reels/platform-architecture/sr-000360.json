@@ -1,0 +1,136 @@
+{
+ "id": "sr-000360",
+ "title": "Hyperforce moving day is read-only",
+ "style": "fact",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "ada",
+  "dex",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Moving day. Ada ran Hyperforce Assistant, and the org is ready for Hyperforce.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "During the window, production goes read-only for about three hours. Look, don't touch.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 45,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "READ-ONLY ~3H",
+   "sfx": "zap"
+  },
+  {
+   "say": "Sandboxes? Fully locked out. No read-only mode at all.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 72,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Penny wants a quick change. Ada sips coffee, points at the clock.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 35,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Hyperforce Assistant guides admins through preparing an org for its upgrade to Hyperforce.",
+   "source": "articles/platform-architecture/hyperforce-assistant.md",
+   "evidence": "guides admins through preparing a Salesforce org for its upgrade"
+  },
+  {
+   "claim": "During the migration window production is read-only for roughly three hours.",
+   "source": "articles/platform-architecture/hyperforce-assistant.md",
+   "evidence": "Production is read-only for roughly three hours"
+  },
+  {
+   "claim": "Sandboxes are fully inaccessible during the window because they don't support read-only mode.",
+   "source": "articles/platform-architecture/hyperforce-assistant.md",
+   "evidence": "sandboxes are fully inaccessible because they don't support read-only mode"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/hyperforce-assistant.md",
+   "id": "kt:hyperforce-assistant",
+   "title": "Hyperforce Assistant",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "07f3a56ebeb79f0a7707074e09afecbf73e9453c"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

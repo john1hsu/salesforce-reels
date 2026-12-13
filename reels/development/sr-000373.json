@@ -1,0 +1,153 @@
+{
+ "id": "sr-000373",
+ "title": "The dusty seventy percent study guide",
+ "style": "myth",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "The B2C Commerce Developer exam needs a 70% score to pass.",
+ "beats": [
+  {
+   "say": "Dex finds a dusty study guide in the dungeon: pass mark, seventy percent!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 68,
+     "y": 45,
+     "scale": 3,
+     "anim": "rise"
+    },
+    {
+     "id": "chest",
+     "x": 85,
+     "scale": 2
+    }
+   ],
+   "sign": "MYTH: 70%",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie blows off the dust. That's the Winter nineteen guide.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 45,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The current exam needs sixty-five percent. Sixty scored questions, one hundred five minutes.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 35,
+     "y": 40,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED: 65%",
+   "sfx": "zap"
+  },
+  {
+   "say": "The old guide's tooling is stale too. Dex quietly retires his scroll.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "..."
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 50,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Winter '19 guide described the exam with a 70% passing score and older tooling.",
+   "source": "articles/development/b2c-commerce-developer-certification.md",
+   "evidence": "with a 70% passing score and objectives written around SiteGenesis"
+  },
+  {
+   "claim": "The current exam has 60 scored multiple-choice questions.",
+   "source": "articles/development/b2c-commerce-developer-certification.md",
+   "evidence": "60 multiple-choice questions plus up to five unscored ones"
+  },
+  {
+   "claim": "The current exam runs 105 minutes with a 65% passing score.",
+   "source": "articles/development/b2c-commerce-developer-certification.md",
+   "evidence": "105 minutes, and a 65% passing score"
+  },
+  {
+   "claim": "Old study material can be wrong on both the pass mark and the tooling.",
+   "source": "articles/development/b2c-commerce-developer-certification.md",
+   "evidence": "wrong on both the pass mark and the tooling"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/b2c-commerce-developer-certification.md",
+   "id": "kt:b2c-commerce-developer-certification",
+   "title": "B2C Commerce Developer Certification",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "cf9cdebad747e9cc945bed4060b287929e87e997"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

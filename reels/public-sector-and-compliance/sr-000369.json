@@ -1,0 +1,147 @@
+{
+ "id": "sr-000369",
+ "title": "Stored in Europe can still be a transfer",
+ "style": "story",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny cheers: our org's data sits in an EU Hyperforce region. No transfers!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 32,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70,
+     "scale": 3
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Then support from outside Europe opens a record.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "enter-right",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 45,
+     "y": 45,
+     "scale": 3,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie: under GDPR, making data available counts. That can still be a transfer.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 45,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "TRANSFER",
+   "sfx": "zap"
+  },
+  {
+   "say": "Residency is where data lives. Transfer is who can reach it.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Salesforce org can involve GDPR transfers even when its data is stored in Europe.",
+   "source": "articles/public-sector-and-compliance/gdpr-international-transfers.md",
+   "evidence": "a Salesforce org can involve transfers even when its data is stored in Europe"
+  },
+  {
+   "claim": "Under the EDPB tests, disclosing or making data available to another organisation is part of a transfer.",
+   "source": "articles/public-sector-and-compliance/gdpr-international-transfers.md",
+   "evidence": "discloses or makes the data available to another organisation"
+  },
+  {
+   "claim": "Choosing an EU Hyperforce region is a residency decision, not a transfer analysis.",
+   "source": "articles/public-sector-and-compliance/gdpr-international-transfers.md",
+   "evidence": "Choosing an EU Hyperforce region is a residency decision, not a transfer analysis"
+  },
+  {
+   "claim": "Remote access and support from outside the EEA can still be transfers.",
+   "source": "articles/public-sector-and-compliance/gdpr-international-transfers.md",
+   "evidence": "remote access, sub-processors and support from outside the EEA can still be transfers"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/gdpr-international-transfers.md",
+   "id": "kt:gdpr-international-transfers",
+   "title": "GDPR International Data Transfers",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "9d44580f4bb5fa4c86ab34005b68d67dc91f000e"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

@@ -1,0 +1,148 @@
+{
+ "id": "sr-000371",
+ "title": "Every CTA climbs through identity",
+ "style": "story",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex wants the Technical Architect title. Archie draws the staircase on a whiteboard.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "First, System Architect. It's granted automatically once you hold four prerequisites.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 40,
+     "y": 45,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "4 PREREQS",
+   "sfx": "coin"
+  },
+  {
+   "say": "One of them is the Identity and Access Management Architect exam.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 65,
+     "y": 45,
+     "scale": 3,
+     "anim": "spin"
+    }
+   ],
+   "sign": "IAM",
+   "sfx": "blip"
+  },
+  {
+   "say": "So every CTA has passed the identity exam on the way. Dex gulps.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 52,
+     "y": 40,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce grants System Architect automatically once a candidate holds four prerequisites.",
+   "source": "articles/identity/identity-and-access-management-architect-certification.md",
+   "evidence": "credential automatically once a candidate holds four prerequisites"
+  },
+  {
+   "claim": "Platform Identity and Access Management Architect is one of the four System Architect prerequisites.",
+   "source": "articles/identity/identity-and-access-management-architect-certification.md",
+   "evidence": "Platform Development Lifecycle and Deployment Architect, Platform Identity and Access Management Architect"
+  },
+  {
+   "claim": "A CTA candidate must already hold Application Architect and System Architect.",
+   "source": "articles/identity/identity-and-access-management-architect-certification.md",
+   "evidence": "must already hold both Application Architect and System Architect"
+  },
+  {
+   "claim": "Every CTA has passed the IAM architect exam on the way.",
+   "source": "articles/identity/identity-and-access-management-architect-certification.md",
+   "evidence": "every CTA has passed the IAM architect exam on the way"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/identity-and-access-management-architect-certification.md",
+   "id": "kt:identity-and-access-management-architect-certification",
+   "title": "Identity and Access Management Architect Certification",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "496112bdba6ce7d83cfb823a16ed55985f4a5405"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

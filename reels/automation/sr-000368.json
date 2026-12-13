@@ -1,0 +1,145 @@
+{
+ "id": "sr-000368",
+ "title": "Record Choice Sets stop at two hundred",
+ "style": "myth",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "bolt",
+  "ada"
+ ],
+ "myth": "A Record Choice Set in a screen flow lists every matching record, however many there are.",
+ "beats": [
+  {
+   "say": "Penny builds a screen flow: pick any account from our ten thousand. Every one shows, right?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 32,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt serves the dropdown and announces: here are the first two hundred.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 45,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A Record Choice Set only returns the first two hundred records.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "bolt",
+     "x": 68,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED: 200",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada adds a filter. Short menu, happy users.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 45,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Record Choice Set queries an object, with optional filters, and turns each matching record into an option.",
+   "source": "articles/automation/flow-choice-resources.md",
+   "evidence": "queries an object with optional filter conditions and turns each matching record into an option"
+  },
+  {
+   "claim": "A Record Choice Set only returns the first 200 records, so large objects need a filter.",
+   "source": "articles/automation/flow-choice-resources.md",
+   "evidence": "it only returns the first 200 records, so large objects need a filter"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-choice-resources.md",
+   "id": "kt:flow-choice-resources",
+   "title": "Flow Choice Resources",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "6e377e994c19146002aa5ab001502fc70e9335c6"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

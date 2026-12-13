@@ -1,0 +1,150 @@
+{
+ "id": "sr-000356",
+ "title": "FERPA does not ban the cloud",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "FERPA forbids schools from hosting student records in the cloud.",
+ "beats": [
+  {
+   "say": "Penny gasps: we can't put student records in the cloud. FERPA forbids it!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 72,
+     "y": 30,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: it depends? Not this time.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 85,
+     "scale": 2
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "FERPA does not forbid cloud hosting. A vendor can act as a school official.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 30,
+     "y": 30,
+     "scale": 3,
+     "anim": "pulse"
+    },
+    {
+     "id": "scroll",
+     "x": 30,
+     "scale": 2
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "As long as the school keeps direct control of the records. Penny exhales.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "FERPA does not forbid hosting student records in the cloud.",
+   "source": "articles/public-sector-and-compliance/ferpa.md",
+   "evidence": "FERPA does not forbid hosting student records in the cloud"
+  },
+  {
+   "claim": "Under the school-official exception an institution may outsource services such as IT without consent.",
+   "source": "articles/public-sector-and-compliance/ferpa.md",
+   "evidence": "an institution may outsource services such as IT without consent"
+  },
+  {
+   "claim": "The provider must stay under the institution's direct control for use and maintenance of records.",
+   "source": "articles/public-sector-and-compliance/ferpa.md",
+   "evidence": "stays under the institution's direct control for use and maintenance of records"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/ferpa.md",
+   "id": "kt:ferpa",
+   "title": "Family Educational Rights and Privacy Act (FERPA)",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "70c9bcd362588e5f32459b35e90809be94f8b040"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

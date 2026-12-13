@@ -1,0 +1,138 @@
+{
+ "id": "sr-000361",
+ "title": "Public in Exchange is not an open door",
+ "style": "myth",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "bolt",
+  "ada"
+ ],
+ "myth": "Making an API asset public in Anypoint Exchange lets anyone call the API.",
+ "beats": [
+  {
+   "say": "Dex publishes his API to Exchange as public. Now anyone can call it, right?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "y": 45,
+     "scale": 3,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Bolt announces: I will now call it without credentials.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 60,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 85,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Denied. Public in Exchange does not open the API itself.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 55,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 80,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Runtime policies, like client ID enforcement or OAuth, still decide who gets in.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 48,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "POLICIES",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Making an asset public in Exchange does not open the API itself.",
+   "source": "articles/integration/anypoint-exchange.md",
+   "evidence": "Making an asset public does not open the API itself"
+  },
+  {
+   "claim": "Runtime policies such as client ID enforcement or OAuth still control who can call the API.",
+   "source": "articles/integration/anypoint-exchange.md",
+   "evidence": "Runtime policies such as client ID enforcement or OAuth still control who can call it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/anypoint-exchange.md",
+   "id": "kt:anypoint-exchange",
+   "title": "Anypoint Exchange",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "7595d5b0725918c4a3f82f7db8cc6212821bb6f3"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

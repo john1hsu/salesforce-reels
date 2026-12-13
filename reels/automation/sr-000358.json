@@ -1,0 +1,144 @@
+{
+ "id": "sr-000358",
+ "title": "Three failed polls and the flow switches off",
+ "style": "story",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt announces: I will check the outside system on a schedule. That is polling.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 72,
+     "y": 40,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "POLLING",
+   "sfx": "blip"
+  },
+  {
+   "say": "A new contact turns up. Bolt launches the flow. Lead created.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 75,
+     "y": 45,
+     "scale": 3,
+     "anim": "fly-left"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "Then the poll fails. Three times in a row.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 75,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FAIL x3",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "The flow deactivates itself. Ada sips coffee, fixes the cause and reactivates it by hand.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "faint",
+     "emote": "zzz"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The connector polls: it fetches records from the external system on the schedule you choose.",
+   "source": "articles/automation/external-system-change-triggered-flow.md",
+   "evidence": "fetches records from the external system on the schedule you choose"
+  },
+  {
+   "claim": "Trailhead's example is a new contact in the outside system that creates a Salesforce lead.",
+   "source": "articles/automation/external-system-change-triggered-flow.md",
+   "evidence": "a new NetSuite contact that creates a Salesforce lead"
+  },
+  {
+   "claim": "After the third consecutive poller failure the flow is deactivated.",
+   "source": "articles/automation/external-system-change-triggered-flow.md",
+   "evidence": "after the third consecutive poller failure the flow is deactivated"
+  },
+  {
+   "claim": "You must fix the cause and reactivate the flow manually.",
+   "source": "articles/automation/external-system-change-triggered-flow.md",
+   "evidence": "fix the cause and reactivate it manually"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/external-system-change-triggered-flow.md",
+   "id": "kt:external-system-change-triggered-flow",
+   "title": "External System Change-Triggered Flow",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "eac2d865a9cb8ec212823dbb2ca120e57bac14b0"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}

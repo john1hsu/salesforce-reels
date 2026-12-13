@@ -1,0 +1,142 @@
+{
+ "id": "sr-000370",
+ "title": "The EU operating zone is one big zone",
+ "style": "fact",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants her EU data in one specific country. Just a quick one.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "In a Hyperforce Operating Zone, the EU is one zone: all twenty-seven member states.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 35,
+     "y": 30,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sign": "EU = 1 ZONE",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Nobody can pin storage, processing or support to one country inside it.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: need one country? That's a standard Hyperforce country choice.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 45,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In the EU operating zone, customer data spans the 27 member states as a single zone.",
+   "source": "articles/platform-architecture/hyperforce-operating-zones.md",
+   "evidence": "across the 27 member states as a single zone"
+  },
+  {
+   "claim": "Neither customers nor partners can pin storage, processing or support to one EU country.",
+   "source": "articles/platform-architecture/hyperforce-operating-zones.md",
+   "evidence": "Neither customers nor partners can pin storage, processing or support to one EU country"
+  },
+  {
+   "claim": "Only a standard Hyperforce country choice offers a specific EU country.",
+   "source": "articles/platform-architecture/hyperforce-operating-zones.md",
+   "evidence": "which only a standard Hyperforce country choice can offer"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/hyperforce-operating-zones.md",
+   "id": "kt:hyperforce-operating-zones",
+   "title": "Hyperforce Operating Zones",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "3f19bbfdd790f58fbeaa821f1ed16d66129f347a"
+  }
+ ],
+ "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
+ "verified_release": "Winter '27",
+ "created": "2026-12-13",
+ "status": "active"
+}
