@@ -1,0 +1,149 @@
+{
+ "id": "sr-000376",
+ "title": "API Enabled is a wristband, not a master key",
+ "style": "myth",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "myth": "Granting API Enabled lets a user reach all of the org's data through the API.",
+ "beats": [
+  {
+   "say": "Penny grants Dex API Enabled. Now he can reach all the data, right?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 68,
+     "flip": true,
+     "emote": "star"
+    }
+   ],
+   "sign": "MYTH: ALL DATA",
+   "sfx": "boing"
+  },
+  {
+   "say": "Dex sprints for the vault.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 78
+    },
+    {
+     "id": "lock",
+     "x": 78,
+     "y": 55,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "API Enabled opens the front door, not every room.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 75
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "His calls still reach only what his profile and permission sets allow.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FACT: ENTRY ONLY",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada sips coffee. Wristband, not master key.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 65,
+     "y": 55
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The API Enabled permission grants access to the API, not to data.",
+   "source": "articles/identity/api-enabled-permission.md",
+   "evidence": "API Enabled grants entry, not data."
+  },
+  {
+   "claim": "Object, field and record access for API calls still come from the user's profile and permission sets.",
+   "source": "articles/identity/api-enabled-permission.md",
+   "evidence": "object, field and record access still come from the user's profile and permission sets"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/api-enabled-permission.md",
+   "id": "kt:api-enabled-permission",
+   "title": "API Enabled Permission",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "7f84647f8fa89fb955a3608c19a64996105c62f7"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

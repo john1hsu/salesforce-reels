@@ -1,0 +1,144 @@
+{
+ "id": "sr-000391",
+ "title": "The retention setting that never deletes",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "myth": "Field Audit Trail's archive retention years setting automatically deletes old archived history.",
+ "beats": [
+  {
+   "say": "Penny sets a ten-year archive retention. It deletes itself after that, right?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 72
+    }
+   ],
+   "sign": "MYTH: AUTO-PURGE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada sips her coffee. That retention setting is a reminder only.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 48,
+     "y": 55
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Nothing vanishes on its own. Removing archived rows is a deliberate API job.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70,
+     "anim": "pulse"
+    },
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 50
+    }
+   ],
+   "sign": "FACT: KEPT",
+   "sfx": "zap"
+  },
+  {
+   "say": "So pair it with a scheduled deletion job. Penny calls it spring cleaning.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 72,
+     "y": 40
+    },
+    {
+     "id": "recycle-bin",
+     "x": 55
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The archiveRetentionYears setting is a reminder only.",
+   "source": "articles/security-and-sharing/field-audit-trail.md",
+   "evidence": "It is a reminder only"
+  },
+  {
+   "claim": "Nothing is deleted automatically from the Field Audit Trail archive.",
+   "source": "articles/security-and-sharing/field-audit-trail.md",
+   "evidence": "nothing is deleted automatically"
+  },
+  {
+   "claim": "Removing archived rows is deliberate and API-driven.",
+   "source": "articles/security-and-sharing/field-audit-trail.md",
+   "evidence": "Removing archived rows is deliberate and API-driven"
+  },
+  {
+   "claim": "If policy demands data destruction, pair the retention policy with a scheduled deletion job.",
+   "source": "articles/security-and-sharing/field-audit-trail.md",
+   "evidence": "pair it with a scheduled deletion job"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/field-audit-trail.md",
+   "id": "kt:field-audit-trail",
+   "title": "Field Audit Trail",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "39f3595277335cc100e2f64b9cb272554933f387"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

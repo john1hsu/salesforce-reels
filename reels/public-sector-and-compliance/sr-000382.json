@@ -1,0 +1,130 @@
+{
+ "id": "sr-000382",
+ "title": "Dex shall type for four hundred hours",
+ "style": "humor",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny drafts a federal statement of work. Dex shall type for four hundred hours.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie winces. Under FAR thirty-seven point six oh two, agencies describe services by required results.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70
+    }
+   ],
+   "sign": "FAR 37.602",
+   "sfx": "zap"
+  },
+  {
+   "say": "Not by method or labor hours. And results need measurable performance standards.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 50,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "sign": "RESULTS > HOURS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Penny rewrites it around outcomes. Dex finally stops typing.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 45,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 72,
+     "y": 50
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Under FAR 37.602, agencies describe services by required results rather than by method or labor hours.",
+   "source": "articles/public-sector-and-compliance/federal-acquisition-regulation.md",
+   "evidence": "Agencies describe services by required results rather than by method or labor hours"
+  },
+  {
+   "claim": "Performance work statements use measurable performance standards.",
+   "source": "articles/public-sector-and-compliance/federal-acquisition-regulation.md",
+   "evidence": "with measurable performance standards"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/federal-acquisition-regulation.md",
+   "id": "kt:federal-acquisition-regulation",
+   "title": "Federal Acquisition Regulation",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "b6e0be0a4908e112ad99e8ec3d8be3c4135e65c5"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

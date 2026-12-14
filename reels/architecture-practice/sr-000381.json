@@ -1,0 +1,147 @@
+{
+ "id": "sr-000381",
+ "title": "Friday meets day twenty-nine",
+ "style": "story",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "penny",
+  "gus",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny refreshed the Full sandbox last week. She wants another by Friday.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 72,
+     "y": 40
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus blows the whistle. Full sandboxes refresh once every twenty-nine days.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 62,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "emote": "!"
+    }
+   ],
+   "sign": "FULL: 29 DAYS",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Counted from when the copying starts.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 62,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 30,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex offers his Developer sandbox. Daily refreshes! Metadata only, though.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50,
+     "y": 50
+    }
+   ],
+   "sign": "DEV: DAILY",
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny sighs. Friday, meet day twenty-nine.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 45,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 75,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Full sandboxes copy metadata and all data and can be refreshed every 29 days.",
+   "source": "articles/architecture-practice/environment-strategy.md",
+   "evidence": "Full sandboxes copy metadata and all data and can be refreshed every 29 days"
+  },
+  {
+   "claim": "The sandbox refresh interval is counted from when copying starts.",
+   "source": "articles/architecture-practice/environment-strategy.md",
+   "evidence": "The refresh interval is counted from when copying starts"
+  },
+  {
+   "claim": "Developer sandboxes copy metadata only and can be refreshed once a day.",
+   "source": "articles/architecture-practice/environment-strategy.md",
+   "evidence": "Developer and Developer Pro sandboxes copy metadata only"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/environment-strategy.md",
+   "id": "kt:environment-strategy",
+   "title": "Environment Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "f948cd269fdbff8fd8cf94b77aacc21f612d0300"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

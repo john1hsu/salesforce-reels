@@ -1,0 +1,134 @@
+{
+ "id": "sr-000384",
+ "title": "Validation rules sleep through deletes",
+ "style": "myth",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "ada",
+  "dex"
+ ],
+ "myth": "A validation rule can stop users from deleting a record.",
+ "beats": [
+  {
+   "say": "Penny wants a quick one: a validation rule that blocks deleting accounts.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 72
+    }
+   ],
+   "sign": "MYTH: VR STOPS DEL",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada shakes her head. Validation rules don't fire on delete.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "shake"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex reaches for Apex. Ada has already built a delete flow ending in a Custom Error.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "run"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 48
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "It blocks the delete and rolls the transaction back.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 70,
+     "anim": "pulse"
+    },
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 55
+    }
+   ],
+   "sign": "FACT: USE A FLOW",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Validation rules don't fire when a record is deleted.",
+   "source": "articles/automation/flow-custom-error-element.md",
+   "evidence": "Validation rules don't fire when a record is deleted"
+  },
+  {
+   "claim": "A record-triggered flow on delete is the declarative way to enforce a can't-delete rule.",
+   "source": "articles/automation/flow-custom-error-element.md",
+   "evidence": "a record-triggered flow on delete is the declarative way to enforce"
+  },
+  {
+   "claim": "The Custom Error element rolls back the current transaction and blocks the triggering record change.",
+   "source": "articles/automation/flow-custom-error-element.md",
+   "evidence": "rolls back the current transaction and blocks the record change"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-custom-error-element.md",
+   "id": "kt:flow-custom-error-element",
+   "title": "Custom Error Element (Flow)",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "5fb6822bd9c5a15d320e4d133b1362a69f867b7b"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

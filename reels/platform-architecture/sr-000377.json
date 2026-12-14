@@ -1,0 +1,154 @@
+{
+ "id": "sr-000377",
+ "title": "Flow control sends the queue hog to the back",
+ "style": "story",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "ada",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex floods the shared async queue with batch jobs.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 55,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 68,
+     "anim": "drop"
+    },
+    {
+     "id": "box",
+     "x": 81,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Flow control checks the head of the line. Mostly Dex. New jobs go to the back.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 75,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 30,
+     "y": 45,
+     "anim": "bob"
+    },
+    {
+     "id": "box",
+     "x": 55
+    }
+   ],
+   "sign": "BACK OF THE LINE",
+   "sfx": "boing"
+  },
+  {
+   "say": "Fair usage trims his threads, so other orgs get a turn.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 55,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 82,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 50,
+     "y": 25,
+     "anim": "spin"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "coin"
+  },
+  {
+   "say": "Archie shrugs. Async has no SLA. It runs when it runs.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 45,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 75,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "NO SLA",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "When most queue entries belong to one org occupying worker threads, its new entries go to the back of the queue.",
+   "source": "articles/platform-architecture/asynchronous-processing-architecture.md",
+   "evidence": "new entries go to the back of the queue"
+  },
+  {
+   "claim": "Fair usage trims an org's threads when it dominates a message type while others wait.",
+   "source": "articles/platform-architecture/asynchronous-processing-architecture.md",
+   "evidence": "trims an org's threads when it dominates a type while others wait"
+  },
+  {
+   "claim": "Asynchronous patterns have no SLA, so start and finish times can vary.",
+   "source": "articles/platform-architecture/asynchronous-processing-architecture.md",
+   "evidence": "so start and finish times can vary"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/asynchronous-processing-architecture.md",
+   "id": "kt:asynchronous-processing-architecture",
+   "title": "Asynchronous Processing Architecture",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "93e4187a58f0a40d4ed012ec10b3029456aec1c9"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

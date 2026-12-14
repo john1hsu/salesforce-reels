@@ -1,0 +1,157 @@
+{
+ "id": "sr-000387",
+ "title": "The copy field that undid Penny's edit",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny hand-edits a customer's lifetime value on the Account. Looks perfect.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 70,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "But it's a Data 360 copy field target, filled by a batch job.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70
+    },
+    {
+     "id": "gear",
+     "x": 70,
+     "y": 25,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Next scheduled sync, her edit is overwritten.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 70,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie produces a whiteboard: use dedicated Data 360-only fields, and leave them alone.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 55,
+     "anim": "drop"
+    }
+   ],
+   "sign": "360-ONLY FIELDS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Penny pouts. Ada sips.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 60,
+     "y": 55
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Copy field enrichments copy Data 360 values into CRM fields through a batch job.",
+   "source": "articles/data-cloud-and-ai/data-360-enrichments.md",
+   "evidence": "into CRM fields through a batch job"
+  },
+  {
+   "claim": "Scheduled ingestion can overwrite edits users made to copy-field target fields.",
+   "source": "articles/data-cloud-and-ai/data-360-enrichments.md",
+   "evidence": "Scheduled ingestion can overwrite edits users made to copy-field target fields"
+  },
+  {
+   "claim": "Help recommends dedicated Data 360-only fields as copy field targets.",
+   "source": "articles/data-cloud-and-ai/data-360-enrichments.md",
+   "evidence": "Help recommends dedicated Data 360-only fields"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-enrichments.md",
+   "id": "kt:data-360-enrichments",
+   "title": "Data 360 Enrichments",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "73f353305a093fea9f95da71cb54e481e20bf7fb"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

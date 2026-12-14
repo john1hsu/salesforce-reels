@@ -1,0 +1,118 @@
+{
+ "id": "sr-000392",
+ "title": "Update Records hides a query",
+ "style": "fact",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dex counts his flow's queries. Two Get Records, two queries. Easy math.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 40
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus appears. Filter conditions on Update Records and Delete Records cost a SOQL query too.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 65,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "sign": "HIDDEN QUERY",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "That's against the same one hundred query limit.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 65,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "sign": "SOQL: 100",
+   "sfx": "zap"
+  },
+  {
+   "say": "Plus one DML statement each. Dex recounts, using fingers and toes.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 45,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 75,
+     "y": 40
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Filter conditions on Update Records and Delete Records also cost a SOQL query.",
+   "source": "articles/automation/flow-data-elements.md",
+   "evidence": "the filter conditions on Update Records and Delete Records also cost a SOQL query"
+  },
+  {
+   "claim": "Those hidden queries count against the 100-query limit.",
+   "source": "articles/automation/flow-data-elements.md",
+   "evidence": "against the 100-query limit"
+  },
+  {
+   "claim": "Each Create, Update or Delete Records element causes one DML statement.",
+   "source": "articles/automation/flow-data-elements.md",
+   "evidence": "each Create, Update or Delete Records element causing one"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-data-elements.md",
+   "id": "kt:flow-data-elements",
+   "title": "Create, Update and Delete Records Elements",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "68795c6c86fdfba7263ff8b85bf185609a72e59f"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

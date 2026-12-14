@@ -1,0 +1,148 @@
+{
+ "id": "sr-000386",
+ "title": "Waiting for the API-only security token",
+ "style": "story",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex resets the integration user's password, then waits for the new security token.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "y": 40
+    },
+    {
+     "id": "cactus",
+     "x": 88
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "And waits. For an API-only user, Salesforce sends no new token.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "sulk",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 35,
+     "anim": "spin"
+    },
+    {
+     "id": "cactus",
+     "x": 88
+    }
+   ],
+   "sign": "NO TOKEN",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada's fix: briefly move the user to a profile without the permission.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Reset the token, then move them back. Ada sips her coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 58,
+     "y": 55
+    },
+    {
+     "id": "envelope",
+     "x": 85,
+     "y": 30,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "If an admin resets the password of an API-only user, Salesforce sends no new security token.",
+   "source": "articles/identity/api-only-user-permission.md",
+   "evidence": "Salesforce sends no new security token"
+  },
+  {
+   "claim": "The workaround is to move the user briefly to a profile without API Only User.",
+   "source": "articles/identity/api-only-user-permission.md",
+   "evidence": "move the user briefly to a profile without the permission"
+  },
+  {
+   "claim": "Then reset the security token and move the user back.",
+   "source": "articles/identity/api-only-user-permission.md",
+   "evidence": "reset the token, then move them back"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/api-only-user-permission.md",
+   "id": "kt:api-only-user-permission",
+   "title": "API Only User Permission",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "a7fdeb2dcddd14908e9fbca3b19603dc93c93bdc"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

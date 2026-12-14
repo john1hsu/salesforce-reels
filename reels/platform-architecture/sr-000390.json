@@ -1,0 +1,152 @@
+{
+ "id": "sr-000390",
+ "title": "Ten copies of one address cost ten",
+ "style": "myth",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "gus"
+ ],
+ "myth": "Listing the same email address several times only counts once against the daily email limit.",
+ "beats": [
+  {
+   "say": "Dex's Apex email lists one address ten times. Counts once, right?",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: DUPES = 1",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus blows the whistle. Duplicates are not collapsed.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 65,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "!"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "An address listed ten times uses ten units of the daily limit.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 65,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 45,
+     "y": 30,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "FACT: 10 = 10",
+   "sfx": "zap"
+  },
+  {
+   "say": "To, CC and BCC all count.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 25,
+     "y": 40
+    },
+    {
+     "id": "envelope",
+     "x": 75,
+     "y": 40
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex deletes nine copies. The inbox sighs with relief.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "nod",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 72
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The single, mass and list email limits count an address every time it appears.",
+   "source": "articles/platform-architecture/email-limits.md",
+   "evidence": "count an address every time it appears"
+  },
+  {
+   "claim": "An address listed ten times uses ten units.",
+   "source": "articles/platform-architecture/email-limits.md",
+   "evidence": "an address listed ten times uses ten units"
+  },
+  {
+   "claim": "All to, cc and bcc recipients of a SingleEmailMessage count against the limit for Apex or API email.",
+   "source": "articles/platform-architecture/email-limits.md",
+   "evidence": "all of them count against the limit for email sent with Apex or the API"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/email-limits.md",
+   "id": "kt:email-limits",
+   "title": "Email Limits",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "ca1a5ce00160368d75bc4696634039e8e6d1822b"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

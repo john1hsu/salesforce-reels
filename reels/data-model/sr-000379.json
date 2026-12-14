@@ -1,0 +1,139 @@
+{
+ "id": "sr-000379",
+ "title": "The euro that vanished after a partial update",
+ "style": "story",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's middleware updates the euro's conversion rate on CurrencyType. Only that one field.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 52
+    },
+    {
+     "id": "coin",
+     "x": 68,
+     "y": 30,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "He left out IsActive. And a missing IsActive defaults to false.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 68,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "sign": "ISACTIVE = FALSE",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "The euro quietly disappears from every currency picklist.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coin",
+     "x": 75,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada sips her coffee. On CurrencyType, send every field, every time.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "y": 55
+    }
+   ],
+   "sign": "SEND ALL FIELDS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A partial update to a CurrencyType record can silently deactivate a live currency.",
+   "source": "articles/data-model/currency-type-object.md",
+   "evidence": "a partial update can silently deactivate a live currency"
+  },
+  {
+   "claim": "Inactive currencies are hidden from currency picklists in the UI.",
+   "source": "articles/data-model/currency-type-object.md",
+   "evidence": "inactive currencies are hidden from currency picklists in the UI"
+  },
+  {
+   "claim": "The object reference advises supplying all fields when updating CurrencyType.",
+   "source": "articles/data-model/currency-type-object.md",
+   "evidence": "The object reference advises supplying all fields."
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/currency-type-object.md",
+   "id": "kt:currency-type-object",
+   "title": "CurrencyType Object",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "793b7dc986b70280493691f3d633a858ce5d805f"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

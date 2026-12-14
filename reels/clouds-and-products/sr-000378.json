@@ -1,0 +1,167 @@
+{
+ "id": "sr-000378",
+ "title": "Automotive Cloud has no Driver object",
+ "style": "fact",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny asks Bolt for the Driver object. Just a quick one.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "car",
+     "x": 50,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt searches, then announces: there is no Driver object.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "DRIVER: NONE",
+   "sfx": "error"
+  },
+  {
+   "say": "No Dealer object either. Dealers are Accounts with service territories.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 40
+    }
+   ],
+   "sign": "DEALER = ACCOUNT",
+   "sfx": "zap"
+  },
+  {
+   "say": "Drivers are participants attached to the vehicle.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "car",
+     "x": 62,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Penny grins. The car is the star. Bolt beeps yes.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "bolt",
+     "x": 75,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "car",
+     "x": 52,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Automotive Cloud has no standalone Driver or Dealer object.",
+   "source": "articles/clouds-and-products/automotive-cloud.md",
+   "evidence": "There is no standalone Driver or Dealer object"
+  },
+  {
+   "claim": "Dealers are modeled with Accounts and service territories.",
+   "source": "articles/clouds-and-products/automotive-cloud.md",
+   "evidence": "dealers are modeled with Accounts and service territories"
+  },
+  {
+   "claim": "Drivers are modeled as participants on the vehicle.",
+   "source": "articles/clouds-and-products/automotive-cloud.md",
+   "evidence": "drivers as participants on the vehicle"
+  },
+  {
+   "claim": "Automotive Cloud fits when the vehicle itself is the center of the data model.",
+   "source": "articles/clouds-and-products/automotive-cloud.md",
+   "evidence": "the vehicle itself, not just the customer, is the center of the data model"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/automotive-cloud.md",
+   "id": "kt:automotive-cloud",
+   "title": "Automotive Cloud",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "1571ef1b078d26af89d575dcd2050a1afc01d371"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

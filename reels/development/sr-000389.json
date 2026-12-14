@@ -1,0 +1,155 @@
+{
+ "id": "sr-000389",
+ "title": "Bolt counts to two hundred forever",
+ "style": "humor",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Bolt runs a batch job and counts records. Two hundred! Next chunk.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 65,
+     "y": 50,
+     "anim": "bob"
+    },
+    {
+     "id": "cookie",
+     "x": 78,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CHUNK: 200",
+   "sfx": "coin"
+  },
+  {
+   "say": "Bolt announces the total: two hundred. Again.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "nod",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 70,
+     "y": 50
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Batch classes are stateless by default. Member variables reset for every chunk.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie hands over Database dot Stateful. It keeps instance variables across chunks.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "flip": true,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 52,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "Database.Stateful",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt finally hits four hundred.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The default Batch Apex chunk size is 200.",
+   "source": "articles/development/batch-apex.md",
+   "evidence": "The default is 200."
+  },
+  {
+   "claim": "By default a batch class is stateless: member variables reset for every chunk.",
+   "source": "articles/development/batch-apex.md",
+   "evidence": "member variables reset for every chunk"
+  },
+  {
+   "claim": "Implementing Database.Stateful keeps instance variables across chunks.",
+   "source": "articles/development/batch-apex.md",
+   "evidence": "keeps instance variables across chunks"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/batch-apex.md",
+   "id": "kt:batch-apex",
+   "title": "Batch Apex",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "460a3c4378b5c86feacf3402c1d36695f94ef3ec"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

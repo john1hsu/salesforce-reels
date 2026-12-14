@@ -1,0 +1,125 @@
+{
+ "id": "sr-000385",
+ "title": "Anypoint Code Builder wants a big laptop",
+ "style": "fact",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex installs Anypoint Code Builder on his trusty, very old laptop.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70,
+     "y": 52
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The docs list minimums: eight cores and thirty-two gigabytes of RAM.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70,
+     "y": 52,
+     "anim": "shake"
+    }
+   ],
+   "sign": "8 CORES / 32GB",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Plus fifty gigabytes of free disk, with a hundred recommended, on an NVMe solid state drive.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 52,
+     "y": 40
+    }
+   ],
+   "sign": "50GB FREE DISK",
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex's laptop fan achieves liftoff.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "anim": "rise"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Anypoint Code Builder docs list minimums of 8 cores, 32 GB of RAM and 50 GB of free disk.",
+   "source": "articles/integration/anypoint-code-builder.md",
+   "evidence": "minimums of 8 cores, 32 GB of RAM and 50 GB of free disk"
+  },
+  {
+   "claim": "100 GB of free disk is recommended, on an NVMe SSD.",
+   "source": "articles/integration/anypoint-code-builder.md",
+   "evidence": "free disk (100 GB recommended) on an NVMe SSD"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/anypoint-code-builder.md",
+   "id": "kt:anypoint-code-builder",
+   "title": "Anypoint Code Builder",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "b909c4facfb33ac940cb05532d8f0d0e93d92316"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

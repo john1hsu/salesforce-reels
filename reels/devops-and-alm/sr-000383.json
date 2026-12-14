@@ -1,0 +1,130 @@
+{
+ "id": "sr-000383",
+ "title": "Released package metadata is glitter",
+ "style": "humor",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex ships a first-generation managed package. Then he regrets one component.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "He removes it. In subscriber orgs it's usually deprecated, not deleted.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "shake"
+    }
+   ],
+   "sign": "DEPRECATED",
+   "sfx": "error"
+  },
+  {
+   "say": "A real removal needs Salesforce's approval through a Partner Community case.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 40
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada sips her coffee. Released metadata is like glitter. It stays.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 65,
+     "y": 55
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Metadata added to a 1GP package generally stays in it.",
+   "source": "articles/devops-and-alm/first-generation-managed-packages.md",
+   "evidence": "Metadata added to a 1GP package generally stays in it."
+  },
+  {
+   "claim": "Removing a component from a released 1GP package usually deprecates it rather than deleting it in subscriber orgs.",
+   "source": "articles/devops-and-alm/first-generation-managed-packages.md",
+   "evidence": "usually deprecates it rather than deleting it in subscriber orgs"
+  },
+  {
+   "claim": "Removing components from a released 1GP package needs Salesforce approval through a Partner Community case.",
+   "source": "articles/devops-and-alm/first-generation-managed-packages.md",
+   "evidence": "Removals need Salesforce approval through a Partner Community case."
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/first-generation-managed-packages.md",
+   "id": "kt:first-generation-managed-packages",
+   "title": "First-Generation Managed Packages",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "1098dcae37dfa404ac1fad8ba932490f1f120e75"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

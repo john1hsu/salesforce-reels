@@ -119,11 +119,12 @@
    "title": "Email Alerts",
    "domain": "automation",
    "release": "Winter '27",
-   "blob": "a5a8633bb7a8db3b046d4fea7146efb138f370ae"
+   "blob": "3df51263b67c2f06b1745d15ee853ecfa3f767a2"
   }
  ],
- "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
  "verified_release": "Winter '27",
  "created": "2026-12-05",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-14"
 }

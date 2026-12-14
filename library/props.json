@@ -772,6 +772,29 @@
     "kyyyyyyyykwwwk",
     "kkkkkkkkkkkkkk"
    ]
+  },
+  {
+   "id": "car",
+   "description": "Small red hatchback car, side view",
+   "palette": {
+    "k": "#1a1c2c",
+    "r": "#e23b3b",
+    "c": "#7ec8f2",
+    "y": "#f4c95d",
+    "g": "#9aa0a6"
+   },
+   "rows": [
+    "....kkkkkkkk....",
+    "...kcccckccck...",
+    "..kccccckcccck..",
+    ".kkkkkkkkkkkkkk.",
+    "krrrrrrrrrrrrrrk",
+    "kyrrrrrrrrrrrrrk",
+    "krkkkkrrrrkkkkrk",
+    "kkkggkkkkkkggkkk",
+    "..kggk....kggk..",
+    "...kk......kk..."
+   ]
   }
  ]
 }

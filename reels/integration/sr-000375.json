@@ -1,0 +1,136 @@
+{
+ "id": "sr-000375",
+ "title": "The control tower doesn't fly the planes",
+ "style": "humor",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Bolt joins the control tower. Bolt announces it will now fly every plane personally.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 72,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie explains: API Manager is the tower. It doesn't carry the traffic itself.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "It configures the gateways, and they enforce its policies before requests reach the backend.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 55,
+     "anim": "pulse"
+    },
+    {
+     "id": "server",
+     "x": 82
+    }
+   ],
+   "sign": "POLICY @ GATEWAY",
+   "fx": "sparkle",
+   "sfx": "zap"
+  },
+  {
+   "say": "Bolt lowers the plane. Bolt will now point.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 78,
+     "y": 25,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Anypoint API Manager does not run traffic itself.",
+   "source": "articles/integration/anypoint-api-manager.md",
+   "evidence": "It does not run traffic itself"
+  },
+  {
+   "claim": "API Manager configures the gateways that run the traffic.",
+   "source": "articles/integration/anypoint-api-manager.md",
+   "evidence": "Instead it configures the gateways that do"
+  },
+  {
+   "claim": "Policies are enforced at the gateway before traffic reaches the backend.",
+   "source": "articles/integration/anypoint-api-manager.md",
+   "evidence": "Policies are enforced at the gateway before traffic reaches the backend"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/anypoint-api-manager.md",
+   "id": "kt:anypoint-api-manager",
+   "title": "Anypoint API Manager",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "b9f773018830339397bb369536ca3937cac50528"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}

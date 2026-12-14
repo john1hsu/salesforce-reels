@@ -1,0 +1,117 @@
+{
+ "id": "sr-000388",
+ "title": "Only Email can be an External ID",
+ "style": "fact",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex plans an upsert keyed on a Phone field. Archie says: it depends. Then: actually, it doesn't.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 45
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Of the three contact field types, only Email can be an External ID.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 68,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "EXT ID: EMAIL",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "So Phone and URL can't drive an upsert. Dex dials Ada for comfort.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 50,
+     "y": 45,
+     "anim": "shake"
+    },
+    {
+     "id": "coffee",
+     "x": 85,
+     "y": 55
+    }
+   ],
+   "sign": "PHONE/URL: NO",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Of Email, Phone and URL fields, only Email can be an External ID.",
+   "source": "articles/data-model/email-phone-and-url-fields.md",
+   "evidence": "Only Email can be an External ID."
+  },
+  {
+   "claim": "Phone and URL fields cannot drive an upsert.",
+   "source": "articles/data-model/email-phone-and-url-fields.md",
+   "evidence": "so Phone and URL cannot drive an upsert"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/email-phone-and-url-fields.md",
+   "id": "kt:email-phone-and-url-fields",
+   "title": "Email, Phone, and URL Fields",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "f1dc70b2d56bb41101c2a788030125e90ca27524"
+  }
+ ],
+ "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "verified_release": "Winter '27",
+ "created": "2026-12-14",
+ "status": "active"
+}
