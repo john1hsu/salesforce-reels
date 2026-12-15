@@ -1,0 +1,165 @@
+{
+ "id": "sr-000396",
+ "title": "The forceignore bouncer and the twin files",
+ "style": "humor",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Forceignore is the bouncer. Dex bans his Hello World class from deploying.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 24,
+     "anim": "talk"
+    },
+    {
+     "id": "gus",
+     "x": 62
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 86,
+     "scale": 4
+    }
+   ],
+   "sign": ".FORCEIGNORE",
+   "sfx": "blip"
+  },
+  {
+   "say": "The class is stopped. Its twin, the metadata file, strolls right in.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 10,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "scale": 3
+    },
+    {
+     "id": "scroll",
+     "x": 72,
+     "y": 66,
+     "scale": 3,
+     "anim": "bob"
+    },
+    {
+     "id": "door",
+     "x": 88,
+     "scale": 4
+    }
+   ],
+   "sign": "-META.XML",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "An Apex class is stored as two files.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 50,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 20,
+     "y": 55,
+     "scale": 3
+    },
+    {
+     "id": "scroll",
+     "x": 80,
+     "y": 55,
+     "scale": 3,
+     "flip": true
+    }
+   ],
+   "sign": "1 CLASS = 2 FILES",
+   "sfx": "coin"
+  },
+  {
+   "say": "List both, or end the path with an asterisk.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "emote": "idea",
+     "anim": "jump"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "flip": true
+    }
+   ],
+   "sign": "HelloWorld.cls*",
+   "fx": "flash",
+   "sfx": "powerup"
+  },
+  {
+   "say": "The twins take a taxi home.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 20,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "car",
+     "x": 60,
+     "scale": 4,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Apex classes are stored as two files: the content file and its -meta.xml file.",
+   "source": "articles/devops-and-alm/forceignore-file.md",
+   "evidence": "such as Apex classes and email templates, are stored as two files"
+  },
+  {
+   "claim": "To exclude a component, list both files or end the content file's path with an asterisk so it also matches the -meta.xml file.",
+   "source": "articles/devops-and-alm/forceignore-file.md",
+   "evidence": "list both files or end the content file's path with an asterisk"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/forceignore-file.md",
+   "id": "kt:forceignore-file",
+   "title": ".forceignore File",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "0fdc023c83ef40cf6fffb66c4e07e2c2f37f0d33"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

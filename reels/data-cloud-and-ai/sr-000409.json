@@ -1,0 +1,164 @@
+{
+ "id": "sr-000409",
+ "title": "Penny's best customer is everybody",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "supermarket",
+ "cast": [
+  "penny",
+  "ada",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Meet Penny's best customer. Four hundred names, one email address.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "cart",
+     "x": 66,
+     "scale": 4
+    },
+    {
+     "id": "trophy",
+     "x": 66,
+     "y": 44,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BEST CUSTOMER",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "She's everywhere! says Penny. She's everyone, says Ada.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "jump"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Hundreds of source records sharing one email? That's a data quality problem.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 68,
+     "y": 40,
+     "scale": 4
+    },
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 52,
+     "scale": 3,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 78,
+     "y": 54,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "400 IN 1",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada inspects her in Profile Explorer, then removes the repeated value and re-ingests.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 66,
+     "y": 56,
+     "scale": 5,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PROFILE EXPLORER",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Penny returns the giant birthday cake.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "cart",
+     "x": 68,
+     "scale": 4
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Hundreds of source records sharing one email address point to a data quality problem.",
+   "source": "articles/data-cloud-and-ai/data-360-profile-explorer.md",
+   "evidence": "hundreds of source records sharing one email address) points to a data quality problem"
+  },
+  {
+   "claim": "You look up the suspicious profile in Profile Explorer.",
+   "source": "articles/data-cloud-and-ai/data-360-profile-explorer.md",
+   "evidence": "look that profile up in Profile Explorer"
+  },
+  {
+   "claim": "A suggested fix is to remove repeated source values and re-ingest.",
+   "source": "articles/data-cloud-and-ai/data-360-profile-explorer.md",
+   "evidence": "Suggested fixes are to remove repeated source values and re-ingest"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-profile-explorer.md",
+   "id": "kt:data-360-profile-explorer",
+   "title": "Profile Explorer (Data 360)",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "b2f1481d9ff021085c0ad2949b6a846403813b2b"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

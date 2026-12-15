@@ -1,0 +1,156 @@
+{
+ "id": "sr-000400",
+ "title": "Do not tidy the mystery automations",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex finds mystery automations in Marketing Cloud Engagement. Nobody remembers building them.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 62,
+     "y": 50,
+     "scale": 3,
+     "anim": "spin"
+    },
+    {
+     "id": "gear",
+     "x": 82,
+     "y": 58,
+     "scale": 2,
+     "anim": "spin"
+    }
+   ],
+   "sign": "WHO MADE THESE?",
+   "sfx": "blip"
+  },
+  {
+   "say": "He reaches in to tidy up. Ada's mug blocks his hand.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump"
+    },
+    {
+     "id": "ada",
+     "x": 62,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 86,
+     "y": 52,
+     "scale": 3,
+     "anim": "spin"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "boing"
+  },
+  {
+   "say": "The Data 360 connector built those. They move its data.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 24
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 60,
+     "y": 34,
+     "scale": 4,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "CONNECTOR AT WORK",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The integration depends on them, so don't edit them.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 72,
+     "scale": 4
+    }
+   ],
+   "sign": "HANDS OFF",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex lowers the wrench. His eye twitches.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 80,
+     "y": 54,
+     "scale": 3,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The connector creates automations and activities in MCE Automation Studio to move the data.",
+   "source": "articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md",
+   "evidence": "The connector creates automations and activities in MCE Automation Studio to move the data"
+  },
+  {
+   "claim": "Don't edit or change those automations, because the integration depends on them.",
+   "source": "articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md",
+   "evidence": "Don't edit or change them, because the integration depends on them"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-marketing-cloud-engagement-connector.md",
+   "id": "kt:data-360-marketing-cloud-engagement-connector",
+   "title": "Data 360 Marketing Cloud Engagement Connector",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "5bff17844c51d1ea13d2290a6936270fde30a866"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

@@ -1,0 +1,180 @@
+{
+ "id": "sr-000398",
+ "title": "Case merge is a blender with no undo",
+ "style": "humor",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny has three duplicate cases. Ada fetches the blender. Three is the most it holds.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 20,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 80,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "blender",
+     "x": 50,
+     "scale": 4
+    },
+    {
+     "id": "envelope",
+     "x": 42,
+     "y": 40,
+     "scale": 2,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 32,
+     "scale": 2,
+     "anim": "bob"
+    },
+    {
+     "id": "envelope",
+     "x": 58,
+     "y": 40,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MERGE MAX: 3",
+   "sfx": "blip"
+  },
+  {
+   "say": "Whirr. One smooth case.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "blender",
+     "x": 42,
+     "scale": 5,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "zap"
+  },
+  {
+   "say": "Penny: lovely. Now un-blend it?",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28
+    },
+    {
+     "id": "ada",
+     "x": 78,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "blender",
+     "x": 52,
+     "scale": 4
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "No chance. A case merge can't be undone.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 82,
+     "scale": 3
+    }
+   ],
+   "sign": "NO UNDO",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "And keep attachments out of the blender. Merging may delete them. Ada labels it: smoothie, final.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 26
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "blender",
+     "x": 52,
+     "scale": 4
+    }
+   ],
+   "sign": "FINAL",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Users can merge up to three cases into one.",
+   "source": "articles/data-model/case-object.md",
+   "evidence": "Users can merge up to three cases into one"
+  },
+  {
+   "claim": "A case merge can't be undone.",
+   "source": "articles/data-model/case-object.md",
+   "evidence": "A case merge can't be undone"
+  },
+  {
+   "claim": "Merging cases that have attachments isn't supported and may delete the attachments.",
+   "source": "articles/data-model/case-object.md",
+   "evidence": "Merging cases that have attachments isn't supported and may delete those attachments"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/case-object.md",
+   "id": "kt:case-object",
+   "title": "Case Object",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "e2c7697ccff79adb7a98b1db9c624ef16559ccb0"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

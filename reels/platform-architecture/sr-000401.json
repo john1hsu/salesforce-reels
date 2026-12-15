@@ -1,0 +1,150 @@
+{
+ "id": "sr-000401",
+ "title": "Bolt keeps knocking on the old address",
+ "style": "fact",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "An instance refresh gives Penny's org a new address.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 74,
+     "scale": 4
+    }
+   ],
+   "sign": "NEW IP ADDRESS",
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Bolt keeps knocking on the old door. His network cached the old address.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 52,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 82,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "sign": "KNOCK KNOCK",
+   "sfx": "boing"
+  },
+  {
+   "say": "With a twenty-four-hour time to live, that can last a day.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 72,
+     "y": 56,
+     "scale": 5,
+     "anim": "spin"
+    }
+   ],
+   "sign": "TTL: 24 HOURS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Lower it at least forty-eight hours before the move.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 72,
+     "y": 56,
+     "scale": 4
+    }
+   ],
+   "sign": "48 HOURS BEFORE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt apologises to the door.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 46,
+     "anim": "sulk",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 80,
+     "scale": 4
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An org's IP address changes in an instance refresh or site switch.",
+   "source": "articles/platform-architecture/domain-name-system.md",
+   "evidence": "An org's IP address changes in an instance refresh or site switch"
+  },
+  {
+   "claim": "With a 24-hour TTL, a customer network may keep using the old address for up to 24 hours.",
+   "source": "articles/platform-architecture/domain-name-system.md",
+   "evidence": "a customer network may keep using the old address for up to 24 hours"
+  },
+  {
+   "claim": "Lower the TTL at least 48 hours before the maintenance window.",
+   "source": "articles/platform-architecture/domain-name-system.md",
+   "evidence": "Lower the TTL at least 48 hours before the maintenance window"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/domain-name-system.md",
+   "id": "kt:domain-name-system",
+   "title": "Domain Name System",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "a7eb370021480733ad714f5daea72b76b3b5eda9"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

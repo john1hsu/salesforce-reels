@@ -1,0 +1,169 @@
+{
+ "id": "sr-000394",
+ "title": "Bolt and the aisle with zero tasks",
+ "style": "story",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "supermarket",
+ "cast": [
+  "penny",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny sends Bolt to inspect the cereal aisle.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 76,
+     "anim": "enter-right",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "cart",
+     "x": 50,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt announces: I have arrived. I have zero tasks.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "cart",
+     "x": 76,
+     "scale": 3
+    }
+   ],
+   "sign": "TASKS: 0",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada checks. The action plan template is still a draft, and drafts can't create tasks.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 76,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 48,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TEMPLATE: DRAFT",
+   "sfx": "error"
+  },
+  {
+   "say": "Published and applied, each item becomes an assessment task.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 25,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 75,
+     "flip": true,
+     "anim": "cheer",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 48,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "PUBLISHED",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt counts the cornflakes. Individually.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 45,
+     "anim": "nod"
+    },
+    {
+     "id": "ada",
+     "x": 82,
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 22,
+     "y": 60,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FLAKE 4,812",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Draft action plan templates can't generate tasks; they must be published first.",
+   "source": "articles/clouds-and-products/consumer-goods-cloud.md",
+   "evidence": "Draft action plan templates can't generate tasks; publish them first"
+  },
+  {
+   "claim": "Each action plan item applied to a visit becomes an assessment task.",
+   "source": "articles/clouds-and-products/consumer-goods-cloud.md",
+   "evidence": "Each action plan item becomes an"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/consumer-goods-cloud.md",
+   "id": "kt:consumer-goods-cloud",
+   "title": "Consumer Goods Cloud",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "0f653511cc30d806ee6dff7ce9459010352b63c0"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

@@ -1,0 +1,161 @@
+{
+ "id": "sr-000404",
+ "title": "Three ways to handle a dragon",
+ "style": "humor",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "archie",
+  "dex",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Archie finds a risk in the dungeon. It breathes fire.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 22,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "dragon",
+     "x": 72,
+     "scale": 4
+    },
+    {
+     "id": "flame",
+     "x": 45,
+     "y": 62,
+     "scale": 2,
+     "anim": "shake"
+    }
+   ],
+   "sign": "RISK FOUND",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Option one: mitigate it. Dex adds controls. And a bigger door.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 20,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 48,
+     "scale": 4,
+     "anim": "drop"
+    },
+    {
+     "id": "dragon",
+     "x": 82,
+     "scale": 3
+    }
+   ],
+   "sign": "1: MITIGATE",
+   "sfx": "boing"
+  },
+  {
+   "say": "Option two: transfer it. Let insurance worry about the dragon.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 50,
+     "scale": 3,
+     "anim": "bob"
+    },
+    {
+     "id": "dragon",
+     "x": 80,
+     "scale": 3
+    }
+   ],
+   "sign": "2: TRANSFER",
+   "sfx": "coin"
+  },
+  {
+   "say": "Option three: accept it, if it fits your tolerance.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 22,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "dragon",
+     "x": 66,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "sign": "3: ACCEPT",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Penny has already named him Gerald.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "jump",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "dragon",
+     "x": 70,
+     "scale": 5
+    }
+   ],
+   "sign": "GERALD",
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Each risk is mitigated with controls, accepted when within tolerance, or transferred.",
+   "source": "articles/public-sector-and-compliance/governance-risk-and-compliance.md",
+   "evidence": "mitigated with controls, accepted when it falls within tolerance"
+  },
+  {
+   "claim": "Risk can be transferred, for example through cyber insurance or outsourcing.",
+   "source": "articles/public-sector-and-compliance/governance-risk-and-compliance.md",
+   "evidence": "transferred, for example through cyber insurance or outsourcing"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/governance-risk-and-compliance.md",
+   "id": "kt:governance-risk-and-compliance",
+   "title": "Governance, Risk and Compliance",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "27945bad22681889ba1b640d505afb296babb7ea"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

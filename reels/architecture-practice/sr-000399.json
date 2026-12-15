@@ -1,0 +1,133 @@
+{
+ "id": "sr-000399",
+ "title": "Two minutes beats forty slides",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex announces a new feature. He is on slide forty.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68,
+     "scale": 5
+    }
+   ],
+   "sign": "SLIDE 40",
+   "sfx": "blip"
+  },
+  {
+   "say": "The audience left at slide nine.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 22,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 66,
+     "scale": 3
+    },
+    {
+     "id": "cactus",
+     "x": 86,
+     "scale": 3
+    }
+   ],
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Trailhead's advice for release news: lead with what the user gains, in two minutes or less.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 74,
+     "y": 56,
+     "scale": 5,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "2 MINUTES MAX",
+   "sfx": "coin"
+  },
+  {
+   "say": "Ada takes the stage. This saves you five clicks. Thank you, goodnight.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 82,
+     "scale": 3
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Dex whispers: slide forty-one.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "emote": "..."
+    }
+   ],
+   "sign": "SLIDE 41",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead's release guidance is to lead with what the user gains and explain a feature in two minutes or less.",
+   "source": "articles/architecture-practice/communication-plan.md",
+   "evidence": "lead with what the user gains, and explain a feature in two minutes or less"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/communication-plan.md",
+   "id": "kt:communication-plan",
+   "title": "Communication Plan",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "1c4f40195529eb6a7381edaebf2a3aed738fdf4a"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

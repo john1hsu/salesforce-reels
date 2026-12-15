@@ -795,6 +795,128 @@
     "..kggk....kggk..",
     "...kk......kk..."
    ]
+  },
+  {
+   "id": "cart",
+   "description": "Supermarket shopping cart, side view",
+   "palette": {
+    "k": "#1a1c2c",
+    "g": "#9aa7b8",
+    "r": "#e23b3b",
+    "y": "#f6c945",
+    "n": "#3e9e5f"
+   },
+   "rows": [
+    "rr............",
+    ".k..yy..nn....",
+    ".k..yy.nnnn...",
+    ".kkkkkkkkkkkkk",
+    ".kgkgkgkgkgkgk",
+    "..kgkgkgkgkgk.",
+    "..kkkkkkkkkkk.",
+    "...k..........",
+    "...kkkkkkkkk..",
+    "...kk.....kk..",
+    "...kk.....kk.."
+   ]
+  },
+  {
+   "id": "dragon",
+   "description": "Small, rather friendly green dragon",
+   "palette": {
+    "k": "#1a1c2c",
+    "g": "#3e9e5f",
+    "l": "#a8d86e",
+    "o": "#f28c28",
+    "w": "#ffffff"
+   },
+   "rows": [
+    "...k.k..........",
+    "..kgkgk.....kk..",
+    ".kggggggk..kook.",
+    ".kgwkggggk.kok..",
+    "kgggggggggkook..",
+    "kggggkkggkoook..",
+    ".kkkk.kgggkook..",
+    ".....kgllgggk...",
+    "....kglllgggk..k",
+    "....kgllggggkkgk",
+    "....kglllgggggk.",
+    ".....kgllggggk..",
+    ".....kggkkggk...",
+    "....kkgk.kkgk..."
+   ]
+  },
+  {
+   "id": "blender",
+   "description": "Kitchen blender full of something green",
+   "palette": {
+    "k": "#1a1c2c",
+    "c": "#bfe6f5",
+    "n": "#5fbf6b",
+    "r": "#e23b3b",
+    "w": "#f4f4f4"
+   },
+   "rows": [
+    "...kkkk....",
+    ".kkkkkkkk..",
+    ".kcccccck..",
+    ".kcccccckkk",
+    ".kcnnccck.k",
+    ".knnnnnnk.k",
+    "..knnnnk.kk",
+    "..knnnnkkk.",
+    "..kkkkkk...",
+    ".kwwwwwwk..",
+    ".kwwrrwwk..",
+    "kwwwwwwwwk.",
+    "kkkkkkkkkk."
+   ]
+  },
+  {
+   "id": "mask",
+   "description": "Gold masquerade mask with a feather",
+   "palette": {
+    "k": "#1a1c2c",
+    "y": "#f6c945",
+    "p": "#d6457a"
+   },
+   "rows": [
+    "..........pp..",
+    ".........ppp..",
+    ".kkk...kkppk..",
+    "kyyykkkyypyyk.",
+    "kyyyyyyyyyyyk.",
+    "kykkkyyykkkyk.",
+    "kykkkyyykkkyk.",
+    ".kyyyykyyyyk..",
+    "..kkkk.kkkk..."
+   ]
+  },
+  {
+   "id": "printer",
+   "description": "Office printer with a page coming out",
+   "palette": {
+    "k": "#1a1c2c",
+    "g": "#9aa7b8",
+    "d": "#5a6475",
+    "w": "#f4f4f4",
+    "n": "#5fd38a"
+   },
+   "rows": [
+    "...kkkkkkkk...",
+    "...kwwwwwwk...",
+    "...kwwwwwwk...",
+    ".kkkkkkkkkkkk.",
+    "kggggggggggggk",
+    "kgggggggggngnk",
+    "kggggggggggggk",
+    "kgkkkkkkkkkkgk",
+    "kdkwwwwwwwwkdk",
+    ".kkwkkkkkkwkk.",
+    "...kwwwwwwk...",
+    "...kkkkkkkk..."
+   ]
   }
  ]
 }

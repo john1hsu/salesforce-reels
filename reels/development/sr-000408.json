@@ -1,0 +1,151 @@
+{
+ "id": "sr-000408",
+ "title": "Slack gives your app three seconds",
+ "style": "story",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny presses Approve in Slack. Dex's app has three seconds to answer.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 80,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 52,
+     "y": 56,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "00:03",
+   "sfx": "blip"
+  },
+  {
+   "say": "It begins a long, thoughtful calculation.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "scale": 5
+    },
+    {
+     "id": "gear",
+     "x": 68,
+     "y": 40,
+     "scale": 3,
+     "anim": "spin"
+    }
+   ],
+   "sign": "00:01",
+   "sfx": "blip"
+  },
+  {
+   "say": "Three seconds pass with no H-T-T-P two hundred. Penny sees an error.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 34,
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 72,
+     "scale": 4
+    }
+   ],
+   "sign": "TOO SLOW",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's fix: acknowledge first, then do the slow work.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68,
+     "scale": 5
+    }
+   ],
+   "sign": "200 OK, THEN WORK",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Now Dex says got it instantly. He hasn't got it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "sign": "GOT IT!",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The app must return HTTP 200 within 3 seconds of receiving a payload, or the user sees an error.",
+   "source": "articles/development/block-kit.md",
+   "evidence": "must return HTTP 200 within 3 seconds of receiving a payload"
+  },
+  {
+   "claim": "Do slow work after acknowledging.",
+   "source": "articles/development/block-kit.md",
+   "evidence": "so do slow work after acknowledging"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/block-kit.md",
+   "id": "kt:block-kit",
+   "title": "Block Kit",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "774c598a7d2e044a5b0b8d0e283b720b96536ca3"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

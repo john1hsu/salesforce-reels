@@ -1,0 +1,155 @@
+{
+ "id": "sr-000407",
+ "title": "Compliment the printer, then publish",
+ "style": "myth",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "bolt",
+  "ada"
+ ],
+ "myth": "Someone has to approve a Knowledge article before it goes live.",
+ "beats": [
+  {
+   "say": "Penny says: write how to fix the printer. Be nice about it.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26
+    },
+    {
+     "id": "bolt",
+     "x": 78,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "printer",
+     "x": 52,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt writes: compliment the printer. Publish. Surely someone approves it first?",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 56,
+     "scale": 5
+    }
+   ],
+   "sign": "MYTH: IT'S CHECKED",
+   "sfx": "coin"
+  },
+  {
+   "say": "Nope. Out of the box, publishing has no approval step. It's live.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 74,
+     "y": 56,
+     "scale": 4,
+     "anim": "rise"
+    }
+   ],
+   "sign": "FACT: NO APPROVAL",
+   "fx": "flash",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada adds an approval process for that record type.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 82,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 58,
+     "y": 54,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "The printer feels wonderful.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 28,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "printer",
+     "x": 66,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Out of the box, publishing a Knowledge article has no approval step.",
+   "source": "articles/clouds-and-products/knowledge-base.md",
+   "evidence": "Out of the box, publishing has no approval step"
+  },
+  {
+   "claim": "Admins can add an approval process per record type.",
+   "source": "articles/clouds-and-products/knowledge-base.md",
+   "evidence": "Admins can add an approval process per record type"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/knowledge-base.md",
+   "id": "kt:knowledge-base",
+   "title": "Salesforce Knowledge",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "ddbf2100198f23b36c710c436fa0051355d1923a"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

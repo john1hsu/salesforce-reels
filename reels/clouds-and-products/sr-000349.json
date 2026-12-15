@@ -138,11 +138,12 @@
    "title": "Health Cloud",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "db0193872498c12fbe2d61be9c58df4dd5be728e"
+   "blob": "45f5444e09f2bba5cca4b8ac2ce2cfe7cc09126a"
   }
  ],
- "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
  "verified_release": "Winter '27",
  "created": "2026-12-12",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-15"
 }

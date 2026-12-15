@@ -1,0 +1,174 @@
+{
+ "id": "sr-000402",
+ "title": "The masquerade ball that forgot Apex",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "bolt"
+ ],
+ "myth": "Enhanced Personal Information Management also hides user fields that Apex returns.",
+ "beats": [
+  {
+   "say": "Masquerade ball. Enhanced Personal Information Management masks user details from guests. Apex included, right?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "x": 51,
+     "y": 50,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: APEX TOO",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex's Apex controller cheerfully reads out everyone's phone number.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 57,
+     "y": 52,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "That setting isn't enforced in Apex. Not even in user mode.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 32,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "x": 72,
+     "y": 60,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "FACT: NOT IN APEX",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Your code must blank those fields itself.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 52,
+     "scale": 3
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex quietly hands out more masks.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "run"
+    },
+    {
+     "id": "bolt",
+     "x": 80,
+     "flip": true,
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "x": 60,
+     "y": 62,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Enhanced Personal Information Management isn't enforced in Apex, even with WITH USER_MODE.",
+   "source": "articles/security-and-sharing/enhanced-personal-information-management.md",
+   "evidence": "The setting isn't enforced in Apex, even with"
+  },
+  {
+   "claim": "Code that returns user records to a site must clear the protected fields itself.",
+   "source": "articles/security-and-sharing/enhanced-personal-information-management.md",
+   "evidence": "Code that returns user records to a site must clear the fields itself"
+  },
+  {
+   "claim": "EPIM hides personal information fields on user records from external users.",
+   "source": "articles/security-and-sharing/enhanced-personal-information-management.md",
+   "evidence": "hides personal information fields on user records from external users"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/enhanced-personal-information-management.md",
+   "id": "kt:enhanced-personal-information-management",
+   "title": "Enhanced Personal Information Management",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "de3be528fc45f277e549e32738372c6f07bdc3ec"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

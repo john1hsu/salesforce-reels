@@ -1,0 +1,155 @@
+{
+ "id": "sr-000412",
+ "title": "Two suitcases, one external ID",
+ "style": "fact",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "bolt",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Baggage claim. Bolt looks up one suitcase by its external ID. Two match.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 22,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 56,
+     "scale": 3
+    },
+    {
+     "id": "box",
+     "x": 82,
+     "scale": 3
+    }
+   ],
+   "sign": "MATCHES: 2",
+   "sfx": "blip"
+  },
+  {
+   "say": "No match, upsert creates a record. One match, it updates.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68,
+     "scale": 5
+    }
+   ],
+   "sign": "0 = NEW  1 = EDIT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Several matches? It throws an error instead of guessing.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 18,
+     "scale": 3,
+     "anim": "shake"
+    },
+    {
+     "id": "box",
+     "x": 82,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "sign": "2+ = ERROR",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "External ID doesn't mean unique. Ada sets both.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 32,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "y": 50,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "UNIQUE: ON",
+   "fx": "flash",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt gets his socks back. Bolt has no feet.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 34,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In an upsert, no match creates a new record, one match updates it, and several produce an error.",
+   "source": "articles/data-model/external-id-fields.md",
+   "evidence": "none creates a new record, one updates it, and several produce an error"
+  },
+  {
+   "claim": "External ID does not imply Unique.",
+   "source": "articles/data-model/external-id-fields.md",
+   "evidence": "External ID does not imply Unique"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/external-id-fields.md",
+   "id": "kt:external-id-fields",
+   "title": "External ID Fields",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "8737089105fd447834f5a78f5a4a740452072ba7"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

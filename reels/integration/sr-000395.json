@@ -1,0 +1,166 @@
+{
+ "id": "sr-000395",
+ "title": "Anypoint Studio drinks two Javas",
+ "style": "fact",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex opens Anypoint Studio and finds two Javas. Which one is his?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 20,
+     "y": 60,
+     "scale": 4
+    },
+    {
+     "id": "coffee",
+     "x": 82,
+     "y": 60,
+     "scale": 4
+    }
+   ],
+   "sign": "JAVA x 2",
+   "sfx": "blip"
+  },
+  {
+   "say": "Studio seven point twenty-nine runs itself on Java twenty-five.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 32,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 74,
+     "scale": 4
+    },
+    {
+     "id": "computer",
+     "x": 74,
+     "y": 54,
+     "scale": 3
+    }
+   ],
+   "sign": "STUDIO: JDK 25",
+   "sfx": "coin"
+  },
+  {
+   "say": "Your Mule project runs on Java seventeen. Two jobs, two JDKs.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 28,
+     "scale": 5
+    }
+   ],
+   "sign": "PROJECT: JDK 17",
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex drinks both, just to be safe. Dex can now hear colours.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "shake",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 18,
+     "y": 62,
+     "scale": 3,
+     "anim": "spin"
+    },
+    {
+     "id": "coffee",
+     "x": 82,
+     "y": 62,
+     "scale": 3,
+     "anim": "spin"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada slides him a decaf.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 26
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "scale": 2
+    }
+   ],
+   "sign": "DECAF",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Studio 7.29.2, JDK 25 runs Studio itself and JDK 17 runs Mule projects.",
+   "source": "articles/integration/anypoint-studio.md",
+   "evidence": "JDK 25 runs Studio itself; JDK 17 runs Mule projects"
+  },
+  {
+   "claim": "Studio's own JDK differs from the one that runs your project.",
+   "source": "articles/integration/anypoint-studio.md",
+   "evidence": "Studio's own JDK differs from the one that runs your project"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/anypoint-studio.md",
+   "id": "kt:anypoint-studio",
+   "title": "Anypoint Studio",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "903bc5e019e74b773e3e49382ce6544b0c77e5cc"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

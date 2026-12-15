@@ -1,0 +1,138 @@
+{
+ "id": "sr-000411",
+ "title": "The penthouse view of child account records",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "archie",
+  "dex",
+  "penny"
+ ],
+ "myth": "With an external account hierarchy, everyone in the parent account sees the child account's records.",
+ "beats": [
+  {
+   "say": "An external account hierarchy sends records owned by a subsidiary's site users up to headquarters.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 24,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 66,
+     "y": 58,
+     "scale": 4,
+     "anim": "rise"
+    }
+   ],
+   "sign": "GOING UP",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "So everyone at headquarters sees them, right?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 18
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 82,
+     "scale": 4
+    }
+   ],
+   "sign": "MYTH: ALL OF HQ",
+   "sfx": "blip"
+  },
+  {
+   "say": "Child data goes to the highest role at each level. The penthouse, not the lobby.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72,
+     "y": 34,
+     "scale": 3,
+     "anim": "bob"
+    },
+    {
+     "id": "door",
+     "x": 72,
+     "scale": 4
+    }
+   ],
+   "sign": "FACT: TOP ROLE",
+   "fx": "flash",
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny takes the elevator up. Dex waves from the lobby cactus.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 72,
+     "anim": "float",
+     "emote": "star"
+    },
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 14,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Child data goes to the highest role at each level, not to every user in the parent account.",
+   "source": "articles/security-and-sharing/external-account-hierarchies.md",
+   "evidence": "child data goes to the highest role at each level, not to every user"
+  },
+  {
+   "claim": "Records owned by external users in child accounts become visible in parent accounts.",
+   "source": "articles/security-and-sharing/external-account-hierarchies.md",
+   "evidence": "become visible to external users in parent accounts without sharing rules"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/external-account-hierarchies.md",
+   "id": "kt:external-account-hierarchies",
+   "title": "External Account Hierarchies",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "115aed604fc11e3cf3af01fd64b0ac913492152a"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

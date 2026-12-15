@@ -1,0 +1,150 @@
+{
+ "id": "sr-000410",
+ "title": "Dex shouts at a mountain synchronously",
+ "style": "humor",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Synchronous integration: Dex shouts a question across the valley, then waits. Frozen.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 74,
+     "y": 38,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "SYNC",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Nothing else happens until the answer returns. That's blocking.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 72,
+     "y": 56,
+     "scale": 4
+    }
+   ],
+   "sign": "BLOCKING",
+   "sfx": "blip"
+  },
+  {
+   "say": "Asynchronous: Ada posts a letter and gets on with her day.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 46,
+     "scale": 4,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "ASYNC",
+   "sfx": "coin"
+  },
+  {
+   "say": "Her message can wait in a queue. She doesn't.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 76,
+     "anim": "exit-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 18,
+     "y": 64,
+     "scale": 2
+    },
+    {
+     "id": "envelope",
+     "x": 34,
+     "y": 64,
+     "scale": 2
+    },
+    {
+     "id": "envelope",
+     "x": 50,
+     "y": 64,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "NON-BLOCKING",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Winter arrives. Dex is still listening.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "shake",
+     "emote": "zzz"
+    }
+   ],
+   "fx": "snow",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Synchronous integration is blocking request/response.",
+   "source": "articles/integration/data-integration.md",
+   "evidence": "Timing is either synchronous (blocking request/response"
+  },
+  {
+   "claim": "Asynchronous integration is non-blocking, queue- or message-based, and one-way.",
+   "source": "articles/integration/data-integration.md",
+   "evidence": "asynchronous (non-blocking, queue- or message-based, one-way)"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/data-integration.md",
+   "id": "kt:data-integration",
+   "title": "Data Integration",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "85e31b36f0dc7f3c61577033866345fc6473e63e"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

@@ -1,0 +1,162 @@
+{
+ "id": "sr-000397",
+ "title": "The catch block that slept through the whistle",
+ "style": "myth",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "myth": "A try-catch inside a batch job can record every failure.",
+ "beats": [
+  {
+   "say": "Dex wraps his batch job in a try catch. Nothing escapes!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sign": "MYTH: CATCHES ALL",
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus whistles. Governor limit. The exception sails past the catch.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 76,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 24,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 50,
+     "y": 44,
+     "scale": 3,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "LIMIT HIT",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "But implement Raises Platform Events, and the platform reports even that failure.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "bolt",
+     "x": 58,
+     "y": 48,
+     "scale": 3,
+     "anim": "pulse"
+    },
+    {
+     "id": "envelope",
+     "x": 80,
+     "y": 56,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FACT: USE EVENT",
+   "fx": "flash",
+   "sfx": "powerup"
+  },
+  {
+   "say": "The event names the job, the phase and the failed records.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 68,
+     "scale": 5
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex frames his first one.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 36,
+     "anim": "jump",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 72,
+     "y": 50,
+     "scale": 4
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A try/catch inside execute cannot record a governor limit breach, but a subscriber to BatchApexErrorEvent can.",
+   "source": "articles/development/batch-apex-error-event.md",
+   "evidence": "inside execute cannot record a limit breach, but a subscriber to this event can"
+  },
+  {
+   "claim": "A batch class opts in by implementing Database.RaisesPlatformEvents.",
+   "source": "articles/development/batch-apex-error-event.md",
+   "evidence": "A batch class opts in by adding the marker interface Database.RaisesPlatformEvents"
+  },
+  {
+   "claim": "The event carries the job ID, phase and failed record scope.",
+   "source": "articles/development/batch-apex-error-event.md",
+   "evidence": "carrying the job ID, phase, failed record scope and exception details"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/batch-apex-error-event.md",
+   "id": "kt:batch-apex-error-event",
+   "title": "BatchApexErrorEvent",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "519cd3bf4fdcc4b1cc35ce9689ac34f30393c0c4"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

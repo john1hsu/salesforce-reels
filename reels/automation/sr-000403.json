@@ -1,0 +1,158 @@
+{
+ "id": "sr-000403",
+ "title": "Penny's best quarter was a debug run",
+ "style": "story",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex debugs Penny's flow eleven times. Just testing!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 70,
+     "y": 62,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "sign": "DEBUG x 11",
+   "sfx": "jump"
+  },
+  {
+   "say": "Penny finds eleven new opportunities. Best quarter ever!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 36,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 74,
+     "y": 58,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sign": "PIPELINE: +11",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Debug runs hit real data. Without rollback mode, every run commits its changes.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 57,
+     "scale": 3
+    }
+   ],
+   "sign": "COMMITTED",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada switches on rollback mode. Test all you like, leave no footprints.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 74,
+     "y": 58,
+     "scale": 4,
+     "anim": "spin"
+    }
+   ],
+   "sign": "ROLLBACK: ON",
+   "fx": "flash",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Penny holds a small funeral for the quarter.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 32,
+     "anim": "sulk"
+    },
+    {
+     "id": "dex",
+     "x": 80,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 56,
+     "scale": 2
+    }
+   ],
+   "fx": "rain",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Rollback mode stops a debug run from changing data; without it, the run commits its changes.",
+   "source": "articles/automation/flow-debugging.md",
+   "evidence": "stops the debug run from changing data; without it, the run commits its changes"
+  },
+  {
+   "claim": "Debug runs work against the org's real data.",
+   "source": "articles/automation/flow-debugging.md",
+   "evidence": "Debug runs work against the org's real data"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-debugging.md",
+   "id": "kt:flow-debugging",
+   "title": "Flow Debugging",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "e712d4e4b71644a33a345776a90a62c6f8adf7b7"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

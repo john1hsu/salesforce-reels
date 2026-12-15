@@ -1,0 +1,165 @@
+{
+ "id": "sr-000406",
+ "title": "Dex sets a trap and catches his thumb",
+ "style": "humor",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex sets a bug trap: a breakpoint in his package, in a customer's sandbox.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 66,
+     "scale": 4
+    },
+    {
+     "id": "cookie",
+     "x": 66,
+     "y": 56,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BREAKPOINT SET",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny clicks the button. The bug strolls right past.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 20,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 84,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 54,
+     "scale": 3
+    },
+    {
+     "id": "bug",
+     "x": 40,
+     "y": 50,
+     "scale": 3,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "I-S-V Customer Debugger breakpoints only stop Apex run by the Login As user.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 74,
+     "scale": 4
+    }
+   ],
+   "sign": "LOGIN AS ONLY",
+   "sfx": "coin"
+  },
+  {
+   "say": "So Dex clicks it himself. Snap!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 66,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "zap"
+  },
+  {
+   "say": "Bug caught. Thumb, too.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 68,
+     "scale": 4
+    },
+    {
+     "id": "bug",
+     "x": 68,
+     "y": 52,
+     "scale": 3
+    }
+   ],
+   "sign": "BUG: 1  THUMB: 1",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "ISV Customer Debugger breakpoints fire only for Apex run by the Login As user.",
+   "source": "articles/devops-and-alm/isv-customer-debugger.md",
+   "evidence": "Breakpoints fire only for Apex run by the Login As user"
+  },
+  {
+   "claim": "Sessions can only be started from a customer's sandbox.",
+   "source": "articles/devops-and-alm/isv-customer-debugger.md",
+   "evidence": "sessions can only be started from a customer's sandbox, not production"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/isv-customer-debugger.md",
+   "id": "kt:isv-customer-debugger",
+   "title": "ISV Customer Debugger",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "f30ac0cc14a162f9ab6b6141deef3555f5cbed6a"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}

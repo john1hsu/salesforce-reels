@@ -1,0 +1,153 @@
+{
+ "id": "sr-000405",
+ "title": "Identity Connect rides into the sunset",
+ "style": "fact",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "archie",
+  "ada",
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Identity Connect rides into the sunset. It's being retired, no replacement.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 24,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 66,
+     "y": 56,
+     "scale": 4,
+     "anim": "fly-right"
+    },
+    {
+     "id": "cactus",
+     "x": 84,
+     "scale": 3
+    }
+   ],
+   "sign": "RETIRING",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "It copied Active Directory changes into Salesforce. New users in, leavers out.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 16,
+     "scale": 3
+    },
+    {
+     "id": "cloud",
+     "x": 82,
+     "y": 44,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "AD > SALESFORCE",
+   "sfx": "blip"
+  },
+  {
+   "say": "It stops when each customer's order ends. After that, users disabled in Active Directory stay active in Salesforce.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "float"
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "anim": "float",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 51,
+     "y": 48,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "STILL ACTIVE",
+   "fx": "dark",
+   "sfx": "zap"
+  },
+  {
+   "say": "So migrate first, or the ghosts keep their badges.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "float"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 52,
+     "y": 44,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce is retiring Identity Connect at each customer's order end date and is not building a replacement.",
+   "source": "articles/identity/identity-connect.md",
+   "evidence": "retiring it at each customer's order end date and is not building a replacement"
+  },
+  {
+   "claim": "Identity Connect provisions, updates and deactivates Salesforce users from Active Directory.",
+   "source": "articles/identity/identity-connect.md",
+   "evidence": "provisions, updates and deactivates Salesforce users from Microsoft Active Directory"
+  },
+  {
+   "claim": "After that point, users disabled in AD are not deactivated in Salesforce.",
+   "source": "articles/identity/identity-connect.md",
+   "evidence": "users disabled in AD are not deactivated in Salesforce"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/identity-connect.md",
+   "id": "kt:identity-connect",
+   "title": "Identity Connect",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "2be077d1593291f313b5857f12b7dc33afc3c7cc"
+  }
+ ],
+ "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "verified_release": "Winter '27",
+ "created": "2026-12-15",
+ "status": "active"
+}
