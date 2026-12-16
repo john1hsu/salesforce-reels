@@ -1,0 +1,165 @@
+{
+ "id": "sr-000430",
+ "title": "No pizza in the Private Space",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "A Private Space in MuleSoft Government Cloud Plus can reach the internet from day one.",
+ "beats": [
+  {
+   "say": "Dex moves into a MuleSoft Government Cloud Plus Private Space. Surely it's online?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 58
+    },
+    {
+     "id": "server",
+     "x": 84,
+     "scale": 3
+    }
+   ],
+   "sign": "MYTH: IT'S ONLINE",
+   "sfx": "blip"
+  },
+  {
+   "say": "He orders a pizza. Nothing leaves the building.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "talk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 56,
+     "scale": 3,
+     "anim": "shake"
+    },
+    {
+     "id": "pizza",
+     "x": 78,
+     "y": 40,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Outbound internet access is disabled there by default.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 66,
+     "scale": 4
+    },
+    {
+     "id": "lock",
+     "x": 66,
+     "y": 60,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FACT: OUTBOUND OFF",
+   "sfx": "zap",
+   "speaker": "archie"
+  },
+  {
+   "say": "And only connectors tagged FIPS verified are permitted.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 64,
+     "scale": 4
+    },
+    {
+     "id": "pizza",
+     "x": 86,
+     "y": 48,
+     "scale": 2
+    }
+   ],
+   "sign": "FIPS 140-3",
+   "sfx": "coin"
+  },
+  {
+   "say": "The pizza isn't tagged. Dex eats a scroll.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 38,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 66,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "MuleSoft Government Cloud Plus disables outbound internet access from Private Spaces by default.",
+   "source": "articles/public-sector-and-compliance/government-cloud-plus.md",
+   "evidence": "disables outbound internet access from Private Spaces by default"
+  },
+  {
+   "claim": "MuleSoft Government Cloud Plus only permits connectors tagged as FIPS 140-3 verified.",
+   "source": "articles/public-sector-and-compliance/government-cloud-plus.md",
+   "evidence": "only permits connectors tagged as FIPS 140-3 verified"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/government-cloud-plus.md",
+   "id": "kt:government-cloud-plus",
+   "title": "Government Cloud Plus",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "56635ca54604be79423eea27c3a9d885f5f7049b"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

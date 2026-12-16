@@ -917,6 +917,182 @@
     "...kwwwwwwk...",
     "...kkkkkkkk..."
    ]
+  },
+  {
+   "id": "hat",
+   "description": "Brown cowboy hat",
+   "palette": {
+    "k": "#1a1c2c",
+    "b": "#8a5a2b",
+    "r": "#e23b3b"
+   },
+   "rows": [
+    "....kkk.kkk....",
+    "...kbbbkbbbk...",
+    "...kbbbbbbbk...",
+    "...kbbbbbbbk...",
+    "...krrrrrrrk...",
+    ".kkkrrrrrrrkkk.",
+    "kbbkbbbbbbbkbbk",
+    "kbbbbbbbbbbbbbk",
+    ".kkbbbbbbbbbkk.",
+    "...kkkkkkkkk..."
+   ]
+  },
+  {
+   "id": "boot",
+   "description": "Soggy old boot with a puddle drip",
+   "palette": {
+    "k": "#1a1c2c",
+    "b": "#7a5234",
+    "l": "#a87a4a",
+    "w": "#7ec8f2"
+   },
+   "rows": [
+    ".kkkkkkk....",
+    ".kllllbk....",
+    ".kbbbbbk....",
+    ".klkbbbk....",
+    ".kbbbbbk....",
+    ".klkbbbkkk..",
+    ".kbbbbbbbbk.",
+    ".kbbbbbbbblk",
+    ".kbbbbbbbbbk",
+    ".kkkkkkkkkkk",
+    ".kkkk..kkkk.",
+    "..w......w..",
+    "..w........."
+   ]
+  },
+  {
+   "id": "suitcase",
+   "description": "Teal travel suitcase with a sticker",
+   "palette": {
+    "k": "#1a1c2c",
+    "t": "#2fa39a",
+    "d": "#1f7a73",
+    "y": "#f6c945",
+    "r": "#e23b3b"
+   },
+   "rows": [
+    "....kkkkk....",
+    "....k...k....",
+    ".kkkkkkkkkkk.",
+    "ktttttttttttk",
+    "ktdtttttttdtk",
+    "ktdtyyttttdtk",
+    "ktdtyyttrtdtk",
+    "ktdttttttrdtk",
+    "ktdtttttttdtk",
+    "ktttttttttttk",
+    ".kkkkkkkkkkk.",
+    "..kk.....kk.."
+   ]
+  },
+  {
+   "id": "soup",
+   "description": "Steaming pot of soup",
+   "palette": {
+    "k": "#1a1c2c",
+    "g": "#9aa7b8",
+    "d": "#5a6475",
+    "o": "#f28c28",
+    "w": "#f4f4f4"
+   },
+   "rows": [
+    "...w...w.....",
+    "..w...w...w..",
+    "...w...w.w...",
+    ".............",
+    ".kkkkkkkkkkk.",
+    "koooooooooooo",
+    "kkkkkkkkkkkkk",
+    ".kgggggggggk.",
+    "kkgwggggggdkk",
+    ".kgwggggggdk.",
+    ".kggggggggdk.",
+    ".kgdddddddgk.",
+    "..kkkkkkkkk.."
+   ]
+  },
+  {
+   "id": "cake",
+   "description": "Iced cake with a candle",
+   "palette": {
+    "k": "#1a1c2c",
+    "p": "#f29ac0",
+    "w": "#f4f4f4",
+    "b": "#c98d4a",
+    "y": "#f6c945",
+    "r": "#e23b3b"
+   },
+   "rows": [
+    "......y......",
+    "......r......",
+    "......w......",
+    ".kkkkkwkkkkk.",
+    "kpppppppppppk",
+    "kpwpprpwppwpk",
+    "kpppwppppwppk",
+    "kwpwbwpwbwpwk",
+    "kbwbbbwbbbwbk",
+    "kbbbbbbbbbbbk",
+    "kwwwwwwwwwwwk",
+    "kbbbbbbbbbbbk",
+    ".kkkkkkkkkkk."
+   ]
+  },
+  {
+   "id": "trousers",
+   "description": "Stretchy trousers with an elastic waistband",
+   "palette": {
+    "k": "#1a1c2c",
+    "e": "#f4f4f4",
+    "g": "#c9d3e3",
+    "b": "#3b6fd6",
+    "d": "#2a4fa0"
+   },
+   "rows": [
+    "kkkkkkkkkkkk",
+    "kegegegegegk",
+    "kegegegegegk",
+    "kkkkkkkkkkkk",
+    "kbbbbbbbbbbk",
+    "kbbbbddbbbbk",
+    "kbbbbkkbbbbk",
+    "kbbbk..kbbbk",
+    "kbbbk..kbbbk",
+    "kbbbk..kbbbk",
+    "kbbbk..kbbbk",
+    "kdddk..kdddk",
+    "kkkkk..kkkkk"
+   ]
+  },
+  {
+   "id": "pizza",
+   "description": "Slice of pizza",
+   "palette": {
+    "k": "#1a1c2c",
+    "c": "#c98d4a",
+    "y": "#f6c945",
+    "r": "#e23b3b",
+    "n": "#3e9e5f"
+   },
+   "rows": [
+    ".kkkkkkkkkkk.",
+    "kccccccccccck",
+    "kccccccccccck",
+    ".kyyyyyyyyyk.",
+    ".kyrryyynyyk.",
+    "..kyrryyyyk..",
+    "..kyyyyrryk..",
+    "...kynyrrk...",
+    "...kyyyyyk...",
+    "....kyryk....",
+    "....kyyyk....",
+    ".....kyk.....",
+    "......k......"
+   ]
   }
  ]
 }

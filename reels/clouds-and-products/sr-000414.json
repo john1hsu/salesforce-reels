@@ -1,0 +1,151 @@
+{
+ "id": "sr-000414",
+ "title": "The exes get their own graph",
+ "style": "humor",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "penny",
+  "bolt",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex maps the family reunion in the Actionable Relationship Center.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 72,
+     "scale": 5
+    },
+    {
+     "id": "campfire",
+     "x": 52
+    }
+   ],
+   "sign": "ARC",
+   "sfx": "blip"
+  },
+  {
+   "say": "One node for cousins. One for people who came for cake.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 24,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 55,
+     "anim": "jump"
+    },
+    {
+     "id": "bolt",
+     "x": 82,
+     "flip": true,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "cart",
+     "x": 68,
+     "scale": 3
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Gus whistles. A parent node can have at most ten child nodes.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 34,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "sign": "CHILD NODES: 10",
+   "fx": "alarm",
+   "sfx": "error",
+   "speaker": "gus"
+  },
+  {
+   "say": "Dex holds number eleven: the exes.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 36,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 66,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "They get their own graph. And their own car park.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "car",
+     "x": 70,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A parent node in an ARC graph can have at most 10 child nodes.",
+   "source": "articles/clouds-and-products/actionable-relationship-center.md",
+   "evidence": "A parent node can have at most 10 child nodes"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/actionable-relationship-center.md",
+   "id": "kt:actionable-relationship-center",
+   "title": "Actionable Relationship Center",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "9c2d66ca6ea381f8f1ac7aec311b3e1c3b7db236"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

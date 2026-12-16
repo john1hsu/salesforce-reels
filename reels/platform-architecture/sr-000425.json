@@ -1,0 +1,169 @@
+{
+ "id": "sr-000425",
+ "title": "Apex in stretchy trousers",
+ "style": "humor",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "ada",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dex's org is full of async Apex. One more job and pop. Exception.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "cake",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Ada brings stretchy trousers. Elastic limits, in beta for production.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 80,
+     "flip": true,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "trousers",
+     "x": 54,
+     "scale": 3
+    }
+   ],
+   "sign": "ELASTIC: BETA",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Now extra jobs still go in. They just digest more slowly.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "nod",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "cake",
+     "x": 58,
+     "scale": 3
+    },
+    {
+     "id": "cake",
+     "x": 78,
+     "scale": 3
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Gus arrives. Past the second limit, pop.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 32,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "trousers",
+     "x": 55,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "sign": "POP",
+   "fx": "alarm",
+   "sfx": "boing"
+  },
+  {
+   "say": "Even trousers believe in governance.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 36,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "trousers",
+     "x": 66,
+     "y": 40,
+     "scale": 4,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Without elastic limits, an async job beyond the rolling 24-hour allocation fails with an exception.",
+   "source": "articles/platform-architecture/elastic-limits-for-asynchronous-apex.md",
+   "evidence": "left in its rolling 24-hour allocation fails with an exception"
+  },
+  {
+   "claim": "Elastic limits are a beta setting that lets a production org keep enqueueing work past the standard limit.",
+   "source": "articles/platform-architecture/elastic-limits-for-asynchronous-apex.md",
+   "evidence": "a production org can go on enqueueing work past that point"
+  },
+  {
+   "claim": "The overflow is processed at a throttled rate until the elastic limit is reached.",
+   "source": "articles/platform-architecture/elastic-limits-for-asynchronous-apex.md",
+   "evidence": "processes the overflow at a throttled rate until a second ceiling"
+  },
+  {
+   "claim": "Beyond the elastic limit, enqueued jobs throw exceptions.",
+   "source": "articles/platform-architecture/elastic-limits-for-asynchronous-apex.md",
+   "evidence": "jobs enqueued beyond it throw exceptions"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/elastic-limits-for-asynchronous-apex.md",
+   "id": "kt:elastic-limits-for-asynchronous-apex",
+   "title": "Elastic Limits for Asynchronous Apex",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "7c2b3f6d32c81cdccb1f2a1bf1dcce6b24af0652"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

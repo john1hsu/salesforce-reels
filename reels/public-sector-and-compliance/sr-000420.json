@@ -1,0 +1,171 @@
+{
+ "id": "sr-000420",
+ "title": "Government Cloud is not a checkbox",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "penny",
+  "ada",
+  "dex"
+ ],
+ "myth": "Moving an org into Government Cloud is just a setting you switch on.",
+ "beats": [
+  {
+   "say": "Penny wants Government Cloud. Just a quick checkbox!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 34,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 72,
+     "y": 32,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: JUST A BOX",
+   "sfx": "blip"
+  },
+  {
+   "say": "No box. It's a migration to a different instance.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 55,
+     "y": 38,
+     "scale": 4
+    }
+   ],
+   "sign": "FACT: YOU MOVE",
+   "sfx": "whoosh",
+   "speaker": "ada"
+  },
+  {
+   "say": "Record I-Ds survive the trip unchanged. The generic login page isn't supported there, so you need My Domain.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 56,
+     "scale": 4
+    },
+    {
+     "id": "database",
+     "x": 82,
+     "scale": 3
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "And hard-coded instance references must go.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 54,
+     "scale": 4
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Dex had his printed on a hat.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 36,
+     "anim": "faint",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "hat",
+     "x": 68,
+     "scale": 4,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Getting an existing org into Government Cloud is an instance migration, not a setting.",
+   "source": "articles/public-sector-and-compliance/government-cloud.md",
+   "evidence": "is an instance migration, not a setting"
+  },
+  {
+   "claim": "My Domain is required because generic login hosts are not supported in Government Cloud.",
+   "source": "articles/public-sector-and-compliance/government-cloud.md",
+   "evidence": "requires My Domain, because generic hosts such as login.salesforce.com are not supported there"
+  },
+  {
+   "claim": "Org IDs and record IDs do not change in the move.",
+   "source": "articles/public-sector-and-compliance/government-cloud.md",
+   "evidence": "Org IDs and record IDs do not change"
+  },
+  {
+   "claim": "Customers are asked to remove hard-coded instance references.",
+   "source": "articles/public-sector-and-compliance/government-cloud.md",
+   "evidence": "asks customers to remove hard-coded instance references"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/government-cloud.md",
+   "id": "kt:government-cloud",
+   "title": "Government Cloud",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "fb1310d12a662c9a051ee91636ada0fd3370b726"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

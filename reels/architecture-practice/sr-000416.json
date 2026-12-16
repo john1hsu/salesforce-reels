@@ -1,0 +1,157 @@
+{
+ "id": "sr-000416",
+ "title": "Bolt was built on Tuesday and wants a certificate",
+ "style": "fact",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny eyes the Business Analyst exam. The guide mentions two years' experience.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 32,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 42,
+     "scale": 4
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Plus two years on the platform. She has neither.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 34,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70,
+     "scale": 4
+    },
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 58,
+     "scale": 3
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: that describes the intended candidate. It isn't an entry gate.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 56,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sign": "PREREQS: NONE",
+   "sfx": "powerup",
+   "speaker": "archie"
+  },
+  {
+   "say": "You still need seventy-two percent.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 68,
+     "scale": 4
+    }
+   ],
+   "sign": "PASS: 72%",
+   "sfx": "coin"
+  },
+  {
+   "say": "Bolt announces: I was built on Tuesday. I am applying.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 42,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "sfx": "rimshot",
+   "speaker": "bolt"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The exam guide targets people with two years of business analyst experience plus two years on the Salesforce Platform.",
+   "source": "articles/architecture-practice/business-analyst-certification.md",
+   "evidence": "The exam guide targets people with two years of business analyst experience"
+  },
+  {
+   "claim": "The experience figures describe the intended candidate, not an entry gate, and there is no prerequisite certification.",
+   "source": "articles/architecture-practice/business-analyst-certification.md",
+   "evidence": "describe the intended candidate rather than an entry gate"
+  },
+  {
+   "claim": "The passing score is 72%.",
+   "source": "articles/architecture-practice/business-analyst-certification.md",
+   "evidence": "105 minutes | | Passing score | 72% |"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/business-analyst-certification.md",
+   "id": "kt:business-analyst-certification",
+   "title": "Business Analyst Certification",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "9ec3c7b08c4dd2787921519cb971442446383688"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

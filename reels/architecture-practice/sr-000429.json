@@ -1,0 +1,168 @@
+{
+ "id": "sr-000429",
+ "title": "For once, Archie does not say it depends",
+ "style": "story",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "archie",
+  "ada",
+  "dex",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Weeks before launch, Archie polls the room. Data? Rehearsed. Testing? Signed off.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "ada",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 52,
+     "scale": 5
+    }
+   ],
+   "sign": "GO / NO-GO",
+   "sfx": "blip",
+   "speaker": "archie"
+  },
+  {
+   "say": "Support? Dex: someone will probably answer the phone.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "talk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 66,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing",
+   "speaker": "dex"
+  },
+  {
+   "say": "Challenge vague answers. Readiness covers people as well as code.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 53,
+     "y": 38,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "zap",
+   "speaker": "archie"
+  },
+  {
+   "say": "A support gap is a valid reason to stop.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 32,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 66,
+     "y": 46,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "NO-GO",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie doesn't say it depends. He says no.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "idle"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 50,
+     "scale": 4
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Readiness reviewers should challenge vague answers rather than accept them.",
+   "source": "articles/architecture-practice/go-live-readiness-assessment.md",
+   "evidence": "reviewers to challenge vague answers rather than accept them"
+  },
+  {
+   "claim": "Go-live readiness covers people as well as code.",
+   "source": "articles/architecture-practice/go-live-readiness-assessment.md",
+   "evidence": "readiness covers people as well as code"
+  },
+  {
+   "claim": "Unresolved training or support gaps are valid reasons for a no-go.",
+   "source": "articles/architecture-practice/go-live-readiness-assessment.md",
+   "evidence": "unresolved training or support gaps are valid reasons for a no-go"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/go-live-readiness-assessment.md",
+   "id": "kt:go-live-readiness-assessment",
+   "title": "Go-Live Readiness Assessment",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "be3a3c01441a130e51e82cae2c503546f13548da"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

@@ -1,0 +1,165 @@
+{
+ "id": "sr-000421",
+ "title": "Dex names his error Oopsie",
+ "style": "humor",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Dex invents his own Apex error. He names it Oopsie.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 70,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "sign": "OOPSIE",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie coughs. The class name must end with the word Exception.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "flip": true,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 53,
+     "y": 40,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "error",
+   "speaker": "archie"
+  },
+  {
+   "say": "Fine. Oopsie Exception. Very dignified.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 66,
+     "scale": 4
+    },
+    {
+     "id": "hat",
+     "x": 66,
+     "y": 62,
+     "scale": 3
+    }
+   ],
+   "sign": "OOPSIEEXCEPTION",
+   "sfx": "powerup"
+  },
+  {
+   "say": "It's a full class, so it can carry an error code or the offending record.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 54,
+     "scale": 3
+    },
+    {
+     "id": "suitcase",
+     "x": 74
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny asks what went wrong. Officially? An oopsie.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "jump"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 50,
+     "scale": 3,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An Apex class that extends Exception must have a name ending with the word Exception.",
+   "source": "articles/development/custom-exceptions.md",
+   "evidence": "the class name must end with the word `Exception`"
+  },
+  {
+   "claim": "Custom exceptions are full classes that can carry extra context such as an error code or the offending record.",
+   "source": "articles/development/custom-exceptions.md",
+   "evidence": "attach extra context (an error code, the offending record) to the error"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/custom-exceptions.md",
+   "id": "kt:custom-exceptions",
+   "title": "Custom Exceptions",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "70b406f2fb7dc6062ea1a3ee13bb2d6e41d75765"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

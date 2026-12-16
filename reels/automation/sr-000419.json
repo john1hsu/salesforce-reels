@@ -1,0 +1,157 @@
+{
+ "id": "sr-000419",
+ "title": "Penny is a VIP with feet",
+ "style": "humor",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "bolt",
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt guards the ballroom with a flow Decision element.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "First outcome: has feet? General entry. Second: V-I-P? Red carpet.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 66,
+     "y": 45,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sign": "1. FEET  2. VIP",
+   "sfx": "coin",
+   "speaker": "bolt"
+  },
+  {
+   "say": "Penny is a V-I-P with feet. General entry.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 64,
+     "flip": true,
+     "anim": "shake",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 45,
+     "y": 40,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "First match wins, even if a later one is true.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sign": "FIRST MATCH WINS",
+   "sfx": "zap",
+   "speaker": "archie"
+  },
+  {
+   "say": "Ada moves the most specific outcome to the top. Feet can wait.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "anim": "spin",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 50,
+     "y": 40,
+     "scale": 3,
+     "anim": "rise"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A Decision takes only one path: the first matching outcome wins even if a later one is also true.",
+   "source": "articles/automation/flow-decision-element.md",
+   "evidence": "the first match wins, even if a later outcome would also have been true"
+  },
+  {
+   "claim": "Put the most specific outcome first.",
+   "source": "articles/automation/flow-decision-element.md",
+   "evidence": "Put the most specific outcome first"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-decision-element.md",
+   "id": "kt:flow-decision-element",
+   "title": "Decision Element",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "c7a552cb965279e60a66ab8f8622a12039b75d00"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

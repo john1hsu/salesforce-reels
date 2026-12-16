@@ -1,0 +1,145 @@
+{
+ "id": "sr-000428",
+ "title": "The flow that lives in the bar",
+ "style": "myth",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "bolt",
+  "ada"
+ ],
+ "myth": "A flow in the utility bar knows which record the user is looking at.",
+ "beats": [
+  {
+   "say": "Penny's flow sits in the utility bar. Surely it knows her record.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "sign": "MYTH: IT KNOWS",
+   "sfx": "blip"
+  },
+  {
+   "say": "It's on every page of the app. Lovely service.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 66,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Which customer is this? Bolt: no idea. I live in the bar.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "idle",
+     "emote": "?"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50
+    }
+   ],
+   "sfx": "boing",
+   "speaker": "bolt"
+  },
+  {
+   "say": "The utility bar can't take the current record's I-D.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 66,
+     "y": 42,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FACT: NO RECORD ID",
+   "sfx": "error",
+   "speaker": "ada"
+  },
+  {
+   "say": "Bolt orders another oil.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "nod",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 66
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A flow in the utility bar is available on every page of that app.",
+   "source": "articles/automation/flow-distribution.md",
+   "evidence": "makes one flow available on every page of that app"
+  },
+  {
+   "claim": "The utility bar has no notion of the current record, so its ID cannot be passed in.",
+   "source": "articles/automation/flow-distribution.md",
+   "evidence": "has no notion of the current record, so its ID cannot be passed in"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-distribution.md",
+   "id": "kt:flow-distribution",
+   "title": "Flow Distribution",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "37fbc4b8a5667f0300da4e00af17288972394c46"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

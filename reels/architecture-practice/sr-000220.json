@@ -154,11 +154,12 @@
    "title": "Agile Delivery",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "569390f21c8dd248dc804a57707fb2da4ba2ad95"
+   "blob": "b4c8f087bcff82147c1778af07e51d11bf363783"
   }
  ],
- "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-16"
 }

@@ -1,0 +1,169 @@
+{
+ "id": "sr-000415",
+ "title": "Grandfather, father, son and a soggy boot",
+ "style": "humor",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Backup and Recover Next has a retention scheme called grandfather, father, son.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 56
+    },
+    {
+     "id": "database",
+     "x": 70,
+     "scale": 4
+    },
+    {
+     "id": "database",
+     "x": 87,
+     "scale": 5
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex packs for a family fishing trip.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "run",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 62
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "No, Dex. Weekly overrides daily. Monthly overrides both.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 80,
+     "flip": true,
+     "anim": "nod",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 53,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MONTH>WEEK>DAY",
+   "sfx": "zap",
+   "speaker": "ada"
+  },
+  {
+   "say": "And when retention runs out, Salesforce deletes that backup.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 66,
+     "scale": 4,
+     "anim": "shake"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 84
+    }
+   ],
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Grandpa has the last word. Dex has a boot.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 36,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "boot",
+     "x": 66,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Backup & Recover Next retention follows a grandfather-father-son scheme.",
+   "source": "articles/platform-architecture/backup-and-recover-next.md",
+   "evidence": "Retention follows a grandfather-father-son scheme"
+  },
+  {
+   "claim": "The weekly retention policy overrides the daily policy.",
+   "source": "articles/platform-architecture/backup-and-recover-next.md",
+   "evidence": "if Saturday's failed, and overrides the daily policy"
+  },
+  {
+   "claim": "The monthly retention policy overrides both the daily and weekly policies.",
+   "source": "articles/platform-architecture/backup-and-recover-next.md",
+   "evidence": "or the closest successful one, and overrides both"
+  },
+  {
+   "claim": "When a backup's retention period ends, Salesforce deletes it.",
+   "source": "articles/platform-architecture/backup-and-recover-next.md",
+   "evidence": "Salesforce deletes it and it can no longer be accessed"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/backup-and-recover-next.md",
+   "id": "kt:backup-and-recover-next",
+   "title": "Salesforce Backup & Recover Next",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "e7b21860c2f9d8053fecc52cad982fc8f829056b"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

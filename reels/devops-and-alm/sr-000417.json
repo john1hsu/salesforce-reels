@@ -1,0 +1,161 @@
+{
+ "id": "sr-000417",
+ "title": "Dex's soup was cereal",
+ "style": "story",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "ada",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "One shared sandbox, one shared soup. Ada simmers hers all morning.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "soup",
+     "x": 66,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex deploys his version right over it. No warning.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "enter-left"
+    },
+    {
+     "id": "ada",
+     "x": 84,
+     "flip": true,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "soup",
+     "x": 62,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Without source tracking, VS Code's conflict check is optional. Somebody has to switch it on.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 32,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sign": "CHECK: OFF",
+   "sfx": "error",
+   "speaker": "archie"
+  },
+  {
+   "say": "Now it warns when the org's copy is newer.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "ada",
+     "x": 80,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 58,
+     "y": 40,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "CHECK: ON",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Dex's version was cereal.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 36,
+     "anim": "sulk"
+    },
+    {
+     "id": "ada",
+     "x": 80,
+     "flip": true,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "soup",
+     "x": 58,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In orgs without source tracking, conflict detection in the Salesforce extensions is optional and must be switched on.",
+   "source": "articles/devops-and-alm/deployment-conflict-detection.md",
+   "evidence": "There it is optional and has to be switched on"
+  },
+  {
+   "claim": "A file is in conflict when the org's copy changed after the developer's last successful deploy or retrieve of it.",
+   "source": "articles/devops-and-alm/deployment-conflict-detection.md",
+   "evidence": "A file is in conflict when the org's copy was modified more recently than"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/deployment-conflict-detection.md",
+   "id": "kt:deployment-conflict-detection",
+   "title": "Detect Conflicts on Deploy",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "f4fb2097d08d4f29009e14ac48f1c3b2919c9332"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

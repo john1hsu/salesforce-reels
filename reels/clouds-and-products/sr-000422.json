@@ -1,0 +1,154 @@
+{
+ "id": "sr-000422",
+ "title": "Major in astronomy, minor in cake",
+ "style": "story",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny goes back to college. Major in astronomy, minor in cake.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 32,
+     "anim": "jump",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "cake",
+     "x": 70,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "In Education Cloud, a Learner Program ties one student to one plan.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 66,
+     "y": 45,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sign": "1 STUDENT, 1 PLAN",
+   "sfx": "zap"
+  },
+  {
+   "say": "Two plans, so Penny gets two records.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 60,
+     "scale": 3
+    },
+    {
+     "id": "cake",
+     "x": 82,
+     "scale": 3
+    }
+   ],
+   "sign": "2 RECORDS",
+   "sfx": "coin"
+  },
+  {
+   "say": "Each has its own status. Midterms arrive. Astronomy: paused.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 34,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "scale": 4,
+     "anim": "shake"
+    }
+   ],
+   "sign": "STATUS: PAUSED",
+   "sfx": "error"
+  },
+  {
+   "say": "Cake: active. Cake is always active.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 34,
+     "anim": "spin",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "cake",
+     "x": 68,
+     "scale": 6,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "STATUS: ACTIVE",
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A LearnerProgram record ties one student to one plan.",
+   "source": "articles/clouds-and-products/education-cloud.md",
+   "evidence": "`LearnerProgram` ties one student to one plan"
+  },
+  {
+   "claim": "A student with a major and a minor has two LearnerProgram records.",
+   "source": "articles/clouds-and-products/education-cloud.md",
+   "evidence": "A student with a major and a minor has two records"
+  },
+  {
+   "claim": "LearnerProgram status values include Active and Paused.",
+   "source": "articles/clouds-and-products/education-cloud.md",
+   "evidence": "its status is Not Started, Active, Paused, Completed or Abandoned"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/education-cloud.md",
+   "id": "kt:education-cloud",
+   "title": "Education Cloud",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "587732bb1f8ee590cbb0d075c935edef25aa9534"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

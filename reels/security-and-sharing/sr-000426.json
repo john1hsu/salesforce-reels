@@ -1,0 +1,152 @@
+{
+ "id": "sr-000426",
+ "title": "Task and Event share one light switch",
+ "style": "fact",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "hotel-lobby",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Task and Event share a room with one light switch.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 52,
+     "scale": 4
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex wants to hide one custom field from Task. Click.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 66,
+     "y": 50,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Event was in the bath.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 60,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 60,
+     "scale": 5
+    }
+   ],
+   "fx": "dark",
+   "sfx": "error"
+  },
+  {
+   "say": "Custom fields on tasks and events share one permission. Change one, change both.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 32,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 62,
+     "y": 48,
+     "scale": 3
+    },
+    {
+     "id": "lock",
+     "x": 80,
+     "y": 48,
+     "scale": 3
+    }
+   ],
+   "sign": "1 PERMISSION",
+   "sfx": "zap",
+   "speaker": "archie"
+  },
+  {
+   "say": "Event would like a word. And a towel.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 36,
+     "anim": "run",
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 82,
+     "anim": "exit-right"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 56,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Custom fields on tasks and events share one field permission, so a change to one applies to the other.",
+   "source": "articles/security-and-sharing/field-level-security.md",
+   "evidence": "Task and event custom fields share one permission"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/field-level-security.md",
+   "id": "kt:field-level-security",
+   "title": "Field-Level Security",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "3210d62a2d22a4659f94ad378f4f294f38635fb3"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

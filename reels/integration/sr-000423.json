@@ -1,0 +1,162 @@
+{
+ "id": "sr-000423",
+ "title": "The API that gets dressed before answering",
+ "style": "humor",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex restarts his Mule A-P-I. It answers five oh three.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 72,
+     "scale": 5
+    }
+   ],
+   "sign": "503",
+   "sfx": "error"
+  },
+  {
+   "say": "It isn't broken. That's Gatekeeper, holding the door until the policies load.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 66,
+     "scale": 5
+    },
+    {
+     "id": "lock",
+     "x": 66,
+     "y": 60,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip",
+   "speaker": "archie"
+  },
+  {
+   "say": "Like getting dressed before opening the front door.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70,
+     "scale": 5
+    },
+    {
+     "id": "hat",
+     "x": 50,
+     "y": 38,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Switch Gatekeeper to disabled, and nothing blocks.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 68,
+     "scale": 5,
+     "anim": "shake"
+    }
+   ],
+   "sign": "GATEKEEPER: OFF",
+   "fx": "flash",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Dex tried that. The postman still delivers with his eyes shut.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 64,
+     "y": 50,
+     "scale": 3,
+     "anim": "drop"
+    },
+    {
+     "id": "envelope",
+     "x": 82,
+     "y": 44,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "After a restart, Gatekeeper returns 503 Service Unavailable until policies are applied.",
+   "source": "articles/integration/anypoint-mule-gateway.md",
+   "evidence": "by returning 503 - Service Unavailable until they are applied"
+  },
+  {
+   "claim": "With Gatekeeper set to disabled, traffic is not blocked and there is no protection.",
+   "source": "articles/integration/anypoint-mule-gateway.md",
+   "evidence": "disabled | Does not block | No protection"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/anypoint-mule-gateway.md",
+   "id": "kt:anypoint-mule-gateway",
+   "title": "Anypoint Mule Gateway",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "b33299aca1a365e9f7c5896867f513bbefc1de4c"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

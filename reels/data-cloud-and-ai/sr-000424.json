@@ -1,0 +1,157 @@
+{
+ "id": "sr-000424",
+ "title": "Bolt owns nine hundred bananas",
+ "style": "fact",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "supermarket",
+ "cast": [
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt queries Data 360. Out rolls a full cart of rows.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "cart",
+     "x": 66,
+     "scale": 5,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt needs page two. Bolt buys the whole cart again.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cart",
+     "x": 58,
+     "scale": 4
+    },
+    {
+     "id": "cart",
+     "x": 84,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Connect REST results can be re-read for twenty-four hours without more consumption.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    },
+    {
+     "id": "bolt",
+     "x": 78,
+     "flip": true,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 54,
+     "y": 38,
+     "scale": 4
+    }
+   ],
+   "sign": "RE-READ: 24 H",
+   "sfx": "zap"
+  },
+  {
+   "say": "So page through stored rows instead.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 32,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 66,
+     "y": 46,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt now owns nine hundred bananas. Bolt cannot eat.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 34,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "cart",
+     "x": 60
+    },
+    {
+     "id": "cart",
+     "x": 74
+    },
+    {
+     "id": "cart",
+     "x": 88
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Connect REST query results can be re-read for 24 hours without further consumption.",
+   "source": "articles/data-cloud-and-ai/data-360-query-api.md",
+   "evidence": "Connect REST query results can be re-read for 24 hours without more consumption"
+  },
+  {
+   "claim": "Page through stored rows instead of resubmitting the query.",
+   "source": "articles/data-cloud-and-ai/data-360-query-api.md",
+   "evidence": "so page through stored rows instead of resubmitting"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-query-api.md",
+   "id": "kt:data-360-query-api",
+   "title": "Data 360 Query API",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "55bdd2efcb1465d7d7e082f7c06dfc1e1f30f1a6"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

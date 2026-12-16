@@ -1,0 +1,169 @@
+{
+ "id": "sr-000413",
+ "title": "The hat shop that forgot Europe has laws",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "GDPR does not apply to a company that has no office in the European Union.",
+ "beats": [
+  {
+   "say": "Penny's desert hat shop has no office in Europe. So no G-D-P-R!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 32,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "hat",
+     "x": 72,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: NO EU OFFICE",
+   "sfx": "blip",
+   "speaker": "penny"
+  },
+  {
+   "say": "Then she sells hats to people in Paris.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "hat",
+     "x": 60,
+     "y": 40,
+     "scale": 3,
+     "anim": "fly-right"
+    },
+    {
+     "id": "hat",
+     "x": 78,
+     "y": 30,
+     "scale": 3,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie: offer goods to people in the EU, and the law applies. Office or not.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "flip": true,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 38,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FACT: IT APPLIES",
+   "sfx": "zap",
+   "speaker": "archie"
+  },
+  {
+   "say": "Tracking them with cookies counts too.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 66,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Penny hides the biscuit tin. Wrong cookies.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 34,
+     "anim": "run",
+     "emote": "sweat"
+    },
+    {
+     "id": "archie",
+     "x": 80,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 50,
+     "anim": "shake"
+    },
+    {
+     "id": "cookie",
+     "x": 60,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An organisation with no EU presence is in GDPR scope if it offers goods or services to people in the EU.",
+   "source": "articles/public-sector-and-compliance/general-data-protection-regulation.md",
+   "evidence": "in scope if it offers goods or services to people in the EU"
+  },
+  {
+   "claim": "Monitoring the behaviour of people in the EU, for example through cookies, also brings an organisation into scope.",
+   "source": "articles/public-sector-and-compliance/general-data-protection-regulation.md",
+   "evidence": "monitors their behaviour, for example through cookies"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/general-data-protection-regulation.md",
+   "id": "kt:general-data-protection-regulation",
+   "title": "General Data Protection Regulation",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "7a2521ff44bb21ca45ff2cc7974f4c77a6b1ef50"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

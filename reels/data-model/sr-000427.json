@@ -1,0 +1,165 @@
+{
+ "id": "sr-000427",
+ "title": "Lost order at gate three",
+ "style": "story",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "archie",
+  "ada",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Attention please. Lost external order, crying at gate three.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 68,
+     "scale": 3,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "It has no Salesforce I-D for its parent. Only a customer number.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 60,
+     "scale": 3
+    },
+    {
+     "id": "ticket",
+     "x": 60,
+     "y": 48,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CUSTOMER NO. 42",
+   "sfx": "error"
+  },
+  {
+   "say": "An indirect lookup matches that to a unique external I-D on the Account.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 60,
+     "y": 42,
+     "scale": 4,
+     "anim": "pulse"
+    },
+    {
+     "id": "magnifier",
+     "x": 78,
+     "y": 42,
+     "scale": 3
+    }
+   ],
+   "sign": "MATCH!",
+   "sfx": "zap"
+  },
+  {
+   "say": "Reunited, in a related list.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 34,
+     "anim": "run",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 62,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "It never moves in, though. No copy is kept.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 34,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 60
+    },
+    {
+     "id": "box",
+     "x": 80,
+     "scale": 3,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "External rows usually have no Salesforce record ID for the parent.",
+   "source": "articles/data-model/external-lookup-and-indirect-lookup-relationships.md",
+   "evidence": "usually have no such ID, so Salesforce adds two relationship field types"
+  },
+  {
+   "claim": "An indirect lookup links an external child to a standard or custom parent through a unique external ID field.",
+   "source": "articles/data-model/external-lookup-and-indirect-lookup-relationships.md",
+   "evidence": "points to a standard or custom parent through a unique external ID field"
+  },
+  {
+   "claim": "The related list appears on the parent's page although the child rows are never copied into the org.",
+   "source": "articles/data-model/external-lookup-and-indirect-lookup-relationships.md",
+   "evidence": "even though the child rows are never copied into the org"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/external-lookup-and-indirect-lookup-relationships.md",
+   "id": "kt:external-lookup-and-indirect-lookup-relationships",
+   "title": "External Lookup and Indirect Lookup Relationships",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "0e58b96d7ce781d512e6cdbd174f0e4079d6c657"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

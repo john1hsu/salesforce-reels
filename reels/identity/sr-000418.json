@@ -1,0 +1,156 @@
+{
+ "id": "sr-000418",
+ "title": "App one hundred and one brought luggage",
+ "style": "fact",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "hotel-lobby",
+ "cast": [
+  "bolt",
+  "dex",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Dynamic client registration. Apps check in by A-P-I call.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 56
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Each gets a connected app, a client I-D and a secret.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 66,
+     "y": 48,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Then app one hundred and one rolls in. With luggage.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 58,
+     "scale": 4
+    },
+    {
+     "id": "suitcase",
+     "x": 82,
+     "scale": 3
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Gus whistles. One hundred is that endpoint's maximum.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 34
+    },
+    {
+     "id": "dex",
+     "x": 80,
+     "flip": true,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 58
+    }
+   ],
+   "sign": "MAX: 100 APPS",
+   "fx": "alarm",
+   "sfx": "error",
+   "speaker": "gus"
+  },
+  {
+   "say": "Dex sleeps by the cactus. It snores.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "faint",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 74,
+     "scale": 5,
+     "anim": "bob"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Dynamic client registration lets software register an OAuth client by API call instead of by hand.",
+   "source": "articles/identity/dynamic-client-registration.md",
+   "evidence": "registering a client app by API call instead of by hand"
+  },
+  {
+   "claim": "Salesforce creates a connected app for the client and returns its client ID and secret.",
+   "source": "articles/identity/dynamic-client-registration.md",
+   "evidence": "Salesforce creates a connected app for that client and returns its client ID and secret"
+  },
+  {
+   "claim": "At most 100 OAuth 2.0 connected apps can be registered through the endpoint.",
+   "source": "articles/identity/dynamic-client-registration.md",
+   "evidence": "At most 100 OAuth 2.0 connected apps can be registered through the endpoint"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/dynamic-client-registration.md",
+   "id": "kt:dynamic-client-registration",
+   "title": "Dynamic Client Registration",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "662e2d0249c0614a8cfb502cce70dd19cb8884ba"
+  }
+ ],
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "verified_release": "Winter '27",
+ "created": "2026-12-16",
+ "status": "active"
+}

@@ -131,11 +131,12 @@
    "title": "Business Process Mapping",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "b46e73871475a03f7410b4d9c5e008e4cfcc80fa"
+   "blob": "baac209d35baed1806ee37a0a9a4a869fceee02f"
   }
  ],
- "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
  "verified_release": "Winter '27",
  "created": "2026-12-07",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-16"
 }
