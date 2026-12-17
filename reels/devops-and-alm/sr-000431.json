@@ -1,0 +1,191 @@
+{
+ "id": "sr-000431",
+ "title": "Two admins, one pair of trousers",
+ "style": "humor",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "ada",
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Ada and Dex edit one giant permission set file. Like sharing trousers.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "anim": "idle",
+     "emote": "?",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trousers",
+     "x": 51,
+     "scale": 5
+    }
+   ],
+   "sign": "ONE BIG FILE",
+   "sfx": "blip"
+  },
+  {
+   "say": "They walk opposite ways. Merge conflict.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 14,
+     "anim": "run",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 86,
+     "anim": "run",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "trousers",
+     "x": 50,
+     "scale": 5,
+     "anim": "shake"
+    }
+   ],
+   "sign": "MERGE CONFLICT",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Salesforce DX can split it into many small files. Trousers for everyone!",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "trousers",
+     "x": 16,
+     "scale": 3
+    },
+    {
+     "id": "trousers",
+     "x": 84,
+     "scale": 3
+    },
+    {
+     "id": "trousers",
+     "x": 16,
+     "y": 36,
+     "scale": 3,
+     "anim": "bob"
+    },
+    {
+     "id": "trousers",
+     "x": 84,
+     "y": 36,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MANY SMALL FILES",
+   "fx": "confetti",
+   "sfx": "powerup"
+  },
+  {
+   "say": "It's an opt-in beta. Profiles aren't included.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 32,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sign": "PROFILES: NO",
+   "sfx": "blip"
+  },
+  {
+   "say": "So Dex still shares the profiles pair. With a robot.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 24,
+     "anim": "sulk",
+     "emote": "sweat"
+    },
+    {
+     "id": "bolt",
+     "x": 78,
+     "anim": "idle",
+     "emote": "heart",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trousers",
+     "x": 51,
+     "scale": 5,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Teammates who edit the same big metadata file have to merge their changes.",
+   "source": "articles/devops-and-alm/decomposed-metadata-types.md",
+   "evidence": "force teammates who edit the same file to merge their changes"
+  },
+  {
+   "claim": "Decomposing a permission set produces a folder of smaller files instead of one.",
+   "source": "articles/devops-and-alm/decomposed-metadata-types.md",
+   "evidence": "A folder per permission set, with one object-settings file per object"
+  },
+  {
+   "claim": "Decomposing permission sets is an opt-in beta setting.",
+   "source": "articles/devops-and-alm/decomposed-metadata-types.md",
+   "evidence": "a team can opt in through a beta setting"
+  },
+  {
+   "claim": "Profiles can't be decomposed this way.",
+   "source": "articles/devops-and-alm/decomposed-metadata-types.md",
+   "evidence": "Profiles are not among the types the guide lists as decomposable"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/decomposed-metadata-types.md",
+   "id": "kt:decomposed-metadata-types",
+   "title": "Decomposed Metadata Types",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "4cc1819fcd5ef0b67c4ed09e914efd94b837e130"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

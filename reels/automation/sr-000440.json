@@ -1,0 +1,168 @@
+{
+ "id": "sr-000440",
+ "title": "The flow that won from bed",
+ "style": "humor",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Race day. Two flows line up for every saved record.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "jump",
+     "emote": "star"
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 51,
+     "scale": 3
+    }
+   ],
+   "sign": "RECORD SAVED",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Flow one starts every time, then checks whether it was needed.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 80,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "CHECKS INSIDE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Flow two has entry conditions. Record doesn't match? It never leaves bed.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 66,
+     "scale": 4
+    },
+    {
+     "id": "ticket",
+     "x": 88,
+     "scale": 2
+    }
+   ],
+   "sign": "NEVER STARTS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Flow two wins. Nothing is quicker than not running.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "idle",
+     "emote": "zzz"
+    },
+    {
+     "id": "dex",
+     "x": 82,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 57,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Dex tells his gym.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "idle",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 66,
+     "scale": 5
+    },
+    {
+     "id": "pizza",
+     "x": 86,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A record that fails a flow's entry conditions never starts a flow interview.",
+   "source": "articles/automation/flow-entry-conditions.md",
+   "evidence": "A record that fails them never starts a flow interview"
+  },
+  {
+   "claim": "Filtering inside the flow means the flow has already started by then.",
+   "source": "articles/automation/flow-entry-conditions.md",
+   "evidence": "by then the flow has already started"
+  },
+  {
+   "claim": "Salesforce product managers say the fastest flow is one that never has to run.",
+   "source": "articles/automation/flow-entry-conditions.md",
+   "evidence": "the fastest flow is one that never has to run"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-entry-conditions.md",
+   "id": "kt:flow-entry-conditions",
+   "title": "Flow Entry Conditions",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "8e43ddf593899d916bc6e38aad03ff93cc539434"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

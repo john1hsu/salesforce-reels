@@ -125,11 +125,12 @@
    "title": "Apex DML",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "d68a6d8c8cc7f1b7a8c5b9fb430a41b7c4f4fcb0"
+   "blob": "b4d026827c9606f4cbd0befbaecc744af38e74c1"
   }
  ],
- "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
  "verified_release": "Winter '27",
  "created": "2026-12-05",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-17"
 }

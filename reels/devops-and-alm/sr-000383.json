@@ -120,11 +120,12 @@
    "title": "First-Generation Managed Packages",
    "domain": "devops-and-alm",
    "release": "Winter '27",
-   "blob": "1098dcae37dfa404ac1fad8ba932490f1f120e75"
+   "blob": "7104f1d1947e1ffd8d4c744fb5543d01fb6230eb"
   }
  ],
- "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
  "verified_release": "Winter '27",
  "created": "2026-12-14",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-17"
 }

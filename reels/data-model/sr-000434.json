@@ -1,0 +1,159 @@
+{
+ "id": "sr-000434",
+ "title": "The castaway who had a boss",
+ "style": "story",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny opens her biggest customer's contact hierarchy. One lonely name.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 54,
+     "scale": 3
+    },
+    {
+     "id": "tree",
+     "x": 82,
+     "scale": 3
+    }
+   ],
+   "sign": "CONTACTS: 1",
+   "sfx": "blip"
+  },
+  {
+   "say": "Poor man. Is he a castaway?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 72,
+     "scale": 5
+    },
+    {
+     "id": "envelope",
+     "x": 50,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "No. His Reports To field is blank, so the chart shows only him.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70,
+     "scale": 5
+    }
+   ],
+   "sign": "REPORTS TO: BLANK",
+   "sfx": "error"
+  },
+  {
+   "say": "It's optional, and nobody filled it in. Ada does.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 70,
+     "scale": 6,
+     "anim": "grow"
+    }
+   ],
+   "sign": "REPORTS TO: SET",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Rescued! Now he has a boss. He misses the island.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 60,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 84,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "If Reports To is blank, the contact hierarchy shows just that one person.",
+   "source": "articles/data-model/contact-hierarchy.md",
+   "evidence": "If Reports To is blank, the view shows one person"
+  },
+  {
+   "claim": "The Reports To field is optional.",
+   "source": "articles/data-model/contact-hierarchy.md",
+   "evidence": "it can be left empty, so nothing forces users to fill it in"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/contact-hierarchy.md",
+   "id": "kt:contact-hierarchy",
+   "title": "Contact Hierarchy",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "3d12185ce3705f7fa18082de3be811b64417033e"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

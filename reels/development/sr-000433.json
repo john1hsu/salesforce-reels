@@ -1,0 +1,182 @@
+{
+ "id": "sr-000433",
+ "title": "Dex's comments are a memoir",
+ "style": "fact",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Apex can evaluate a formula from plain text. No formula field needed.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 70,
+     "scale": 4
+    },
+    {
+     "id": "computer",
+     "x": 70,
+     "y": 56,
+     "scale": 3
+    }
+   ],
+   "sign": "FORMULA AS TEXT",
+   "sfx": "blip"
+  },
+  {
+   "say": "The cap: three thousand nine hundred characters.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "anim": "idle",
+     "emote": "sweat",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 54,
+     "scale": 3
+    }
+   ],
+   "sign": "MAX 3,900",
+   "sfx": "coin"
+  },
+  {
+   "say": "Spaces count. Comments count too.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "anim": "shake",
+     "emote": "!",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 54,
+     "scale": 4,
+     "anim": "grow"
+    }
+   ],
+   "sign": "COMMENTS COUNT",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex's formula is forty characters. His comments are a memoir.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "idle",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 56,
+     "scale": 3
+    },
+    {
+     "id": "scroll",
+     "x": 74,
+     "scale": 4
+    },
+    {
+     "id": "scroll",
+     "x": 90,
+     "scale": 3
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada cuts chapter six, the breakup with semicolons. It fits.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 82,
+     "anim": "faint",
+     "emote": "...",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 56,
+     "scale": 4
+    },
+    {
+     "id": "scroll",
+     "x": 56,
+     "y": 48,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Apex can evaluate a formula supplied as a string without a formula field.",
+   "source": "articles/development/apex-formula-evaluation.md",
+   "evidence": "without a formula field or DML"
+  },
+  {
+   "claim": "A formula evaluated in Apex can have up to 3,900 characters, and spaces and comments count.",
+   "source": "articles/development/apex-formula-evaluation.md",
+   "evidence": "up to 3,900 characters, counting spaces, return characters and comments"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-formula-evaluation.md",
+   "id": "kt:apex-formula-evaluation",
+   "title": "Formula Evaluation in Apex",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "ebc5c62ff132e3cd332bcad4f4dec82f8e915b24"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

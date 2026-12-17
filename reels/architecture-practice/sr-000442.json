@@ -1,0 +1,164 @@
+{
+ "id": "sr-000442",
+ "title": "Lovely flag, wrong mountain",
+ "style": "myth",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "Heroku Architect is a step on the path to Certified Technical Architect.",
+ "beats": [
+  {
+   "say": "Dex climbs to Heroku Architect and plants his flag. Next stop, Technical Architect!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sign": "MYTH: STEP TO CTA",
+   "fx": "snow",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie unfolds a map. Trailhead doesn't list it as a step on that path.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 82,
+     "anim": "idle",
+     "emote": "?",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 54,
+     "scale": 4
+    }
+   ],
+   "sign": "FACT: NOT A STEP",
+   "fx": "snow",
+   "sfx": "error"
+  },
+  {
+   "say": "It's a separate credential. A lovely peak. Different mountain.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70,
+     "scale": 5
+    }
+   ],
+   "sign": "SEPARATE PEAK",
+   "fx": "snow",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex squints across the valley. Zip line?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 54,
+     "scale": 3
+    },
+    {
+     "id": "bucket",
+     "x": 80,
+     "y": 36,
+     "scale": 3,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "snow",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "It depends.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "anim": "sulk",
+     "emote": "...",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "boot",
+     "x": 54,
+     "scale": 3
+    }
+   ],
+   "fx": "snow",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Trailhead's architect overview doesn't list Heroku Architect as a step towards Certified Technical Architect.",
+   "source": "articles/architecture-practice/heroku-architect-certification.md",
+   "evidence": "does not list it as a step towards Certified Technical Architect"
+  },
+  {
+   "claim": "Heroku Architect is a separate credential.",
+   "source": "articles/architecture-practice/heroku-architect-certification.md",
+   "evidence": "Heroku Architect is presented as a separate credential"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/heroku-architect-certification.md",
+   "id": "kt:heroku-architect-certification",
+   "title": "Heroku Architect Certification",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "d5c3a37cf2f91ba4e2a7f581556b8d234f1ca401"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

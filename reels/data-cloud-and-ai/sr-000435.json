@@ -1,0 +1,161 @@
+{
+ "id": "sr-000435",
+ "title": "The dragon keeps the first tent",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex pitches a Query Editor workspace in Data 360. Wrong campsite.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "tent",
+     "x": 58,
+     "scale": 4
+    },
+    {
+     "id": "dragon",
+     "x": 88,
+     "scale": 3
+    }
+   ],
+   "sign": "WRONG CAMPSITE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Each workspace is tied to one data space. He drags the tent. Nothing.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 24,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "tent",
+     "x": 62,
+     "scale": 5,
+     "anim": "shake"
+    }
+   ],
+   "sign": "1 DATA SPACE",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "There's no switching. Close it and create a new one.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "tent",
+     "x": 66,
+     "scale": 4
+    },
+    {
+     "id": "campfire",
+     "x": 90,
+     "scale": 3
+    }
+   ],
+   "sign": "NEW WORKSPACE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex pitches a second tent, at the right site.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "tent",
+     "x": 60,
+     "scale": 4
+    },
+    {
+     "id": "database",
+     "x": 88,
+     "scale": 3
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "The dragon keeps the first.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 16,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "tent",
+     "x": 50,
+     "scale": 4
+    },
+    {
+     "id": "dragon",
+     "x": 80,
+     "scale": 5,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Creating a Query Editor workspace means choosing a data space, which fixes the data its queries can reach.",
+   "source": "articles/data-cloud-and-ai/data-360-query-editor.md",
+   "evidence": "that choice fixes which data the workspace's queries can reach"
+  },
+  {
+   "claim": "If you chose the wrong data space, you close the workspace and create a new one.",
+   "source": "articles/data-cloud-and-ai/data-360-query-editor.md",
+   "evidence": "close the workspace and create a new one rather than switching it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-query-editor.md",
+   "id": "kt:data-360-query-editor",
+   "title": "Data 360 Query Editor",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "051a24df0c717b7bd7144315023b199020d4d8e1"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

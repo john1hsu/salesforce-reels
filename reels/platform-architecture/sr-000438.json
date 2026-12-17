@@ -1,0 +1,169 @@
+{
+ "id": "sr-000438",
+ "title": "Gus works nights too",
+ "style": "myth",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "dex",
+  "archie",
+  "gus"
+ ],
+ "myth": "Moving code to async Apex doubles every governor limit, including DML statements.",
+ "beats": [
+  {
+   "say": "Dex moves his update loop to async Apex, at midnight. Every limit doubles there, right?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 60,
+     "scale": 3
+    },
+    {
+     "id": "server",
+     "x": 84,
+     "scale": 4
+    }
+   ],
+   "sign": "MYTH: ALL DOUBLE",
+   "sfx": "blip"
+  },
+  {
+   "say": "SOQL queries, yes. One hundred becomes two hundred.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 60,
+     "scale": 3
+    },
+    {
+     "id": "database",
+     "x": 82,
+     "scale": 3,
+     "anim": "grow"
+    }
+   ],
+   "sign": "SOQL: 200",
+   "sfx": "coin"
+  },
+  {
+   "say": "DML statements? Still one hundred and fifty.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "shake"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 70,
+     "scale": 5
+    }
+   ],
+   "sign": "FACT: DML 150",
+   "sfx": "error"
+  },
+  {
+   "say": "On update one hundred and fifty-one, a whistle in the dark.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 74,
+     "scale": 4
+    }
+   ],
+   "sign": "UPDATE 151",
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Gus works nights too.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 32,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "anim": "faint",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 54,
+     "scale": 3
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The DML limits are the same in synchronous and asynchronous Apex.",
+   "source": "articles/platform-architecture/dml-statement-limits.md",
+   "evidence": "Both values are the same for synchronous and asynchronous Apex"
+  },
+  {
+   "claim": "The SOQL query limit goes from 100 to 200 in async.",
+   "source": "articles/platform-architecture/dml-statement-limits.md",
+   "evidence": "SOQL query limit, which rises from 100 to 200 in async"
+  },
+  {
+   "claim": "A transaction may issue at most 150 DML statements.",
+   "source": "articles/platform-architecture/dml-statement-limits.md",
+   "evidence": "a transaction may issue at most 150 DML statements"
+  },
+  {
+   "claim": "A loop that updates records one at a time fails on the 151st update.",
+   "source": "articles/platform-architecture/dml-statement-limits.md",
+   "evidence": "a loop that updates records one at a time fails on its 151st"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/dml-statement-limits.md",
+   "id": "kt:dml-statement-limits",
+   "title": "DML Statement Limits",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "c193538239b15fcd4ace3fbc87bd49b610977114"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

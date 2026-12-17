@@ -1,0 +1,187 @@
+{
+ "id": "sr-000444",
+ "title": "The approver was a cactus",
+ "style": "story",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt requests an AgentExchange app. Business justification: I want it.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 64,
+     "y": 42,
+     "scale": 4,
+     "anim": "bob"
+    },
+    {
+     "id": "box",
+     "x": 86,
+     "scale": 3
+    }
+   ],
+   "sign": "REASON: WANT",
+   "sfx": "blip"
+  },
+  {
+   "say": "In this beta, approvers are notified and can install it.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 58,
+     "scale": 4,
+     "anim": "pulse"
+    },
+    {
+     "id": "box",
+     "x": 82,
+     "scale": 4
+    }
+   ],
+   "sign": "BETA",
+   "sfx": "coin"
+  },
+  {
+   "say": "His only approver was deactivated. Still listed, never notified.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 26,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 56,
+     "scale": 4
+    },
+    {
+     "id": "envelope",
+     "x": 80,
+     "y": 38,
+     "scale": 3,
+     "anim": "drop"
+    }
+   ],
+   "sign": "NOTIFIED: 0",
+   "sfx": "error"
+  },
+  {
+   "say": "The list looks staffed. It's a cactus in a hat.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 24,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 66,
+     "scale": 6
+    },
+    {
+     "id": "hat",
+     "x": 66,
+     "y": 48,
+     "scale": 4
+    }
+   ],
+   "fx": "flash",
+   "sfx": "boing"
+  },
+  {
+   "say": "Bolt waits three weeks, and compliments its posture.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 34,
+     "anim": "nod",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 68,
+     "scale": 6
+    },
+    {
+     "id": "hat",
+     "x": 68,
+     "y": 48,
+     "scale": 4
+    },
+    {
+     "id": "calendar",
+     "x": 90,
+     "scale": 2
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Active approvers are notified of an install request.",
+   "source": "articles/devops-and-alm/install-request-approvals.md",
+   "evidence": "gets an in-app notification and an email"
+  },
+  {
+   "claim": "Approvers can install the app for the person who asked.",
+   "source": "articles/devops-and-alm/install-request-approvals.md",
+   "evidence": "designated approvers can install it for them"
+  },
+  {
+   "claim": "The release notes label the feature as beta.",
+   "source": "articles/devops-and-alm/install-request-approvals.md",
+   "evidence": "requesting installs and updates and assigning approvers, as beta"
+  },
+  {
+   "claim": "A deactivated approver stays on the list but stops receiving requests.",
+   "source": "articles/devops-and-alm/install-request-approvals.md",
+   "evidence": "stays on the list but stops receiving requests"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/install-request-approvals.md",
+   "id": "kt:install-request-approvals",
+   "title": "Install Request Approvals",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "9727b5934099b7ba69354a7a2af1a592f83c3538"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

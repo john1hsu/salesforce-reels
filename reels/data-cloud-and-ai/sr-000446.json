@@ -1,0 +1,188 @@
+{
+ "id": "sr-000446",
+ "title": "Her homepage quacks now",
+ "style": "fact",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny clicks one rubber duck online. Once.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "idle",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "duck",
+     "x": 68,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "sign": "CLICKS: 1",
+   "sfx": "blip"
+  },
+  {
+   "say": "Salesforce says ninety-five percent of events clear Data 360's real-time layer in roughly half a second.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "run",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "duck",
+     "x": 66,
+     "scale": 3,
+     "anim": "fly-right",
+     "flip": true
+    },
+    {
+     "id": "clock",
+     "x": 86,
+     "scale": 3
+    }
+   ],
+   "sign": "ABOUT 500 MS",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Now please forget the duck, says Penny. By Friday.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "sweat"
+    },
+    {
+     "id": "bolt",
+     "x": 80,
+     "anim": "idle",
+     "emote": "?",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "duck",
+     "x": 54,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Deletes aren't real time. They take the standard pipeline.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 62,
+     "scale": 4
+    },
+    {
+     "id": "duck",
+     "x": 86,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "DELETES: NOT LIVE",
+   "sfx": "error"
+  },
+  {
+   "say": "Meanwhile, her homepage quacks.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "duck",
+     "x": 14,
+     "scale": 4,
+     "anim": "bob"
+    },
+    {
+     "id": "duck",
+     "x": 86,
+     "scale": 4,
+     "anim": "bob"
+    },
+    {
+     "id": "duck",
+     "x": 22,
+     "y": 38,
+     "scale": 3,
+     "anim": "bob"
+    },
+    {
+     "id": "duck",
+     "x": 78,
+     "y": 38,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce states that 95% of events finish end-to-end ingestion in roughly 500 milliseconds.",
+   "source": "articles/data-cloud-and-ai/data-360-real-time-layer.md",
+   "evidence": "95% of events finish end-to-end ingestion"
+  },
+  {
+   "claim": "The half-second figure applies to real-time layer ingestion.",
+   "source": "articles/data-cloud-and-ai/data-360-real-time-layer.md",
+   "evidence": "in roughly 500 milliseconds under the Sub-Second Real-Time profile"
+  },
+  {
+   "claim": "Deletes aren't processed in real time; they go through the standard pipeline.",
+   "source": "articles/data-cloud-and-ai/data-360-real-time-layer.md",
+   "evidence": "deletes, and old records on upsert, go through the standard pipeline"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-real-time-layer.md",
+   "id": "kt:data-360-real-time-layer",
+   "title": "Data 360 Real-Time Layer",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "b17c9b510f548efa6c394982d71a0ff74165d734"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

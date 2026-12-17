@@ -1,0 +1,171 @@
+{
+ "id": "sr-000441",
+ "title": "Bolt donates a painting",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "museum",
+ "cast": [
+  "bolt",
+  "penny",
+  "ada",
+  "dex"
+ ],
+ "myth": "A site guest who created a record has permission to edit it later.",
+ "beats": [
+  {
+   "say": "As a site guest, Bolt donates a painting. He can always edit it later, right?",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 26,
+     "anim": "enter-left",
+     "emote": "star"
+    },
+    {
+     "id": "penny",
+     "x": 84,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "painting",
+     "x": 56,
+     "scale": 4
+    }
+   ],
+   "sign": "MYTH: GUESTS EDIT",
+   "sfx": "blip"
+  },
+  {
+   "say": "No. Guest permissions stop at read and create.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 80,
+     "anim": "shake",
+     "emote": "?",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 54,
+     "scale": 4
+    }
+   ],
+   "sign": "FACT: NO EDITING",
+   "sfx": "error"
+  },
+  {
+   "say": "It isn't even his. Salesforce gives new guest records to a default owner.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 26,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 82,
+     "anim": "sulk",
+     "emote": "...",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 54,
+     "scale": 4
+    }
+   ],
+   "sign": "OWNER: NOT BOLT",
+   "sfx": "coin"
+  },
+  {
+   "say": "So it hangs exactly as painted.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 24,
+     "anim": "idle",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "painting",
+     "x": 50,
+     "y": 36,
+     "scale": 5
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "It's Dex. With three nostrils.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 22,
+     "anim": "faint",
+     "emote": "!"
+    },
+    {
+     "id": "bolt",
+     "x": 84,
+     "anim": "cheer",
+     "emote": "heart",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "painting",
+     "x": 50,
+     "y": 36,
+     "scale": 5,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Guest profiles can only have Read and Create object permissions.",
+   "source": "articles/security-and-sharing/guest-user-record-access.md",
+   "evidence": "only Read and Create object permissions remain available"
+  },
+  {
+   "claim": "New records created by guests are assigned to a designated default owner, never to the guest.",
+   "source": "articles/security-and-sharing/guest-user-record-access.md",
+   "evidence": "so the guest user never ends up owning data"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/guest-user-record-access.md",
+   "id": "kt:guest-user-record-access",
+   "title": "Guest User Record Access",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "b7bcb1c095555e8183fe9a979ed710261fbcfc94"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

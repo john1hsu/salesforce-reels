@@ -1,0 +1,164 @@
+{
+ "id": "sr-000437",
+ "title": "Dinner from the neighbour's fridge",
+ "style": "humor",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex owns no food. He just opens the neighbour's fridge.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "enter-left",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "fridge",
+     "x": 70,
+     "scale": 6
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "That's data virtualization. Salesforce reads outside data live, and keeps no copy.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 58,
+     "y": 36,
+     "scale": 3,
+     "anim": "bob"
+    },
+    {
+     "id": "database",
+     "x": 84,
+     "scale": 4
+    }
+   ],
+   "sign": "LIVE, NO COPY",
+   "sfx": "coin"
+  },
+  {
+   "say": "Always fresh. Then the neighbour's power goes out.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "fridge",
+     "x": 70,
+     "scale": 6
+    }
+   ],
+   "fx": "dark",
+   "sfx": "zap"
+  },
+  {
+   "say": "There's no cache, so the outage lands on you.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "fridge",
+     "x": 70,
+     "scale": 6
+    },
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 58,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "CACHE: NONE",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie saved one emergency cookie. Dex licks the window.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 22,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 80,
+     "anim": "shake",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "cookie",
+     "x": 46,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With data virtualization, Salesforce reads external data in real time and keeps no copy to reconcile.",
+   "source": "articles/integration/data-virtualization.md",
+   "evidence": "there is no copy to reconcile between Salesforce and the external system"
+  },
+  {
+   "claim": "There is no cache, so a source outage reaches users directly.",
+   "source": "articles/integration/data-virtualization.md",
+   "evidence": "There is no cache. A source outage surfaces directly to users"
+  },
+  {
+   "claim": "The guide suggests keeping a small replicated fallback for a few critical fields.",
+   "source": "articles/integration/data-virtualization.md",
+   "evidence": "keep a small replicated fallback for a few critical fields"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/data-virtualization.md",
+   "id": "kt:data-virtualization",
+   "title": "Data Virtualization",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "ce9a729c2280ca695d5144508c81520955ecdd6e"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

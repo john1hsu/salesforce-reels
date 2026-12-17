@@ -1,0 +1,178 @@
+{
+ "id": "sr-000439",
+ "title": "Opted out, still at the buffet",
+ "style": "fact",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "penny",
+  "archie",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "In Engagement Studio, someone opts out of marketing emails. Do they leave the program?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "scale": 4
+    },
+    {
+     "id": "door",
+     "x": 84,
+     "scale": 4
+    }
+   ],
+   "sign": "OPTED OUT",
+   "sfx": "blip"
+  },
+  {
+   "say": "Nope. They keep walking through it, step by step.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 24,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "anim": "idle",
+     "emote": "?",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "boot",
+     "x": 44,
+     "scale": 2,
+     "anim": "bob"
+    },
+    {
+     "id": "boot",
+     "x": 60,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sign": "STILL IN PROGRAM",
+   "sfx": "coin"
+  },
+  {
+   "say": "They just don't get its marketing emails.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 60,
+     "y": 40,
+     "scale": 4,
+     "anim": "fly-right"
+    },
+    {
+     "id": "stop",
+     "x": 82,
+     "scale": 4
+    }
+   ],
+   "sign": "EMAILS: 0",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Picture Bolt at a buffet. He visits every dish.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 24,
+     "anim": "run",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "soup",
+     "x": 48,
+     "scale": 3
+    },
+    {
+     "id": "pizza",
+     "x": 68,
+     "scale": 3
+    },
+    {
+     "id": "cake",
+     "x": 88,
+     "scale": 3
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Zero food. Excellent step count.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 70,
+     "scale": 4,
+     "anim": "bob"
+    }
+   ],
+   "sign": "STEPS: ALL",
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A prospect who opted out keeps moving through an engagement program but doesn't get its marketing emails.",
+   "source": "articles/clouds-and-products/engagement-studio.md",
+   "evidence": "an opted-out prospect keeps moving through the program"
+  },
+  {
+   "claim": "An opted-out prospect doesn't get the program's marketing emails.",
+   "source": "articles/clouds-and-products/engagement-studio.md",
+   "evidence": "but does not get its marketing emails"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/engagement-studio.md",
+   "id": "kt:engagement-studio",
+   "title": "Engagement Studio",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "abf3ef31a1bc7757fb5232865fe2030eee066b06"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

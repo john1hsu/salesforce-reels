@@ -1093,6 +1093,140 @@
     ".....kyk.....",
     "......k......"
    ]
+  },
+  {
+   "id": "tent",
+   "description": "Orange camping tent with an open flap",
+   "palette": {
+    "k": "#1a1c2c",
+    "o": "#f28c28",
+    "d": "#c4621a",
+    "i": "#3d2418",
+    "y": "#f6c945"
+   },
+   "rows": [
+    ".......k........",
+    "......kkk.......",
+    ".....kookk......",
+    "....koookdk.....",
+    "....koookdk.....",
+    "...koookidkk....",
+    "...koookiidk....",
+    "..koookiiiddk...",
+    "..koookiiiddk...",
+    ".koookiiiiiddk..",
+    ".koookiiiiiddk..",
+    "koookiiiiiiiddk.",
+    "kkkkkkkkkkkkkkky"
+   ]
+  },
+  {
+   "id": "fridge",
+   "description": "Tall two-door fridge with a magnet",
+   "palette": {
+    "k": "#1a1c2c",
+    "w": "#eaf4f7",
+    "s": "#b9cad6",
+    "g": "#7d8a99",
+    "r": "#e23b3b"
+   },
+   "rows": [
+    ".kkkkkkkkk.",
+    "kwwwwwwwssk",
+    "kwgwwwwwssk",
+    "kwgwwwrwssk",
+    "kwgwwwwwssk",
+    "kwwwwwwwssk",
+    "kkkkkkkkkkk",
+    "kwwwwwwwssk",
+    "kwgwwwwwssk",
+    "kwgwwwwwssk",
+    "kwgwwwwwssk",
+    "kwgwwwwwssk",
+    "kwwwwwwwssk",
+    "kwwwwwwwssk",
+    "kwwwwwwwssk",
+    "kkkkkkkkkkk",
+    ".kk.....kk."
+   ]
+  },
+  {
+   "id": "tag",
+   "description": "Yellow label tag on a string",
+   "palette": {
+    "k": "#1a1c2c",
+    "y": "#f6c945",
+    "d": "#c98d2a",
+    "w": "#f4f4f4"
+   },
+   "rows": [
+    "ww............",
+    "..w...kkkkkkkk",
+    "...w.kyyyyyyyk",
+    "...wkyyyyyyyyk",
+    "...kyywykkkkyk",
+    "...kywkwyyyyyk",
+    "...kyywykkkyyk",
+    "....kyyyyyyyyk",
+    ".....kdddddddk",
+    "......kkkkkkkk"
+   ]
+  },
+  {
+   "id": "duck",
+   "description": "Yellow rubber duck",
+   "palette": {
+    "k": "#1a1c2c",
+    "y": "#f6c945",
+    "d": "#d99a2b",
+    "o": "#f2662b",
+    "w": "#f4f4f4"
+   },
+   "rows": [
+    "...kkkk......",
+    "..kyyyyk.....",
+    ".kyykwyyk....",
+    "ooyykkyyk....",
+    "oooyyyyyk...k",
+    ".okyyyyk...ky",
+    "..kyyyyykkkyk",
+    ".kyyyyyyyyyyk",
+    ".kyyyddddyyyk",
+    ".kyyyyddyyyyk",
+    ".kdyyyyyyyydk",
+    "..kdddddddk..",
+    "...kkkkkkk..."
+   ]
+  },
+  {
+   "id": "painting",
+   "description": "Wobbly portrait in a gold frame",
+   "palette": {
+    "k": "#1a1c2c",
+    "g": "#d9a62b",
+    "b": "#8fc7e8",
+    "h": "#d98a2b",
+    "s": "#f1c59b",
+    "r": "#e23b3b",
+    "n": "#3e9e5f"
+   },
+   "rows": [
+    "kkkkkkkkkkkkk",
+    "kgggggggggggk",
+    "kgbbhbhbhbbgk",
+    "kgbbhhhhhbbgk",
+    "kgbbsssssbbgk",
+    "kgbbskssksbgk",
+    "kgbbsssssbbgk",
+    "kgbbkskskbbgk",
+    "kgbbsssssbbgk",
+    "kgbbbrrrsbbgk",
+    "kgbbbsssbbbgk",
+    "kgbnnnnnnnbgk",
+    "kgnnnnnnnnngk",
+    "kgggggggggggk",
+    "kkkkkkkkkkkkk"
+   ]
   }
  ]
 }

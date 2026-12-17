@@ -138,11 +138,12 @@
    "title": "Event Monitoring",
    "domain": "security-and-sharing",
    "release": "Winter '27",
-   "blob": "a4e2b62b03db77d1d99d4b8f4e22a30316affc72"
+   "blob": "71745955c4ab93f3aeddff460e7822e3d22691b5"
   }
  ],
- "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
  "verified_release": "Winter '27",
  "created": "2026-12-12",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-17"
 }

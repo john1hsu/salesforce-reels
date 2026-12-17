@@ -1,0 +1,169 @@
+{
+ "id": "sr-000436",
+ "title": "Penny hands in the textbook",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "Salesforce publishes a DPIA document, so the customer's own DPIA is already done.",
+ "beats": [
+  {
+   "say": "Penny's risk assessment is due. She prints Salesforce's D-P-I-A document. Homework done!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "printer",
+     "x": 60,
+     "scale": 4
+    },
+    {
+     "id": "scroll",
+     "x": 86,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: ALL DONE",
+   "sfx": "blip"
+  },
+  {
+   "say": "That document only helps you write your own.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "anim": "idle",
+     "emote": "?",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 53,
+     "scale": 4
+    }
+   ],
+   "sign": "FACT: YOU WRITE IT",
+   "sfx": "error"
+  },
+  {
+   "say": "Under G-D-P-R, you're the controller. The job is yours.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68,
+     "scale": 5
+    }
+   ],
+   "sign": "CONTROLLER: YOU",
+   "sfx": "coin"
+  },
+  {
+   "say": "And it's due before high-risk processing starts.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 62,
+     "scale": 4
+    },
+    {
+     "id": "clock",
+     "x": 86,
+     "scale": 3,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "DUE: BEFORE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny handed in the textbook. With her name on it.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "archie",
+     "x": 80,
+     "anim": "faint",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 54,
+     "scale": 4
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce's DPIA document is there to help customers complete their own DPIAs.",
+   "source": "articles/public-sector-and-compliance/data-protection-impact-assessment.md",
+   "evidence": "a question-and-answer document to help customers fill in their own DPIAs"
+  },
+  {
+   "claim": "The customer is the controller for the data in its org, so the DPIA is the customer's job.",
+   "source": "articles/public-sector-and-compliance/data-protection-impact-assessment.md",
+   "evidence": "the customer is the controller for the data in its org"
+  },
+  {
+   "claim": "A DPIA must be completed before processing that is likely to be high risk starts.",
+   "source": "articles/public-sector-and-compliance/data-protection-impact-assessment.md",
+   "evidence": "it starts processing that is likely to result in a high risk"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/data-protection-impact-assessment.md",
+   "id": "kt:data-protection-impact-assessment",
+   "title": "Data Protection Impact Assessment (DPIA)",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "6591e9b79e04aadf36c48a7be563f46ed0a8f734"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}

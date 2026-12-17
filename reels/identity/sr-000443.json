@@ -1,0 +1,183 @@
+{
+ "id": "sr-000443",
+ "title": "The doorman's diary",
+ "style": "humor",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "gus",
+  "dex",
+  "penny",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "As identity provider, Salesforce keeps a doorman's diary of sign-on attempts.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 28,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 62,
+     "scale": 4
+    },
+    {
+     "id": "scroll",
+     "x": 86,
+     "scale": 3,
+     "anim": "bob"
+    }
+   ],
+   "sign": "DEAR DIARY",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex. Invalid signature. He used crayon.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 24,
+     "anim": "shake"
+    },
+    {
+     "id": "dex",
+     "x": 80,
+     "anim": "idle",
+     "emote": "sweat",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "scale": 4
+    }
+   ],
+   "sign": "INVALIDSIGNATURE",
+   "sfx": "error"
+  },
+  {
+   "say": "Penny. No access. She said it was a quick one.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 24,
+     "anim": "shake"
+    },
+    {
+     "id": "penny",
+     "x": 80,
+     "anim": "jump",
+     "emote": "anger",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 52,
+     "scale": 4
+    }
+   ],
+   "sign": "NOACCESS",
+   "sfx": "error"
+  },
+  {
+   "say": "Bolt. No federation ID. He offered a banana.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 24,
+     "anim": "idle",
+     "emote": "?"
+    },
+    {
+     "id": "bolt",
+     "x": 80,
+     "anim": "nod",
+     "emote": "heart",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 52,
+     "scale": 3
+    }
+   ],
+   "sign": "NOUSERFEDID",
+   "sfx": "boing"
+  },
+  {
+   "say": "The Setup page shows only the last fifty. The doorman has seen things.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 66,
+     "scale": 5
+    },
+    {
+     "id": "coffee",
+     "x": 88,
+     "scale": 2
+    }
+   ],
+   "sign": "LAST 50 ONLY",
+   "fx": "dark",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Each entry in the log captures one attempt to reach an app through Salesforce, successful or not.",
+   "source": "articles/identity/identity-provider-event-log.md",
+   "evidence": "Each entry captures one attempt by a user to reach a service provider"
+  },
+  {
+   "claim": "The codes include InvalidSignature for a wrong SAML signature, and NoAccess for a user without access.",
+   "source": "articles/identity/identity-provider-event-log.md",
+   "evidence": "NoAccess means the user lacks access to that service provider"
+  },
+  {
+   "claim": "NoUserFedId means the user has no Federation Identifier when the app expects one.",
+   "source": "articles/identity/identity-provider-event-log.md",
+   "evidence": "NoUserFedId means the user has no Federation Identifier"
+  },
+  {
+   "claim": "The Setup page shows only the 50 most recent attempts.",
+   "source": "articles/identity/identity-provider-event-log.md",
+   "evidence": "shows only the 50 most recent login attempts"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/identity-provider-event-log.md",
+   "id": "kt:identity-provider-event-log",
+   "title": "Identity Provider Event Log",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "4b4ea7c193126ca9330d5ecfdca046ec1f23523b"
+  }
+ ],
+ "source_commit": "0ef75f4ea86be645ad16a00c2833a19b21665929",
+ "verified_release": "Winter '27",
+ "created": "2026-12-17",
+ "status": "active"
+}
