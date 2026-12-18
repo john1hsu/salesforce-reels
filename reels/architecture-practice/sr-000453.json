@@ -1,0 +1,164 @@
+{
+ "id": "sr-000453",
+ "title": "Two teams, one cutover",
+ "style": "story",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "archie",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Two hybrid projects: sign off scope and design, then build in sprints.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 66,
+     "scale": 4
+    },
+    {
+     "id": "calendar",
+     "x": 66,
+     "y": 46
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Team Water-Scrum-Fall saves integration and testing for one final phase.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 64
+    },
+    {
+     "id": "box",
+     "x": 64,
+     "y": 60
+    }
+   ],
+   "sign": "TEST: AT THE END",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Team Waterfall-Agile tests alongside the build, sprint by sprint.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 64,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "TEST: EVERY SPRINT",
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "Guess whose integration bugs surface only near cutover?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 58,
+     "anim": "pulse"
+    },
+    {
+     "id": "bug",
+     "x": 74,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: 'It depends. Mostly on when you test.'",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "tree",
+     "x": 82
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "On Salesforce projects the usual hybrid shape is to agree scope and design first, then configure and build in sprints.",
+   "source": "articles/architecture-practice/hybrid-delivery.md",
+   "evidence": "agree scope and design first, then configure and build in sprints"
+  },
+  {
+   "claim": "Water-Scrum-Fall leaves integration and testing to a final phase.",
+   "source": "articles/architecture-practice/hybrid-delivery.md",
+   "evidence": "Water-Scrum-Fall leaves integration and testing to a final phase"
+  },
+  {
+   "claim": "Waterfall-Agile tests alongside the build.",
+   "source": "articles/architecture-practice/hybrid-delivery.md",
+   "evidence": "Waterfall-Agile tests alongside the build"
+  },
+  {
+   "claim": "That choice decides whether integration defects can surface during the sprints or only near cutover.",
+   "source": "articles/architecture-practice/hybrid-delivery.md",
+   "evidence": "whether integration defects can surface during the sprints or only near cutover"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/hybrid-delivery.md",
+   "id": "kt:hybrid-delivery",
+   "title": "Hybrid Delivery",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "0638e30b804ce5e8df4ae975a56be873cb417e19"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

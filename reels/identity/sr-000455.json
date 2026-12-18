@@ -1,0 +1,165 @@
+{
+ "id": "sr-000455",
+ "title": "Passkey is not a master key",
+ "style": "myth",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "hotel-lobby",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "myth": "A passkey registered on one device works on any device you log in from.",
+ "beats": [
+  {
+   "say": "Dex checks in with a brand new laptop. 'My passkey works everywhere, right?'",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 52
+    },
+    {
+     "id": "computer",
+     "x": 72,
+     "y": 56
+    }
+   ],
+   "sign": "MYTH: ANY DEVICE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Busted. A passkey works only on the device where it was registered.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 50,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Like a hotel key card: wrong room, no entry.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 64,
+     "scale": 4
+    },
+    {
+     "id": "lock",
+     "x": 64,
+     "y": 54
+    }
+   ],
+   "fx": "shake",
+   "sfx": "boing"
+  },
+  {
+   "say": "So Salesforce recommends every user register at least two methods.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 36,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 62,
+     "y": 48,
+     "anim": "bob"
+    },
+    {
+     "id": "phone",
+     "x": 76,
+     "y": 52,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FACT: 2+ METHODS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Ada has three. Sip.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "idle",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 64,
+     "y": 52
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A passkey works only on the device where it was registered.",
+   "source": "articles/identity/identity-verification.md",
+   "evidence": "it works only on the device where it was registered"
+  },
+  {
+   "claim": "Salesforce recommends that every user register at least two verification methods as a fallback.",
+   "source": "articles/identity/identity-verification.md",
+   "evidence": "every user register at least two methods as a fallback"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/identity-verification.md",
+   "id": "kt:identity-verification",
+   "title": "Identity Verification",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "8ffd216c844a5db5387c76f20043553ddc758192"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

@@ -1,0 +1,151 @@
+{
+ "id": "sr-000463",
+ "title": "Kickoff meets the automatic stay",
+ "style": "fact",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "hotel-lobby",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's agency awards its Salesforce project. Kickoff: Monday!",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 32,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 68,
+     "y": 46
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Then a losing vendor protests to the Government Accountability Office.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 46,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "That protest triggers an automatic stay. Everything waits.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50,
+     "scale": 4
+    }
+   ],
+   "sign": "AUTO STAY",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "A protest at the Court of Federal Claims doesn't trigger one.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 66,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Leave slack between award and kickoff. Penny reschedules, grudgingly.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "anger"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "y": 46,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A vendor that objects to an award can protest to the buying agency, the GAO or the Court of Federal Claims.",
+   "source": "articles/public-sector-and-compliance/government-procurement.md",
+   "evidence": "can protest to the buying agency, the Government Accountability Office (GAO)"
+  },
+  {
+   "claim": "A GAO protest triggers an automatic stay; a court protest does not.",
+   "source": "articles/public-sector-and-compliance/government-procurement.md",
+   "evidence": "A GAO protest triggers an automatic stay; a court protest does not"
+  },
+  {
+   "claim": "Because a GAO protest brings an automatic stay, leave slack between the planned award and project kickoff.",
+   "source": "articles/public-sector-and-compliance/government-procurement.md",
+   "evidence": "leave slack between the planned award and project kickoff"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/government-procurement.md",
+   "id": "kt:government-procurement",
+   "title": "Government Procurement",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "564a5d5f4d7f757abc16ebe337550458f0b52d78"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

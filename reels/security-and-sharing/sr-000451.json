@@ -1,0 +1,149 @@
+{
+ "id": "sr-000451",
+ "title": "The mailroom has no X-ray",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "myth": "Salesforce scans every uploaded file for malware.",
+ "beats": [
+  {
+   "say": "Penny assumes Salesforce scans every uploaded file for malware.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 66,
+     "anim": "drop"
+    },
+    {
+     "id": "envelope",
+     "x": 80,
+     "y": 50,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "MYTH: AUTO SCAN",
+   "sfx": "blip"
+  },
+  {
+   "say": "Busted. The platform doesn't scan stored files for malicious content.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 50,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "So Ada picks the recommended setting, Download. The file is always downloaded, never run.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 64,
+     "y": 56
+    },
+    {
+     "id": "shield",
+     "x": 82,
+     "anim": "grow"
+    }
+   ],
+   "sign": "FACT: DOWNLOAD",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Antivirus belongs on your own endpoints. Ada sips. The mailroom stays boring.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 44,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 58,
+     "y": 52,
+     "anim": "bob"
+    },
+    {
+     "id": "box",
+     "x": 80
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The platform does not scan stored files for malicious content.",
+   "source": "articles/security-and-sharing/file-upload-and-download-security.md",
+   "evidence": "the platform does not scan stored files for malicious content"
+  },
+  {
+   "claim": "Download is the recommended behavior: the file is always downloaded, whatever its type.",
+   "source": "articles/security-and-sharing/file-upload-and-download-security.md",
+   "evidence": "the file is always downloaded, whatever its type"
+  },
+  {
+   "claim": "Salesforce points customers to antivirus on their own endpoints.",
+   "source": "articles/security-and-sharing/file-upload-and-download-security.md",
+   "evidence": "points customers to antivirus on their own endpoints"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/file-upload-and-download-security.md",
+   "id": "kt:file-upload-and-download-security",
+   "title": "File Upload and Download Security",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "88cfc8f9d4621694879b9d3b044bb4597a0234fb"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

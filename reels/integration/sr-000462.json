@@ -1,0 +1,160 @@
+{
+ "id": "sr-000462",
+ "title": "Spaghetti is for lunch",
+ "style": "humor",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex wires every app directly to every other one.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "run",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 56
+    },
+    {
+     "id": "server",
+     "x": 74
+    },
+    {
+     "id": "server",
+     "x": 90
+    }
+   ],
+   "fx": "shake",
+   "sfx": "zap"
+  },
+  {
+   "say": "MuleSoft calls point-to-point integration spaghetti code that doesn't scale.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "soup",
+     "x": 66,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "SPAGHETTI",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie's fix: a service bus. Each system talks only to the bus.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 62,
+     "scale": 4
+    },
+    {
+     "id": "car",
+     "x": 62,
+     "y": 48,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "ONE BUS",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Change one app, and the other integrations don't break.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 32,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 62,
+     "anim": "pulse"
+    },
+    {
+     "id": "shield",
+     "x": 80
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex still makes spaghetti. For lunch.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "soup",
+     "x": 64
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "MuleSoft describes point-to-point integration as spaghetti code that does not scale.",
+   "source": "articles/integration/enterprise-service-bus.md",
+   "evidence": "which MuleSoft describes as spaghetti code that does not scale"
+  },
+  {
+   "claim": "With an ESB, each system talks only to the bus.",
+   "source": "articles/integration/enterprise-service-bus.md",
+   "evidence": "because each system talks only to the bus"
+  },
+  {
+   "claim": "Changing one application does not break the rest of the integrations.",
+   "source": "articles/integration/enterprise-service-bus.md",
+   "evidence": "changing one application does not break the rest of the integrations"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/enterprise-service-bus.md",
+   "id": "kt:enterprise-service-bus",
+   "title": "Enterprise Service Bus",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "88e6c38e2c9b669b7d2f1564ba93eb86aaeda288"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

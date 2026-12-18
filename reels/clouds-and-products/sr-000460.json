@@ -1,0 +1,160 @@
+{
+ "id": "sr-000460",
+ "title": "Unplug the old billing by Friday",
+ "style": "story",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's utility gets Energy and Utilities Cloud. 'Unplug the old billing system by Friday!'",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Archie winces. It isn't a billing engine.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "shake",
+     "emote": "sweat",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "sign": "NOT BILLING",
+   "sfx": "error"
+  },
+  {
+   "say": "It's a layer that connects your existing billing, metering and customer information systems.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 64,
+     "scale": 4
+    },
+    {
+     "id": "server",
+     "x": 86
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "zap"
+  },
+  {
+   "say": "So integration design is core to every project.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 62,
+     "y": 44,
+     "anim": "spin"
+    },
+    {
+     "id": "server",
+     "x": 80
+    }
+   ],
+   "sign": "INTEGRATE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Penny plugs everything back in. Quietly.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 44,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 70,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Energy and Utilities Cloud is not a billing engine.",
+   "source": "articles/clouds-and-products/energy-and-utilities-cloud.md",
+   "evidence": "E&U Cloud is not a billing engine"
+  },
+  {
+   "claim": "It is positioned as a layer that connects existing billing, metering, customer information, outage and asset systems rather than replacing them.",
+   "source": "articles/clouds-and-products/energy-and-utilities-cloud.md",
+   "evidence": "connects existing billing, metering, customer information (CIS), outage and asset systems"
+  },
+  {
+   "claim": "Integration design is a core part of every Energy and Utilities Cloud project.",
+   "source": "articles/clouds-and-products/energy-and-utilities-cloud.md",
+   "evidence": "integration design is a core part of every project"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/energy-and-utilities-cloud.md",
+   "id": "kt:energy-and-utilities-cloud",
+   "title": "Energy and Utilities Cloud",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "9fce7f021c7cd585232c40ef0611461fc8b399aa"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

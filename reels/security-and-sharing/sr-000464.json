@@ -1,0 +1,150 @@
+{
+ "id": "sr-000464",
+ "title": "Boarding passes for a million customers",
+ "style": "humor",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "bolt",
+  "penny",
+  "archie",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "High-volume site users: thousands to millions of customers, and not one role among them.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "idle"
+    },
+    {
+     "id": "penny",
+     "x": 56,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 82,
+     "y": 40
+    }
+   ],
+   "sign": "ROLES: NONE",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny suggests a sharing rule. Archie: 'Not for these users.'",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "shake",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Sharing sets work like boarding passes: the record's account must match the user's.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 56,
+     "y": 50,
+     "anim": "bob"
+    },
+    {
+     "id": "plane",
+     "x": 82,
+     "y": 40
+    }
+   ],
+   "sign": "MATCH = ACCESS",
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "Matching account or contact? Board. No match? Wave from the gate.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "anim": "sulk",
+     "emote": "...",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 50,
+     "y": 30,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "None of the high-volume licenses supports roles.",
+   "source": "articles/security-and-sharing/high-volume-experience-cloud-users.md",
+   "evidence": "none of these licenses supports roles"
+  },
+  {
+   "claim": "High-volume users can't be included in owner-based sharing rules.",
+   "source": "articles/security-and-sharing/high-volume-experience-cloud-users.md",
+   "evidence": "They can't be included in owner-based sharing rules"
+  },
+  {
+   "claim": "A sharing set mapping matches a lookup on the target record, such as a case's account, to the user's account or contact.",
+   "source": "articles/security-and-sharing/high-volume-experience-cloud-users.md",
+   "evidence": "matches a lookup on the target record"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/high-volume-experience-cloud-users.md",
+   "id": "kt:high-volume-experience-cloud-users",
+   "title": "High-Volume Experience Cloud Users",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "73e658c7c8008ef3c0900d6311cde8f6751b6b1e"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

@@ -1,0 +1,160 @@
+{
+ "id": "sr-000448",
+ "title": "Campaign awards night",
+ "style": "humor",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "penny",
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Awards night: which campaign won the deal? Penny opens the envelope.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 62,
+     "y": 58,
+     "anim": "bob"
+    },
+    {
+     "id": "trophy",
+     "x": 80
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "blip"
+  },
+  {
+   "say": "Primary Campaign Source, the default model, gives one campaign all the credit.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 26,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 62,
+     "scale": 5,
+     "anim": "grow"
+    }
+   ],
+   "sign": "100% CREDIT",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Dex objects. 'The webinar helped too!'",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 70,
+     "anim": "shake",
+     "emote": "anger",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 46
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "Extra models add First Touch, Last Touch and Even Distribution.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 66,
+     "scale": 4
+    },
+    {
+     "id": "chart",
+     "x": 66,
+     "y": 50
+    }
+   ],
+   "sign": "FIRST LAST EVEN",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie judges: 'It depends on the model.'",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "nod",
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 82,
+     "anim": "faint",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 20
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Primary Campaign Source is the default model and gives 100% credit to the campaign in the opportunity's Primary Campaign Source field.",
+   "source": "articles/data-model/campaign-influence.md",
+   "evidence": "is the default model: it gives 100% credit to the campaign"
+  },
+  {
+   "claim": "First Touch, Last Touch and Even Distribution come with Additional Campaign Influence Models.",
+   "source": "articles/data-model/campaign-influence.md",
+   "evidence": "Even Distribution come with Additional Campaign Influence Models"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/campaign-influence.md",
+   "id": "kt:campaign-influence",
+   "title": "Customizable Campaign Influence",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "b7f66a22d4d90a20b018489f8579c9fb37fd5588"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

@@ -1,0 +1,140 @@
+{
+ "id": "sr-000454",
+ "title": "What if the discount were bigger",
+ "style": "fact",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "city-night",
+ "cast": [
+  "penny",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny wonders: what if this deal's discount were bigger?",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 66,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "The Einstein Discovery API handles that with RecordOverrides: real record IDs, with some field values changed.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 66,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 30,
+     "y": 56
+    }
+   ],
+   "sign": "WHAT IF?",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt returns the prediction plus up to three suggested improvements.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 66,
+     "anim": "nod",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 48,
+     "y": 40,
+     "anim": "grow"
+    }
+   ],
+   "sign": "TIPS: 1 TO 3",
+   "sfx": "coin"
+  },
+  {
+   "say": "Penny asks if it can also predict Friday. It cannot.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "heart"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "anim": "shake",
+     "emote": "...",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 44
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "RecordOverrides input takes record IDs with optional override rows, for what-if scoring that changes some field values.",
+   "source": "articles/integration/einstein-discovery-rest-api.md",
+   "evidence": "record IDs with optional override rows"
+  },
+  {
+   "claim": "What-if scoring with RecordOverrides changes some field values.",
+   "source": "articles/integration/einstein-discovery-rest-api.md",
+   "evidence": "scoring that changes some field values"
+  },
+  {
+   "claim": "The maxPrescriptions setting returns 1 to 3 improvements.",
+   "source": "articles/integration/einstein-discovery-rest-api.md",
+   "evidence": "maxPrescriptions returns 1 to 3 improvements"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/einstein-discovery-rest-api.md",
+   "id": "kt:einstein-discovery-rest-api",
+   "title": "Einstein Discovery REST API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "5fd38ab8d5181a3127e07dbc722bc5cb21df100a"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

@@ -1,0 +1,152 @@
+{
+ "id": "sr-000447",
+ "title": "Penny's cart of forty cases",
+ "style": "humor",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "supermarket",
+ "cast": [
+  "penny",
+  "ada",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Penny ticks forty cases in a list view. 'All at once? Just a quick one.'",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "cart",
+     "x": 68,
+     "scale": 4
+    },
+    {
+     "id": "box",
+     "x": 68,
+     "y": 62,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Since Winter twenty-seven, a mass quick action can open a screen flow right there.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 54,
+     "y": 56
+    }
+   ],
+   "sign": "WINTER '27",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "The flow receives every selected Id, in a text collection named ids.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 30,
+     "anim": "fly-right"
+    },
+    {
+     "id": "tag",
+     "x": 50,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "INPUT: ids",
+   "sfx": "coin"
+  },
+  {
+   "say": "Ada sets it up without putting her mug down.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 36,
+     "anim": "idle"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "anim": "cheer",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 50,
+     "y": 52,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Starting in Winter '27, an admin can set up a mass quick action on a list view that launches a screen flow.",
+   "source": "articles/automation/bulk-screen-flows-from-list-views.md",
+   "evidence": "Starting in Winter '27, an admin can set up a mass quick action"
+  },
+  {
+   "claim": "The flow receives every selected record Id.",
+   "source": "articles/automation/bulk-screen-flows-from-list-views.md",
+   "evidence": "The flow receives every selected record Id"
+  },
+  {
+   "claim": "The flow declares a text collection input variable named ids.",
+   "source": "articles/automation/bulk-screen-flows-from-list-views.md",
+   "evidence": "a text collection input variable named ids"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/bulk-screen-flows-from-list-views.md",
+   "id": "kt:bulk-screen-flows-from-list-views",
+   "title": "Bulk Screen Flows from List Views",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "54f2beb379e5ba7771a956f1d7824bc4d551129c"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

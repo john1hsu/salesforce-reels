@@ -1,0 +1,137 @@
+{
+ "id": "sr-000452",
+ "title": "Relay race of the jobs",
+ "style": "fact",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "GitHub Actions jobs are like sprinters: by default, they all run in parallel.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    },
+    {
+     "id": "bolt",
+     "x": 62,
+     "anim": "run"
+    }
+   ],
+   "sign": "PARALLEL",
+   "fx": "flash",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Want a relay instead? The needs key makes one job wait for another.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "talk"
+    },
+    {
+     "id": "bolt",
+     "x": 74,
+     "anim": "idle",
+     "emote": "zzz",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "NEEDS:",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex's test job stumbles at the line.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 46,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 66,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "So the deploy job waiting on it is skipped, unless an if condition says otherwise.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "anim": "sulk",
+     "emote": "...",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "sign": "SKIPPED",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "GitHub Actions jobs run in parallel by default.",
+   "source": "articles/devops-and-alm/github-actions.md",
+   "evidence": "Jobs run in parallel by default"
+  },
+  {
+   "claim": "The needs key makes one job wait for another.",
+   "source": "articles/devops-and-alm/github-actions.md",
+   "evidence": "The needs key makes one job wait for another"
+  },
+  {
+   "claim": "If a needed job fails, the dependent jobs are skipped unless an if condition says otherwise.",
+   "source": "articles/devops-and-alm/github-actions.md",
+   "evidence": "the dependent jobs are skipped unless an if condition says otherwise"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/github-actions.md",
+   "id": "kt:github-actions",
+   "title": "GitHub Actions",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "e421987e328487f4bc146761fab474969e42007d"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

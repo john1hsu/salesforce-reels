@@ -1,0 +1,143 @@
+{
+ "id": "sr-000450",
+ "title": "Privacy review after liftoff",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "A federal agency can write its privacy impact assessment after the new system goes live.",
+ "beats": [
+  {
+   "say": "Dex preps a launch: an agency org holding data about the public. 'Privacy review? After liftoff.'",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 72,
+     "scale": 4
+    }
+   ],
+   "sign": "MYTH: PIA LATER",
+   "sfx": "blip"
+  },
+  {
+   "say": "Busted. Under Section two-oh-eight, the privacy impact assessment comes first.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 76,
+     "anim": "sulk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 52,
+     "y": 54,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Before an agency builds or buys that IT, not after.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 26,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 52,
+     "scale": 4
+    },
+    {
+     "id": "rocket",
+     "x": 80
+    }
+   ],
+   "sign": "FACT: PIA FIRST",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "And the finished assessment must be made public.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 34,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 64,
+     "y": 50,
+     "anim": "rise"
+    },
+    {
+     "id": "rocket",
+     "x": 84
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Section 208 of the E-Government Act requires agencies to run and publish privacy impact assessments.",
+   "source": "articles/public-sector-and-compliance/e-government-act.md",
+   "evidence": "requires agencies to run and publish privacy impact assessments"
+  },
+  {
+   "claim": "A PIA is required before an agency develops or procures IT that collects, maintains or disseminates identifiable information about the public.",
+   "source": "articles/public-sector-and-compliance/e-government-act.md",
+   "evidence": "before an agency develops or procures IT that collects, maintains or"
+  },
+  {
+   "claim": "A completed PIA must be made publicly available unless publication would raise security concerns.",
+   "source": "articles/public-sector-and-compliance/e-government-act.md",
+   "evidence": "must be made publicly available"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/e-government-act.md",
+   "id": "kt:e-government-act",
+   "title": "E-Government Act of 2002",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "ba3f5d963a64f8d1fc23581c504dab3d1eab2c33"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

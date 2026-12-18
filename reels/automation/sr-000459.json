@@ -1,0 +1,148 @@
+{
+ "id": "sr-000459",
+ "title": "Bolt reads the file path",
+ "style": "fact",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex drops a logo onto a flow screen with Display Image.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "painting",
+     "x": 68,
+     "y": 40,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "He leaves the alt text empty. Bolt, the screen reader, reads the file path aloud.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 66,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "painting",
+     "x": 46,
+     "y": 40
+    }
+   ],
+   "sign": "ALT TEXT: EMPTY",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "'Slash resource, slash logo final final two.'",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 60,
+     "anim": "talk",
+     "emote": "!",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 26,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 42,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "For a purely decorative image, set the alt text to the global empty string constant.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 72,
+     "anim": "idle",
+     "emote": "zzz",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 54,
+     "scale": 3
+    }
+   ],
+   "sign": "SKIPPED, QUIETLY",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Display Image places a picture stored as a static resource on a flow screen.",
+   "source": "articles/automation/display-text-and-image-screen-components.md",
+   "evidence": "Display Image places a picture stored as a static resource on a screen"
+  },
+  {
+   "claim": "If alt text is left empty, screen readers read the file path.",
+   "source": "articles/automation/display-text-and-image-screen-components.md",
+   "evidence": "If alt text is left empty, screen readers read the file path"
+  },
+  {
+   "claim": "Setting alt text to the EmptyString global constant has assistive technology skip a purely decorative image.",
+   "source": "articles/automation/display-text-and-image-screen-components.md",
+   "evidence": "to have assistive technology skip a purely decorative image"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/display-text-and-image-screen-components.md",
+   "id": "kt:display-text-and-image-screen-components",
+   "title": "Display Text and Display Image Screen Components",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "905dcfc3ab76dca0028f2fdac88bc88397c98b54"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

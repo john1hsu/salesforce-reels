@@ -1,0 +1,139 @@
+{
+ "id": "sr-000449",
+ "title": "Twenty-three hours in the kitchen",
+ "style": "fact",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "A step in Penny's order plan has a twenty-four hour estimated duration. That's its SLA.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "idle",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 66,
+     "y": 40,
+     "scale": 4
+    },
+    {
+     "id": "pizza",
+     "x": 66
+    }
+   ],
+   "sign": "SLA: 24 HRS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Add a one-hour jeopardy threshold, and the orchestrator warns before the deadline.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 34,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "THRESHOLD: 1 HR",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Still open after twenty-three hours? The step is flagged in jeopardy.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "penny",
+     "x": 74,
+     "anim": "faint",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 52,
+     "y": 36,
+     "anim": "shake"
+    }
+   ],
+   "sign": "23 HRS: JEOPARDY",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Finally, Penny hears about Friday before Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 78,
+     "y": 50
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Each orchestration step can have an estimated duration, which serves as its SLA.",
+   "source": "articles/clouds-and-products/dynamic-revenue-orchestrator.md",
+   "evidence": "which serves as its SLA"
+  },
+  {
+   "claim": "A jeopardy threshold warns users before a step's SLA is missed.",
+   "source": "articles/clouds-and-products/dynamic-revenue-orchestrator.md",
+   "evidence": "jeopardy threshold that warns users before it is missed"
+  },
+  {
+   "claim": "With a 24-hour duration and a 1-hour threshold, a step still open after 23 hours is flagged in jeopardy.",
+   "source": "articles/clouds-and-products/dynamic-revenue-orchestrator.md",
+   "evidence": "a step is flagged in jeopardy if it is still open after 23 hours"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/dynamic-revenue-orchestrator.md",
+   "id": "kt:dynamic-revenue-orchestrator",
+   "title": "Dynamic Revenue Orchestrator",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "4da20d9bfa68100e16be6861999d03814e438b2e"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

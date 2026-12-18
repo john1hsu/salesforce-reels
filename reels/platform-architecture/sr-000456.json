@@ -1,0 +1,139 @@
+{
+ "id": "sr-000456",
+ "title": "Penny's prompt that would not quit",
+ "style": "humor",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "penny",
+  "gus",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants her new announcement prompt to pop up forever.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 66,
+     "y": 56
+    },
+    {
+     "id": "scroll",
+     "x": 66,
+     "y": 34,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Gus appears. A prompt can recur at most thirty times.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "sign": "MAX: 30 SHOWINGS",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "And once a user acts on a prompt, Salesforce stops showing it.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 66,
+     "y": 56
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Dex clicks the button the moment it appears, just to make it go away.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "jump",
+     "emote": "anger"
+    },
+    {
+     "id": "penny",
+     "x": 78,
+     "anim": "sulk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 60,
+     "y": 56
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "timesToDisplay, the maximum number of times a prompt recurs, has a maximum value of 30.",
+   "source": "articles/platform-architecture/in-app-guidance.md",
+   "evidence": "the maximum number of times a prompt recurs, has a maximum value of 30"
+  },
+  {
+   "claim": "Salesforce tracks how users respond so it can stop showing a prompt once the user has acted on it.",
+   "source": "articles/platform-architecture/in-app-guidance.md",
+   "evidence": "stop showing a prompt once the user has acted on it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/in-app-guidance.md",
+   "id": "kt:in-app-guidance",
+   "title": "In-App Guidance",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "bc7832f4ad30ca12591554cab30b654e4fd61045"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

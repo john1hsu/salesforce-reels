@@ -1,0 +1,154 @@
+{
+ "id": "sr-000458",
+ "title": "Sandcastle mold, no sand",
+ "style": "myth",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "myth": "A Data 360 sandbox arrives with a copy of production's Data 360 data.",
+ "beats": [
+  {
+   "say": "Penny opens her Data 360 sandbox, expecting production's data inside.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 66
+    }
+   ],
+   "sign": "MYTH: DATA COPIED",
+   "sfx": "blip"
+  },
+  {
+   "say": "Busted. The sandbox gets the configuration, not the data.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 48,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Data streams and segments arrive, but with no records in them.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 62
+    },
+    {
+     "id": "box",
+     "x": 80
+    }
+   ],
+   "sign": "FACT: CONFIG ONLY",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "A sandcastle mold, with no sand.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 34,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 62,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Penny hands Dex a bucket. 'Fill it by Friday.'",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 74,
+     "anim": "faint",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "bucket",
+     "x": 52
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "What a Data 360 sandbox receives is configuration, not data.",
+   "source": "articles/data-cloud-and-ai/data-360-sandboxes.md",
+   "evidence": "What the sandbox receives is configuration, not data"
+  },
+  {
+   "claim": "Data streams, data model objects, calculated insights and segments are replicated, but they contain no records.",
+   "source": "articles/data-cloud-and-ai/data-360-sandboxes.md",
+   "evidence": "segments are replicated, but they contain no records"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-sandboxes.md",
+   "id": "kt:data-360-sandboxes",
+   "title": "Data 360 Sandboxes",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "b0f670fc0a8f8100e51677996b09ab2ac0b3b409"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

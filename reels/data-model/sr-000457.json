@@ -1,0 +1,171 @@
+{
+ "id": "sr-000457",
+ "title": "JavaScript button joins the museum",
+ "style": "myth",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "museum",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "OnClick JavaScript buttons still run in Lightning Experience.",
+ "beats": [
+  {
+   "say": "Dex brings his trusty JavaScript button. 'Runs fine in Lightning!'",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 66,
+     "anim": "drop"
+    }
+   ],
+   "sign": "MYTH: JS BUTTONS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Busted. JavaScript buttons don't run in Lightning Experience.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Mixing untrusted JavaScript with the app raised serious security problems.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 64,
+     "scale": 4
+    },
+    {
+     "id": "bug",
+     "x": 64,
+     "y": 46,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Its new home: the museum. Exhibit A, Salesforce Classic.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "painting",
+     "x": 64,
+     "y": 34,
+     "scale": 4
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Today, pop-ups and API calls fit Lightning web component actions.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 36,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "anim": "cheer",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 54,
+     "y": 46,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FACT: USE LWC",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "JavaScript buttons don't run in Lightning Experience; OnClick JavaScript buttons were a Salesforce Classic feature.",
+   "source": "articles/data-model/custom-buttons-and-links.md",
+   "evidence": "OnClick JavaScript buttons were a Salesforce Classic feature"
+  },
+  {
+   "claim": "JavaScript buttons don't run in Lightning Experience.",
+   "source": "articles/data-model/custom-buttons-and-links.md",
+   "evidence": "JavaScript buttons don't run in Lightning Experience"
+  },
+  {
+   "claim": "Mixing untrusted JavaScript with the app raised serious security problems.",
+   "source": "articles/data-model/custom-buttons-and-links.md",
+   "evidence": "mixing untrusted JavaScript with the app raised serious security problems"
+  },
+  {
+   "claim": "Confirmation pop-ups, API calls and third-party integrations fit Lightning web component actions.",
+   "source": "articles/data-model/custom-buttons-and-links.md",
+   "evidence": "Confirmation pop-ups, API calls and third-party integrations fit"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/custom-buttons-and-links.md",
+   "id": "kt:custom-buttons-and-links",
+   "title": "Custom Buttons and Links",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "8744b41fbaf49939bd3c0c37ef3705114ccc5ecf"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}

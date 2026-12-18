@@ -1,0 +1,156 @@
+{
+ "id": "sr-000465",
+ "title": "Hypercare ends on evidence",
+ "style": "story",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "ada",
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Go-live day. Ada opens the war room.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "desk",
+     "x": 66,
+     "scale": 4
+    },
+    {
+     "id": "computer",
+     "x": 66,
+     "y": 54
+    }
+   ],
+   "fx": "flash",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Hypercare usually runs one to four weeks after a major launch.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 66,
+     "y": 46
+    }
+   ],
+   "sign": "1-4 WEEKS",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny circles a date. 'Done by Friday?'",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 34,
+     "anim": "talk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 66,
+     "y": 46,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada points at the dashboard instead: stable case volumes, consistent system performance.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 28,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 76,
+     "anim": "idle",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 52,
+     "y": 44,
+     "anim": "grow"
+    }
+   ],
+   "sign": "STABLE?",
+   "sfx": "coin"
+  },
+  {
+   "say": "Hypercare ends on evidence, not the calendar. Ada sips.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 46,
+     "anim": "idle",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 60,
+     "y": 52
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce says hypercare typically lasts one to four weeks after a major launch.",
+   "source": "articles/architecture-practice/hypercare.md",
+   "evidence": "hypercare typically lasts one to four weeks after a major launch"
+  },
+  {
+   "claim": "The advice is to end hypercare on evidence, not on the calendar.",
+   "source": "articles/architecture-practice/hypercare.md",
+   "evidence": "end hypercare on evidence, not on the calendar"
+  },
+  {
+   "claim": "Stable case volumes and consistent system performance are the signals Salesforce names for ending hypercare.",
+   "source": "articles/architecture-practice/hypercare.md",
+   "evidence": "stable case volumes and consistent system performance are the signals"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/hypercare.md",
+   "id": "kt:hypercare",
+   "title": "Hypercare",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "8beefcc1b12c41f2b10d41f43eb02536cce9b6f1"
+  }
+ ],
+ "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "verified_release": "Winter '27",
+ "created": "2026-12-18",
+ "status": "active"
+}
