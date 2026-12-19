@@ -1,0 +1,166 @@
+{
+ "id": "sr-000479",
+ "title": "Which key? Ask the kid",
+ "style": "fact",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "archie",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "A signed token arrives. Which public key checks it?",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Its header carries a kid: a key identifier.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 68,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "kid",
+   "sfx": "blip"
+  },
+  {
+   "say": "The verifier fetches the issuer's key set and picks the key whose kid matches.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 60,
+     "y": 50
+    },
+    {
+     "id": "key",
+     "x": 72,
+     "y": 50,
+     "anim": "spin"
+    },
+    {
+     "id": "key",
+     "x": 84,
+     "y": 50
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "That's how keys roll over: publish the new one beside the old.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68,
+     "scale": 4
+    }
+   ],
+   "sign": "OLD + NEW",
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "No, Dex. Not a baby goat.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "sulk",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 55
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A signed token carries a kid in its header.",
+   "source": "articles/identity/json-web-key-set.md",
+   "evidence": "carries a kid in its header"
+  },
+  {
+   "claim": "The verifier fetches the issuer's JWKS and finds the key whose kid matches, then checks the signature.",
+   "source": "articles/identity/json-web-key-set.md",
+   "evidence": "The verifier fetches the issuer's JWKS, finds the key whose kid matches"
+  },
+  {
+   "claim": "The main reason for kid is choosing among several keys in a set during key rollover.",
+   "source": "articles/identity/json-web-key-set.md",
+   "evidence": "choosing among several keys in a set during key rollover"
+  },
+  {
+   "claim": "An issuer can publish a new key alongside the old one.",
+   "source": "articles/identity/json-web-key-set.md",
+   "evidence": "An issuer can publish a new key alongside the old one"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/json-web-key-set.md",
+   "id": "kt:json-web-key-set",
+   "title": "JSON Web Key Set",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "364cd3381b4dbdc3a09dd5b9e9c8d4be549b539f"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

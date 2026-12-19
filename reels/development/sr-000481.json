@@ -1,0 +1,159 @@
+{
+ "id": "sr-000481",
+ "title": "Everyone at the ball can read it",
+ "style": "fact",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex tucks an API token into a custom setting. Neat and tidy!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 66,
+     "y": 50
+    },
+    {
+     "id": "chest",
+     "x": 80
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Surprise: custom settings are public, readable by every profile.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70,
+     "anim": "shake"
+    }
+   ],
+   "sign": "PUBLIC",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Yes, even the guest user.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "mask",
+     "x": 66,
+     "y": 48,
+     "anim": "bob"
+    }
+   ],
+   "sign": "GUEST: CAN READ",
+   "sfx": "boing"
+  },
+  {
+   "say": "Only protected settings installed by a managed package are the exception.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 68
+    },
+    {
+     "id": "lock",
+     "x": 68,
+     "y": 54
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Secrets go in named credentials or encrypted fields. Archie has a diagram.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 34,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 78,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 58,
+     "scale": 3
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Custom settings are public and readable by every profile, including the guest user.",
+   "source": "articles/development/custom-settings.md",
+   "evidence": "custom settings are public and readable by every profile, including the guest user"
+  },
+  {
+   "claim": "The exception is protected settings installed by a managed package.",
+   "source": "articles/development/custom-settings.md",
+   "evidence": "Apart from protected settings installed by a managed package"
+  },
+  {
+   "claim": "Salesforce points to named credentials or encrypted fields for secrets instead of custom settings.",
+   "source": "articles/development/custom-settings.md",
+   "evidence": "points to named credentials or encrypted fields instead"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/custom-settings.md",
+   "id": "kt:custom-settings",
+   "title": "Custom Settings",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "c184bfd88efaa16cff0f0b729a190183c433c6bd"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

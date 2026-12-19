@@ -1,0 +1,170 @@
+{
+ "id": "sr-000475",
+ "title": "Your side of the quantum inventory",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "myth": "Salesforce handles the cryptography, so a customer has nothing to put in its cryptographic inventory.",
+ "beats": [
+  {
+   "say": "Penny: 'Salesforce handles the cryptography. Nothing to inventory!'",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH: NOT OUR JOB",
+   "sfx": "blip"
+  },
+  {
+   "say": "Half right. The platform's own cryptography is Salesforce's to migrate.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 50,
+     "y": 25,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "But your side of every connection belongs in your inventory.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 76,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada filters Login History: TLS one point two logins without ECDHE.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 66,
+     "y": 50,
+     "anim": "bob"
+    },
+    {
+     "id": "tree",
+     "x": 86
+    }
+   ],
+   "sign": "TLS 1.2, NO ECDHE",
+   "sfx": "coin"
+  },
+  {
+   "say": "There they are: integrations still on RSA key exchange.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 62,
+     "anim": "pulse"
+    },
+    {
+     "id": "bug",
+     "x": 80,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FACT: FOUND THEM",
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "For a Salesforce customer, the platform's own cryptography is Salesforce's to migrate.",
+   "source": "articles/public-sector-and-compliance/cryptographic-inventory.md",
+   "evidence": "the platform's own cryptography is Salesforce's to migrate"
+  },
+  {
+   "claim": "The customer's side of each connection belongs in the cryptographic inventory.",
+   "source": "articles/public-sector-and-compliance/cryptographic-inventory.md",
+   "evidence": "but the customer's side of each connection belongs in the inventory"
+  },
+  {
+   "claim": "A Login History list view of TLS 1.2 logins whose cipher suite lacks ECDHE surfaces clients and integrations still using RSA key exchange.",
+   "source": "articles/public-sector-and-compliance/cryptographic-inventory.md",
+   "evidence": "a Login History list view of TLS 1.2 logins whose cipher suite lacks ECDHE"
+  },
+  {
+   "claim": "That view surfaces the clients and integrations still using RSA key exchange.",
+   "source": "articles/public-sector-and-compliance/cryptographic-inventory.md",
+   "evidence": "surfaces the clients and integrations still using RSA key exchange"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/cryptographic-inventory.md",
+   "id": "kt:cryptographic-inventory",
+   "title": "Cryptographic Inventory",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "45aee68a4ee8702f2a9a9944d7265988ecfa0ae2"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

@@ -1,0 +1,146 @@
+{
+ "id": "sr-000472",
+ "title": "SQL needs a name tag in CRM Analytics",
+ "style": "myth",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "ada",
+  "bolt"
+ ],
+ "myth": "You can send SQL to the CRM Analytics query resource without saying which language it is.",
+ "beats": [
+  {
+   "say": "Dex sends a SQL query to the CRM Analytics query endpoint.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Dex: 'SQL is SQL. It will just work.'",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 70
+    }
+   ],
+   "sign": "MYTH: SQL IS FINE",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Syntax error. The query language is SAQL by default.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 66,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Set the query language to SQL in the request body, and it runs.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 66,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FACT: SAY SQL",
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "Bolt approves. Bolt always announces everything.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 60,
+     "anim": "jump",
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 82
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The queryLanguage field is SAQL by default, or SQL.",
+   "source": "articles/integration/crm-analytics-rest-api.md",
+   "evidence": "SAQL by default, or SQL"
+  },
+  {
+   "claim": "Sending SQL without setting queryLanguage to SQL fails with a syntax error.",
+   "source": "articles/integration/crm-analytics-rest-api.md",
+   "evidence": "Sending SQL without \"queryLanguage\": \"SQL\" fails with a syntax error"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/crm-analytics-rest-api.md",
+   "id": "kt:crm-analytics-rest-api",
+   "title": "CRM Analytics REST API",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "c2b9d2cb7306245efe38000af7214128075b3535"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

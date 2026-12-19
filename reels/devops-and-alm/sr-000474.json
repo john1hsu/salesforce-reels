@@ -1,0 +1,158 @@
+{
+ "id": "sr-000474",
+ "title": "Launch once a year, just to be safe",
+ "style": "myth",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "penny",
+  "archie",
+  "ada",
+  "dex"
+ ],
+ "myth": "Deploying more often makes software delivery less stable.",
+ "beats": [
+  {
+   "say": "Penny: 'More deployments means more crashes. Let's launch once a year.'",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sign": "MYTH: SPEED BREAKS",
+   "sfx": "blip"
+  },
+  {
+   "say": "DORA research says speed and stability are not a trade-off.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 68,
+     "scale": 4
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Teams that deploy often also tend to fail less.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 62,
+     "anim": "rise"
+    },
+    {
+     "id": "rocket",
+     "x": 80,
+     "anim": "rise"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "And they recover faster when something does go wrong.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FACT: BOTH",
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "Dex launches a tiny rocket. Then another. Then another.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    },
+    {
+     "id": "penny",
+     "x": 75,
+     "flip": true,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 52,
+     "scale": 2,
+     "anim": "rise"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "DORA's central finding is that speed and stability are not trade-offs.",
+   "source": "articles/devops-and-alm/dora-metrics.md",
+   "evidence": "speed and stability are not trade-offs"
+  },
+  {
+   "claim": "Teams that deploy often also tend to fail less and recover faster.",
+   "source": "articles/devops-and-alm/dora-metrics.md",
+   "evidence": "teams that deploy often also tend to fail less and recover faster"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/dora-metrics.md",
+   "id": "kt:dora-metrics",
+   "title": "DORA Metrics",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "bd69e03330c248b37321ba35b4a14908fc20ebcf"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

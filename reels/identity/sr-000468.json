@@ -1,0 +1,154 @@
+{
+ "id": "sr-000468",
+ "title": "Count the dots on the token",
+ "style": "fact",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "museum",
+ "cast": [
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Archie's museum quiz: how do you spot an encrypted token? Count the pieces.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "painting",
+     "x": 70,
+     "y": 40
+    },
+    {
+     "id": "magnifier",
+     "x": 52,
+     "y": 55,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "A compact J-W-E has five parts, split by dots.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "JWE: 5 PARTS",
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "Header, encrypted key, initialization vector, ciphertext, authentication tag.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 70,
+     "scale": 4
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "A signed J-W-S has three, and its payload is not hidden.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "enter-left",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sign": "JWS: 3 PARTS",
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex now counts the dots on everything.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "spin",
+     "emote": "?"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 55,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The JWE compact serialization has five dot-separated base64url parts.",
+   "source": "articles/identity/json-web-encryption.md",
+   "evidence": "has five dot-separated base64url parts"
+  },
+  {
+   "claim": "The five parts are the protected header, encrypted key, initialization vector, ciphertext and authentication tag.",
+   "source": "articles/identity/json-web-encryption.md",
+   "evidence": "Protected header 2. Encrypted key 3. Initialization vector (IV) 4. Ciphertext 5. Authentication tag"
+  },
+  {
+   "claim": "JSON Web Signature has three compact parts rather than five and does not hide its payload.",
+   "source": "articles/identity/json-web-encryption.md",
+   "evidence": "which has three compact parts rather than five and does not hide its payload"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/json-web-encryption.md",
+   "id": "kt:json-web-encryption",
+   "title": "JSON Web Encryption",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "800679441b7b64eb0233100ae17208a248e23eec"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

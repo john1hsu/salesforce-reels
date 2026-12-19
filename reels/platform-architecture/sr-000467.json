@@ -1,0 +1,174 @@
+{
+ "id": "sr-000467",
+ "title": "Dex rents the whole stack",
+ "style": "humor",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "hotel-lobby",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex picks Infrastructure as a Service. Maximum control!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 68,
+     "y": 55,
+     "anim": "spin"
+    }
+   ],
+   "sign": "IaaS",
+   "sfx": "powerup"
+  },
+  {
+   "say": "The provider runs the hardware, host operating system and hypervisor.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 66,
+     "scale": 4
+    },
+    {
+     "id": "gear",
+     "x": 82,
+     "y": 50,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Everything above is Dex's: guest operating systems, middleware, runtimes, apps.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 64
+    },
+    {
+     "id": "box",
+     "x": 64,
+     "y": 62
+    },
+    {
+     "id": "box",
+     "x": 64,
+     "y": 52
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Including the patching. All of it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 60,
+     "anim": "pulse"
+    },
+    {
+     "id": "bug",
+     "x": 78,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "PATCHING: YOU",
+   "fx": "rain",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada, on Platform as a Service, manages only her app. Sip.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 55,
+     "anim": "idle",
+     "emote": "heart"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 72,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Under IaaS the provider controls the host operating system and the hypervisors.",
+   "source": "articles/platform-architecture/infrastructure-as-a-service.md",
+   "evidence": "it controls the host operating system and the hypervisors"
+  },
+  {
+   "claim": "The IaaS consumer takes full responsibility for guest operating systems, middleware and applications.",
+   "source": "articles/platform-architecture/infrastructure-as-a-service.md",
+   "evidence": "The consumer takes full responsibility for its guest operating systems, middleware and applications"
+  },
+  {
+   "claim": "Patching guest operating systems, middleware and runtimes is the consumer's job under IaaS.",
+   "source": "articles/platform-architecture/infrastructure-as-a-service.md",
+   "evidence": "Patching guest operating systems, middleware and runtimes is the consumer's job under IaaS"
+  },
+  {
+   "claim": "With PaaS the customer manages only the application.",
+   "source": "articles/platform-architecture/infrastructure-as-a-service.md",
+   "evidence": "With PaaS the customer manages only the application"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/infrastructure-as-a-service.md",
+   "id": "kt:infrastructure-as-a-service",
+   "title": "Infrastructure as a Service",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "3139f0cd290f16e9ed95785c61697df551b81bb3"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

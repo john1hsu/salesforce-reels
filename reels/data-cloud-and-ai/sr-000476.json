@@ -1,0 +1,164 @@
+{
+ "id": "sr-000476",
+ "title": "Bolt suggests a tag",
+ "style": "humor",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Bolt runs Suggest Tags on a Data 360 object. Bolt announces: 'Tagging now.'",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 70,
+     "y": 50,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "It reads metadata, like field names and descriptions. Never stored values.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70
+    },
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 42
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt proudly tags a harmless internal code as P-I-I.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 66,
+     "y": 50,
+     "anim": "drop"
+    }
+   ],
+   "sign": "PII?",
+   "sfx": "boing"
+  },
+  {
+   "say": "Which is why an admin must review and approve every suggestion.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 66,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 50
+    }
+   ],
+   "sign": "ADMIN APPROVES",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada removes the tag. Sip.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 60,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 78,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Suggest Tags uses a large language model over object and field metadata, such as names and descriptions.",
+   "source": "articles/data-cloud-and-ai/data-360-tagging-and-classification.md",
+   "evidence": "uses a large language model over object and field metadata"
+  },
+  {
+   "claim": "Suggest Tags does not read the values stored in the fields.",
+   "source": "articles/data-cloud-and-ai/data-360-tagging-and-classification.md",
+   "evidence": "it does not read the values stored in the fields"
+  },
+  {
+   "claim": "An administrator must review and approve each suggested tag.",
+   "source": "articles/data-cloud-and-ai/data-360-tagging-and-classification.md",
+   "evidence": "an administrator must review and approve each suggestion"
+  },
+  {
+   "claim": "In Trailhead's scenario a harmless internal code was wrongly tagged as PII.",
+   "source": "articles/data-cloud-and-ai/data-360-tagging-and-classification.md",
+   "evidence": "a harmless internal code was wrongly tagged as PII"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-tagging-and-classification.md",
+   "id": "kt:data-360-tagging-and-classification",
+   "title": "Data 360 Tagging and Classification",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "312e9c6ef9809255dfe7b513db48b46a2c18bf6d"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

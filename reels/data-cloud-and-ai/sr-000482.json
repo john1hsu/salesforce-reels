@@ -1,0 +1,155 @@
+{
+ "id": "sr-000482",
+ "title": "The webhook that heard nothing",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex wires a Data 360 data action to a webhook target. Churn alerts, incoming!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 70,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "He skips generating the secret signing key. Details.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 70,
+     "y": 55,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The alerts never arrive. Without a key, the target gets no payload.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "fx": "snow",
+   "sfx": "error"
+  },
+  {
+   "say": "The log just says: Signing Key Not Found.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 68,
+     "anim": "bob"
+    }
+   ],
+   "sign": "KEY NOT FOUND",
+   "sfx": "boing"
+  },
+  {
+   "say": "Ada generates one. Sip.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 60,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 78,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Data action webhook signatures use HMAC-SHA256 with a secret key you generate in Data 360.",
+   "source": "articles/data-cloud-and-ai/data-actions.md",
+   "evidence": "Signatures use HMAC-SHA256 with a secret key you generate in Data 360"
+  },
+  {
+   "claim": "If no signing key exists, the webhook target gets no payload.",
+   "source": "articles/data-cloud-and-ai/data-actions.md",
+   "evidence": "If no key exists, the target gets no payload"
+  },
+  {
+   "claim": "The call is then logged as Signing Key Not Found.",
+   "source": "articles/data-cloud-and-ai/data-actions.md",
+   "evidence": "the call is logged as \"Signing Key Not Found.\""
+  },
+  {
+   "claim": "A data action can alert a webhook on a churn-risk threshold.",
+   "source": "articles/data-cloud-and-ai/data-actions.md",
+   "evidence": "alerting a webhook on a churn-risk threshold"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-actions.md",
+   "id": "kt:data-actions",
+   "title": "Data Actions",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "eedf762dbcc004ad0b40bf17b978921c37585c3d"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

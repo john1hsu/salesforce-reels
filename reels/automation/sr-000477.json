@@ -1,0 +1,151 @@
+{
+ "id": "sr-000477",
+ "title": "Active account, missing case",
+ "style": "story",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex adds a fault path to his flow. No more error screens!",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "shield",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Then creating the case fails. The flow calmly takes the fault path.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 66,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "error"
+  },
+  {
+   "say": "But the earlier account update is not undone.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 68
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "So the account is Active, with no onboarding case.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 66,
+     "flip": true,
+     "anim": "shake",
+     "emote": "?"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 46
+    }
+   ],
+   "sign": "ACTIVE, NO CASE",
+   "fx": "rain",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: 'Handled errors don't roll back by themselves.'",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 45,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 76,
+     "scale": 3
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "With a fault path, the error is treated as handled and the flow continues down the fault branch.",
+   "source": "articles/automation/flow-fault-handling.md",
+   "evidence": "the error is treated as handled, the flow continues down the fault branch"
+  },
+  {
+   "claim": "Work done earlier in the transaction is not automatically undone when a fault path handles the error.",
+   "source": "articles/automation/flow-fault-handling.md",
+   "evidence": "work done earlier in the transaction is not automatically undone"
+  },
+  {
+   "claim": "Partial completion can leave an account marked Active without its matching onboarding case.",
+   "source": "articles/automation/flow-fault-handling.md",
+   "evidence": "an account marked Active without its matching onboarding case"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-fault-handling.md",
+   "id": "kt:flow-fault-handling",
+   "title": "Flow Fault Handling",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "1de2bfc5dfa04f103c68d9432c54447ad92a01c5"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

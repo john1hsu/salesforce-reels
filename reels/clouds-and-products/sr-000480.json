@@ -1,0 +1,168 @@
+{
+ "id": "sr-000480",
+ "title": "The custom field missed the flight",
+ "style": "humor",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny converts a hot lead into an account, a contact and an opportunity.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 72,
+     "y": 40
+    }
+   ],
+   "sfx": "fanfare"
+  },
+  {
+   "say": "The standard fields board automatically.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 60,
+     "anim": "fly-right"
+    },
+    {
+     "id": "suitcase",
+     "x": 76,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "But her custom field, Favorite Snack, stays behind on the lead.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 66
+    },
+    {
+     "id": "cookie",
+     "x": 66,
+     "y": 62
+    }
+   ],
+   "sign": "LEFT BEHIND",
+   "fx": "rain",
+   "sfx": "boing"
+  },
+  {
+   "say": "Custom lead fields only carry over if an admin maps them.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 66,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 48,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MAP IT",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada maps it for next time. Sip.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 55,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 72,
+     "y": 58
+    },
+    {
+     "id": "plane",
+     "x": 40,
+     "y": 25,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Lead conversion creates a business account, a contact and an opportunity from the lead's data.",
+   "source": "articles/clouds-and-products/lead-conversion.md",
+   "evidence": "create a business account, a contact and an opportunity"
+  },
+  {
+   "claim": "Standard lead fields map automatically to the matching account, contact and opportunity fields.",
+   "source": "articles/clouds-and-products/lead-conversion.md",
+   "evidence": "Standard lead fields map automatically to the matching account, contact and opportunity fields"
+  },
+  {
+   "claim": "Custom lead fields must be mapped by an administrator.",
+   "source": "articles/clouds-and-products/lead-conversion.md",
+   "evidence": "custom lead fields must be mapped by an administrator"
+  },
+  {
+   "claim": "Unmapped custom field values are left behind on the lead.",
+   "source": "articles/clouds-and-products/lead-conversion.md",
+   "evidence": "or their values are left behind on the lead"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/lead-conversion.md",
+   "id": "kt:lead-conversion",
+   "title": "Lead Conversion",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "124b8cd1036e7104899f54cb7cd644a0d556ae0c"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

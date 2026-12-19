@@ -1,0 +1,154 @@
+{
+ "id": "sr-000469",
+ "title": "Three elements, more than three nodes",
+ "style": "myth",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "myth": "An XML document with three elements has exactly three nodes in the Apex DOM.",
+ "beats": [
+  {
+   "say": "Dex loads a tiny XML document, three elements, into Apex's DOM.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex: 'Three elements, so three nodes. Done by lunch.'",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 32,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 60
+    },
+    {
+     "id": "box",
+     "x": 72
+    },
+    {
+     "id": "box",
+     "x": 84
+    }
+   ],
+   "sign": "MYTH: 3 NODES",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Not quite. The text inside each element is its own separate text node.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 68,
+     "flip": true,
+     "anim": "enter-right"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 4
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "So expect more than three nodes. Plan your loops for it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 62,
+     "y": 52,
+     "anim": "bob"
+    }
+   ],
+   "sign": "FACT: TEXT = NODE",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada sips her coffee. Knowingly.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 60,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 76,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In the Apex DOM, element text is its own child node, which affects node counts and traversal logic.",
+   "source": "articles/development/apex-xml-processing.md",
+   "evidence": "element text is its own child node, which affects node counts and traversal logic"
+  },
+  {
+   "claim": "A three-element document has more than three nodes.",
+   "source": "articles/development/apex-xml-processing.md",
+   "evidence": "a three-element document has more than three nodes"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/apex-xml-processing.md",
+   "id": "kt:apex-xml-processing",
+   "title": "Apex XML Processing",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "4f38599810bfa1dca29d452ded6c74f77cc9c708"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

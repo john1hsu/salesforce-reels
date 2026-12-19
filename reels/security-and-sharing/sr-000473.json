@@ -1,0 +1,153 @@
+{
+ "id": "sr-000473",
+ "title": "Twenty-three years to retire a cipher",
+ "style": "fact",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "How long does it take to swap one encryption algorithm? Penny guesses: by Friday.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 32,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 70,
+     "y": 45
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "AES arrived in two thousand one, after Triple DES.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 68,
+     "y": 50,
+     "anim": "spin"
+    }
+   ],
+   "sign": "AES: 2001",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Triple DES was only disallowed in twenty twenty-four.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 68,
+     "anim": "drop"
+    }
+   ],
+   "sign": "3DES OUT: 2024",
+   "sfx": "zap"
+  },
+  {
+   "say": "That move took twenty-three years.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 50,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 78,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sign": "23 YEARS",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Hence crypto agility: build so an algorithm can change with few code edits.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 55,
+     "y": 50,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "DES was followed by Triple DES and then AES in 2001.",
+   "source": "articles/security-and-sharing/crypto-agility.md",
+   "evidence": "DES was followed by Triple DES and then AES in 2001"
+  },
+  {
+   "claim": "Triple DES was only disallowed in 2024, so that move took 23 years.",
+   "source": "articles/security-and-sharing/crypto-agility.md",
+   "evidence": "Triple DES was only disallowed in 2024, so that move took 23 years"
+  },
+  {
+   "claim": "Abstraction through cryptographic APIs lets an algorithm change with few code edits.",
+   "source": "articles/security-and-sharing/crypto-agility.md",
+   "evidence": "so an algorithm can change with few code edits"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/crypto-agility.md",
+   "id": "kt:crypto-agility",
+   "title": "Crypto Agility",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "58d4cbf1bc2df4b2c15068236424962fe64d265d"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

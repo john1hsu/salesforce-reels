@@ -1,0 +1,150 @@
+{
+ "id": "sr-000485",
+ "title": "On loan from another system",
+ "style": "fact",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "museum",
+ "cast": [
+  "archie",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "In Archie's museum, some exhibits are on loan. So are some objects.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "painting",
+     "x": 70,
+     "y": 40
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "An external object's records aren't stored in the org. They're fetched on demand.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Users see current data, not a copy.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 34,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 66,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "Spot one by its name: two underscores and a lowercase x.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 68,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "Order__x",
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex: 'So X marks the loan.'",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "jump",
+     "emote": "star"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "painting",
+     "x": 55,
+     "y": 30
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An external object's records are not stored in the org.",
+   "source": "articles/data-model/external-objects.md",
+   "evidence": "whose records are not stored in the org"
+  },
+  {
+   "claim": "Records are fetched on demand, so users always see the current external data rather than a synced copy.",
+   "source": "articles/data-model/external-objects.md",
+   "evidence": "users always see the current external data rather than a synced copy"
+  },
+  {
+   "claim": "External object API names end in two underscores and a lowercase x.",
+   "source": "articles/data-model/external-objects.md",
+   "evidence": "their API names end in two underscores and a lowercase x"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/external-objects.md",
+   "id": "kt:external-objects",
+   "title": "External Objects",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "55c9386289748d9798a65d659da401570a6959ad"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

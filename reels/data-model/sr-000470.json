@@ -1,0 +1,152 @@
+{
+ "id": "sr-000470",
+ "title": "Same consent family, different picklists",
+ "style": "story",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "penny",
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny wants every pending opt-out recorded. 'Just a quick one,' she says.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex writes Opt Out Pending to every consent object at once.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "scale": 4
+    }
+   ],
+   "sign": "OptOutPending",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Contact Point Type Consent accepts it.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 70,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "Contact Point Consent rejects it. Its status list has Opt In Pending only.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "sign": "OptInPending ONLY",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada: 'Same family. Different picklists.'",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 60,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 78,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Contact Point Type Consent lists both OptInPending and OptOutPending as status values.",
+   "source": "articles/data-model/consent-data-model.md",
+   "evidence": "Contact Point Type Consent lists both OptInPending and OptOutPending"
+  },
+  {
+   "claim": "Contact Point Consent lists OptInPending only.",
+   "source": "articles/data-model/consent-data-model.md",
+   "evidence": "while Contact Point Consent lists OptInPending only"
+  },
+  {
+   "claim": "Code that writes OptOutPending to every consent object will fail on Contact Point Consent.",
+   "source": "articles/data-model/consent-data-model.md",
+   "evidence": "Code that writes OptOutPending to every consent object will fail on Contact Point Consent"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/consent-data-model.md",
+   "id": "kt:consent-data-model",
+   "title": "Consent Data Model",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "2e0302655a8edca97032c026005bf03b3f253e16"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

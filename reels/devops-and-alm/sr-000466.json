@@ -1,0 +1,144 @@
+{
+ "id": "sr-000466",
+ "title": "Bolt says yes to the B2C CLI",
+ "style": "humor",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "supermarket",
+ "cast": [
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Bolt runs a B2C CLI command that would ask: are you sure?",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "enter-left"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70,
+     "scale": 4
+    },
+    {
+     "id": "cart",
+     "x": 88
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "But the CLI spots an AI agent and turns off interactive prompts.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70,
+     "scale": 4,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "PROMPTS: OFF",
+   "sfx": "zap"
+  },
+  {
+   "say": "So the command fails rather than wait forever.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "The error names the flag to use: force, or yes.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sign": "--yes",
+   "sfx": "coin"
+  },
+  {
+   "say": "Bolt announces: 'I will now say yes.'",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "cart",
+     "x": 82,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "When the B2C CLI detects an AI agent, it turns off interactive prompts.",
+   "source": "articles/devops-and-alm/b2c-cli.md",
+   "evidence": "When the CLI detects an AI agent it turns off interactive prompts"
+  },
+  {
+   "claim": "A command that would prompt then fails and names the --force or --yes flag to use.",
+   "source": "articles/devops-and-alm/b2c-cli.md",
+   "evidence": "a command that would prompt fails and names the --force or --yes flag to use"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/b2c-cli.md",
+   "id": "kt:b2c-cli",
+   "title": "B2C CLI",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "f2bd11ff5da78b3072cf87f569cbfd389ab51dab"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}

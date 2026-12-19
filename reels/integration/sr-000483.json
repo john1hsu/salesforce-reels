@@ -1,0 +1,149 @@
+{
+ "id": "sr-000483",
+ "title": "Bolt hears its own echo",
+ "style": "story",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "server-room",
+ "cast": [
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Bolt's instructions: whenever an order event arrives, publish an order event.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "An order event arrives. Bolt announces it is publishing one.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 32,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 68,
+     "y": 45,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Which arrives. So Bolt publishes another. And another.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "spin",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 62,
+     "y": 35,
+     "anim": "fly-left"
+    },
+    {
+     "id": "envelope",
+     "x": 78,
+     "y": 50,
+     "anim": "fly-right"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 84
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "A trigger that publishes the event it subscribes to makes an infinite loop.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68,
+     "scale": 4
+    }
+   ],
+   "sign": "INFINITE LOOP",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Archie unplugs Bolt. Gently.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "faint",
+     "emote": "zzz"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 88
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A trigger that publishes the event it subscribes to causes an infinite loop.",
+   "source": "articles/integration/event-driven-architecture.md",
+   "evidence": "triggers that publish the event they subscribe to, which causes an infinite loop"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/event-driven-architecture.md",
+   "id": "kt:event-driven-architecture",
+   "title": "Event-Driven Architecture",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "64835179d4c021d6d70aa4e08fc8614700121402"
+  }
+ ],
+ "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "verified_release": "Winter '27",
+ "created": "2026-12-19",
+ "status": "active"
+}
