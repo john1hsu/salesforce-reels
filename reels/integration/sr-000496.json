@@ -1,0 +1,167 @@
+{
+ "id": "sr-000496",
+ "title": "No loops in this town",
+ "style": "humor",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "wild-west",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex rides into a DataWeave script, hunting for a for loop.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "cactus",
+     "x": 75
+    },
+    {
+     "id": "hat",
+     "x": 25,
+     "y": 30
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "There isn't one. No for, no while. DataWeave is functional.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 70
+    }
+   ],
+   "sign": "NO LOOPS",
+   "sfx": "boing"
+  },
+  {
+   "say": "You iterate with map, filter and reduce instead.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 48,
+     "scale": 4
+    }
+   ],
+   "sign": "MAP FILTER REDUCE",
+   "sfx": "blip"
+  },
+  {
+   "say": "And variables are immutable once defined. No reassigning in this town.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 48,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Dex hands over his loop counter. Ada sips coffee.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 62,
+     "y": 55
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "MuleSoft describes DataWeave as a functional language.",
+   "source": "articles/integration/dataweave.md",
+   "evidence": "MuleSoft describes DataWeave as a functional language"
+  },
+  {
+   "claim": "DataWeave has no for or while loops; iteration uses functions such as map, filter and reduce.",
+   "source": "articles/integration/dataweave.md",
+   "evidence": "There are no for or while loops"
+  },
+  {
+   "claim": "In DataWeave, iteration is done with functions such as map, filter and reduce.",
+   "source": "articles/integration/dataweave.md",
+   "evidence": "iteration is done with functions such as"
+  },
+  {
+   "claim": "DataWeave variables are immutable once defined.",
+   "source": "articles/integration/dataweave.md",
+   "evidence": "variables are immutable once defined"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/dataweave.md",
+   "id": "kt:dataweave",
+   "title": "DataWeave",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "05369d3c0a781cea897b63ee83650ec71f6e7ab3"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

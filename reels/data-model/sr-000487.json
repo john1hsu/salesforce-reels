@@ -1,0 +1,170 @@
+{
+ "id": "sr-000487",
+ "title": "The deleted field that kept its seat, purged",
+ "style": "story",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "gus",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex hits the field limit on Account. Gus blows the whistle.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex deletes an old field to make room.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 55,
+     "anim": "fly-right"
+    },
+    {
+     "id": "recycle-bin",
+     "x": 80
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Still full. Deleted fields linger for up to fifteen days.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 70,
+     "anim": "pulse"
+    },
+    {
+     "id": "calendar",
+     "x": 55,
+     "y": 35
+    }
+   ],
+   "sign": "15 DAYS",
+   "sfx": "boing"
+  },
+  {
+   "say": "Gus explains: they count against the allocation until hard-deleted.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 50
+    }
+   ],
+   "sign": "STILL COUNTS",
+   "sfx": "zap"
+  },
+  {
+   "say": "Ada runs Unlimited, so she hits Purge. Hard delete starts now.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 50,
+     "anim": "enter-left"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "cheer"
+    },
+    {
+     "id": "gus",
+     "x": 78,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 65,
+     "anim": "spin"
+    }
+   ],
+   "sign": "PURGE",
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A deleted custom field and its data are kept for up to 15 days.",
+   "source": "articles/data-model/custom-fields.md",
+   "evidence": "A deleted field and its data are kept for up to 15 days"
+  },
+  {
+   "claim": "Deleted fields keep counting against the field allocation until hard-deleted.",
+   "source": "articles/data-model/custom-fields.md",
+   "evidence": "keep counting against both the overall field allocation"
+  },
+  {
+   "claim": "In Performance and Unlimited editions, Purge starts the hard delete of a deleted field immediately.",
+   "source": "articles/data-model/custom-fields.md",
+   "evidence": "In Performance and Unlimited, Purge starts the hard delete immediately"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/custom-fields.md",
+   "id": "kt:custom-fields",
+   "title": "Custom Fields",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "41e114027382644fc8347a0ddda9e7e61d862119"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active",
+ "supersedes": "sr-000119"
+}

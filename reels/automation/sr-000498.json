@@ -1,0 +1,161 @@
+{
+ "id": "sr-000498",
+ "title": "The clock that noticed lunch",
+ "style": "myth",
+ "topics": [
+  "automation"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "ada",
+  "penny",
+  "dex"
+ ],
+ "myth": "In a flow, Current Date Time is frozen at the moment the flow started.",
+ "beats": [
+  {
+   "say": "Ada builds a screen flow. Penny takes a long lunch on screen two.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "anim": "exit-right",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "soup",
+     "x": 55,
+     "y": 55
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Myth: Current Date Time froze the moment the flow started.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 70,
+     "y": 35
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "boing"
+  },
+  {
+   "say": "Busted. It's evaluated when the element using it runs.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 45,
+     "y": 35,
+     "anim": "spin"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Want the start time? Interview Start Time stays fixed.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 65,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 35,
+     "y": 40,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FACT: START TIME",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny returns. The timestamp knows about the lunch.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "sweat"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "clock",
+     "x": 50,
+     "y": 35,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The flow global CurrentDateTime is evaluated when the element that references it runs, not when the flow starts.",
+   "source": "articles/automation/flow-global-variables.md",
+   "evidence": "are evaluated when the element that references them runs"
+  },
+  {
+   "claim": "The flow global InterviewStartTime is fixed at the start of the interview.",
+   "source": "articles/automation/flow-global-variables.md",
+   "evidence": "is fixed at the start"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/automation/flow-global-variables.md",
+   "id": "kt:flow-global-variables",
+   "title": "Flow Global Variables",
+   "domain": "automation",
+   "release": "Winter '27",
+   "blob": "9abf1312cf6350c29b0123cc4ddd7389567ff847"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

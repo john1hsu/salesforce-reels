@@ -1,0 +1,168 @@
+{
+ "id": "sr-000497",
+ "title": "Script fifty-one gets the whistle",
+ "style": "fact",
+ "topics": [
+  "development"
+ ],
+ "backdrop": "beach",
+ "cast": [
+  "dex",
+  "gus",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex discovers DataWeave in Apex: CSV, JSON and XML, transformed in-org.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "jump",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 55
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "He writes a script for everything. Script forty-nine. Script fifty.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 45,
+     "anim": "drop"
+    },
+    {
+     "id": "scroll",
+     "x": 75,
+     "y": 50,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Script fifty-one? Gus blows the whistle. Fifty scripts per org, max.",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "sign": "50 SCRIPTS",
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "And each script body caps at one hundred thousand characters.",
+   "speaker": "gus",
+   "actors": [
+    {
+     "id": "gus",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 45,
+     "anim": "grow"
+    }
+   ],
+   "sign": "100,000 CHARS",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: save it for the gnarly jobs.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "anim": "nod",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45,
+     "scale": 4
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "DataWeave in Apex supports CSV, JSON, XML and Apex objects.",
+   "source": "articles/development/dataweave-in-apex.md",
+   "evidence": "The supported formats are CSV, JSON, XML and Apex objects"
+  },
+  {
+   "claim": "An org can hold at most 50 DataWeave scripts.",
+   "source": "articles/development/dataweave-in-apex.md",
+   "evidence": "An org can hold at most 50 DataWeave scripts"
+  },
+  {
+   "claim": "One DataWeave script body is capped at 100,000 characters.",
+   "source": "articles/development/dataweave-in-apex.md",
+   "evidence": "one script body is capped at 100,000 characters"
+  },
+  {
+   "claim": "The 50-script cap argues for keeping DataWeave for genuinely complex transformations.",
+   "source": "articles/development/dataweave-in-apex.md",
+   "evidence": "keeping DataWeave for transformations that are genuinely complex"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/development/dataweave-in-apex.md",
+   "id": "kt:dataweave-in-apex",
+   "title": "DataWeave in Apex",
+   "domain": "development",
+   "release": "Winter '27",
+   "blob": "40738b3af52e2b07e484df825984ad1c9a2f02ac"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

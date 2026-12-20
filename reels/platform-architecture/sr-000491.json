@@ -1,0 +1,161 @@
+{
+ "id": "sr-000491",
+ "title": "Usability got a new name tag",
+ "style": "myth",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "museum",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "myth": "Usability and interaction capability are two different qualities to test separately.",
+ "beats": [
+  {
+   "say": "Dex compares two checklists: usability, and interaction capability.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "painting",
+     "x": 70,
+     "y": 35
+    },
+    {
+     "id": "scroll",
+     "x": 50,
+     "y": 55
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex: 'Two different qualities. I'll test both!'",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 55
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "boing"
+  },
+  {
+   "say": "Busted. ISO twenty-five oh ten's twenty twenty-three edition renamed usability.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Portability became flexibility, too. Same qualities, new name tags.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "anim": "talk",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 35,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FACT: RENAMED",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: map the old names. Dex retires half his test plan to the museum.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "painting",
+     "x": 50,
+     "y": 35,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "ISO/IEC 25010:2023 replaced usability with interaction capability and portability with flexibility.",
+   "source": "articles/platform-architecture/iso-iec-25010.md",
+   "evidence": "usability was replaced by interaction capability and portability by flexibility"
+  },
+  {
+   "claim": "Older 2011 terms should be mapped to the 2023 names rather than treated as different qualities.",
+   "source": "articles/platform-architecture/iso-iec-25010.md",
+   "evidence": "map them to the 2023 names rather than treating them as different qualities"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/iso-iec-25010.md",
+   "id": "kt:iso-iec-25010",
+   "title": "ISO/IEC 25010",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "5102d1ff99fee4e812a807a592e6974d8cec5403"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

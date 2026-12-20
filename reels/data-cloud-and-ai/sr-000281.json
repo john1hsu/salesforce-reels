@@ -155,11 +155,12 @@
    "title": "Calculated Insights",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "42d5fa8208d01bbde49a79f94d32c95260758e42"
+   "blob": "9d20e0772bf3636b79e20ff9648971087979451b"
   }
  ],
- "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
  "verified_release": "Winter '27",
  "created": "2026-12-09",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-20"
 }

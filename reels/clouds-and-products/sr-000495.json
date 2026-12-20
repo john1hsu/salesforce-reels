@@ -1,0 +1,168 @@
+{
+ "id": "sr-000495",
+ "title": "A pharma visit is a record too",
+ "style": "fact",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "mountain",
+ "cast": [
+  "penny",
+  "archie",
+  "gus"
+ ],
+ "beats": [
+  {
+   "say": "Penny plays a pharma rep visiting a clinic.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 60
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "In Life Sciences Cloud, Provider Visit records log products discussed and messages delivered.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 55
+    },
+    {
+     "id": "chart",
+     "x": 68,
+     "y": 30,
+     "anim": "bob"
+    }
+   ],
+   "sign": "PROVIDER VISIT",
+   "sfx": "coin"
+  },
+  {
+   "say": "Plus the marketing items left behind and the samples requested.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 60,
+     "anim": "drop"
+    },
+    {
+     "id": "scroll",
+     "x": 78,
+     "y": 50
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Samples even have eligibility, limits and allocations.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "penny",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "SAMPLE LIMITS",
+   "sfx": "zap"
+  },
+  {
+   "say": "Penny tries to leave forty samples. Gus blows the whistle.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "sweat"
+    },
+    {
+     "id": "gus",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 50,
+     "anim": "shake"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Life Sciences Cloud is Salesforce's industry cloud for pharmaceutical, biotech and medical device companies.",
+   "source": "articles/clouds-and-products/life-sciences-cloud.md",
+   "evidence": "industry cloud for pharmaceutical, biotech and medical device companies"
+  },
+  {
+   "claim": "Provider Visit records carry the products discussed and messages delivered.",
+   "source": "articles/clouds-and-products/life-sciences-cloud.md",
+   "evidence": "Provider Visit records carry the products discussed, messages delivered"
+  },
+  {
+   "claim": "Provider Visit records also carry marketing items left and samples requested.",
+   "source": "articles/clouds-and-products/life-sciences-cloud.md",
+   "evidence": "marketing items left and samples requested"
+  },
+  {
+   "claim": "The Visit Management model covers sample eligibility, limits and allocations.",
+   "source": "articles/clouds-and-products/life-sciences-cloud.md",
+   "evidence": "The model also covers sample eligibility, limits and allocations"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/life-sciences-cloud.md",
+   "id": "kt:life-sciences-cloud",
+   "title": "Life Sciences Cloud",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "46764f23f88cf965cb06a20ccb4e12d68de623bb"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

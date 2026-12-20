@@ -1,0 +1,168 @@
+{
+ "id": "sr-000492",
+ "title": "Never swap engines mid-flight",
+ "style": "story",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex's Jenkins pipeline takes off, testing in a fresh scratch org.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 65,
+     "y": 40,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Mid-flight, the CLI starts updating itself. Engines swap in the air.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 60,
+     "y": 35,
+     "anim": "shake"
+    },
+    {
+     "id": "gear",
+     "x": 75,
+     "y": 50,
+     "anim": "spin"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie's checklist: switch off CLI auto-updates on the build server.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 47,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "AUTOUPDATE: OFF",
+   "sfx": "blip"
+  },
+  {
+   "say": "Salesforce's guide warns they can interfere with running jobs.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 47
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Next night, smooth landing. Ada sips coffee.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "idle"
+    },
+    {
+     "id": "dex",
+     "x": 55,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 80,
+     "y": 60,
+     "anim": "fly-left"
+    },
+    {
+     "id": "coffee",
+     "x": 38,
+     "y": 58
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Salesforce documents a sample Jenkins pipeline that uses Salesforce CLI to test a project in a scratch org.",
+   "source": "articles/devops-and-alm/jenkins.md",
+   "evidence": "uses Salesforce CLI to test a project in a scratch org"
+  },
+  {
+   "claim": "Salesforce's Jenkins setup guide suggests disabling CLI auto-updates because they can interfere with running jobs.",
+   "source": "articles/devops-and-alm/jenkins.md",
+   "evidence": "because CLI auto-updates can interfere with running jobs"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/jenkins.md",
+   "id": "kt:jenkins",
+   "title": "Jenkins",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "e4a9a10dd7d1c1716075420624c36211adb1af82"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

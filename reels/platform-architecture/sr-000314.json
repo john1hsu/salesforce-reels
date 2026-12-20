@@ -148,11 +148,12 @@
    "title": "Group Membership Locking",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "e17bdf01a436ea9fc4643f6df432107ae96ae022"
+   "blob": "efa5a8a59c9008e52678783eee43dc2c529b1353"
   }
  ],
- "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
  "verified_release": "Winter '27",
  "created": "2026-12-10",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-20"
 }

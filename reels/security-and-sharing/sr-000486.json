@@ -1,0 +1,157 @@
+{
+ "id": "sr-000486",
+ "title": "Classic Encryption only encrypts its own field type",
+ "style": "myth",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "archie",
+  "gus"
+ ],
+ "myth": "Classic Encryption can be switched on for an existing field.",
+ "beats": [
+  {
+   "say": "Dex plans to encrypt the existing Notes field with Classic Encryption.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 72,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie says busted. Classic only encrypts its own field type, Text Encrypted.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 22,
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 45,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Encrypting existing fields is a Platform Encryption trick.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 35,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FACT",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "And Text Encrypted holds one hundred seventy-five characters, max.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 30,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MAX 175 CHARS"
+  },
+  {
+   "say": "Dex pastes in a novel. Gus blows the whistle.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "faint",
+     "emote": "sweat"
+    },
+    {
+     "id": "gus",
+     "x": 70,
+     "flip": true,
+     "anim": "enter-right"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Classic Encryption applies only to the dedicated Text (Encrypted) field type, not to existing fields.",
+   "source": "articles/security-and-sharing/classic-encryption.md",
+   "evidence": "Classic Encryption applies only to the dedicated Text (Encrypted) type"
+  },
+  {
+   "claim": "Encrypting existing custom fields of supported types is a Platform Encryption feature.",
+   "source": "articles/security-and-sharing/classic-encryption.md",
+   "evidence": "encrypting existing custom fields of supported types is a Platform Encryption feature"
+  },
+  {
+   "claim": "A Text (Encrypted) field has a maximum length of 175 characters.",
+   "source": "articles/security-and-sharing/classic-encryption.md",
+   "evidence": "with a maximum length of 175 characters"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/classic-encryption.md",
+   "id": "kt:classic-encryption",
+   "title": "Classic Encryption",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "989e1ace8c0ea38f2057553d65a9a4508f550e2b"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active",
+ "supersedes": "sr-000048"
+}

@@ -127,11 +127,12 @@
    "title": "Duplicate Management",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "a100dfaac943f9b3253378bb7075b2165199cac3"
+   "blob": "503f18bca39a66f7bb60e92ec263420439d96fca"
   }
  ],
- "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
  "verified_release": "Winter '27",
  "created": "2026-12-12",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-20"
 }

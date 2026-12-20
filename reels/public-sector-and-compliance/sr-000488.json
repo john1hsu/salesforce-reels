@@ -1,0 +1,160 @@
+{
+ "id": "sr-000488",
+ "title": "FedRAMP is not a GovRAMP hall pass",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "hotel-lobby",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "myth": "A FedRAMP authorization automatically counts as GovRAMP verification.",
+ "beats": [
+  {
+   "say": "Penny's product holds FedRAMP. Now a state buyer asks for GovRAMP.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny: 'Federal beats state. It counts automatically!'",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "suitcase",
+     "x": 70
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "boing"
+  },
+  {
+   "say": "Busted. Fast Track lets you submit your federal artifacts for review.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "They get checked against GovRAMP's own requirements. An input, not a substitute.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "idle"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 48,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "FACT: REVIEWED",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny sighs. So, not by Friday.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 40,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 72,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "GovRAMP verifies cloud products for US state and local government buyers.",
+   "source": "articles/public-sector-and-compliance/govramp.md",
+   "evidence": "meet a common security bar for US state and local government buyers"
+  },
+  {
+   "claim": "FedRAMP Fast Track lets providers submit existing federal artifacts for review against GovRAMP requirements.",
+   "source": "articles/public-sector-and-compliance/govramp.md",
+   "evidence": "lets providers submit existing federal artifacts"
+  },
+  {
+   "claim": "A FedRAMP authorization is an input to GovRAMP verification, not a substitute for it.",
+   "source": "articles/public-sector-and-compliance/govramp.md",
+   "evidence": "a FedRAMP authorization is an input to verification rather than a substitute for it"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/govramp.md",
+   "id": "kt:govramp",
+   "title": "GovRAMP",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "51974f048f86048f2750f46424afe20965e093a4"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

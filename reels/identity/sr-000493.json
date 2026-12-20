@@ -1,0 +1,164 @@
+{
+ "id": "sr-000493",
+ "title": "A flawless signature for the wrong robot",
+ "style": "fact",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "dungeon",
+ "cast": [
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "A token arrives at Bolt's door with a flawless signature.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "idle",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70
+    },
+    {
+     "id": "envelope",
+     "x": 55,
+     "y": 45,
+     "anim": "fly-left"
+    }
+   ],
+   "sfx": "coin"
+  },
+  {
+   "say": "Bolt announces: 'Signature valid. Opening the door.'",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 70,
+     "anim": "shake"
+    },
+    {
+     "id": "key",
+     "x": 50,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie: a signature proves only who signed. Not who the token was meant for.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "bolt",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "SIGNED BY, NOT FOR",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "So check the issuer and the audience too.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "nod",
+     "flip": true
+    },
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 50,
+     "y": 45,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "ISS + AUD",
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt reads the audience. It was for the coffee machine.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 70,
+     "y": 55,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A valid JWS signature proves only who signed, not who the token was meant for.",
+   "source": "articles/identity/json-web-signature.md",
+   "evidence": "proves only who signed, not who the token was meant for"
+  },
+  {
+   "claim": "Recipients must still check the issuer and audience of a signed token.",
+   "source": "articles/identity/json-web-signature.md",
+   "evidence": "recipients must still check issuer and audience"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/json-web-signature.md",
+   "id": "kt:json-web-signature",
+   "title": "JSON Web Signature",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "ae314ae0b2d77821eafbba35514db0ad46301c2c"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

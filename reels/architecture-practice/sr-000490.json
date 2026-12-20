@@ -1,0 +1,169 @@
+{
+ "id": "sr-000490",
+ "title": "Every arrow gets its own spec",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "office",
+ "cast": [
+  "archie",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Archie's diagram has one arrow. Dex cracks his knuckles: 'Coding now.'",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "jump",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 4
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie hands him an Interface Specification Document, one per interface.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 65,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 45,
+     "y": 50,
+     "anim": "fly-left"
+    }
+   ],
+   "sign": "ISD",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Source, target, sync or async, trigger, volume.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 62,
+     "y": 40,
+     "scale": 5,
+     "anim": "grow"
+    }
+   ],
+   "sign": "SYNC? ASYNC?",
+   "sfx": "blip"
+  },
+  {
+   "say": "The arrow becomes a contract to build and test.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "cheer"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "anim": "nod",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 50,
+     "y": 55
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Then Dex sees the full diagram. Forty-two arrows.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 65,
+     "scale": 5,
+     "anim": "shake"
+    }
+   ],
+   "sign": "42 ARROWS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "An Interface Specification Document describes one interface between Salesforce and another system in build-ready detail.",
+   "source": "articles/architecture-practice/interface-specification-document.md",
+   "evidence": "describes, in build-ready detail, one interface between Salesforce and another system"
+  },
+  {
+   "claim": "The ISD records the source system, target system, and whether the exchange is synchronous or asynchronous.",
+   "source": "articles/architecture-practice/interface-specification-document.md",
+   "evidence": "source system, target system, and whether the exchange is synchronous or asynchronous"
+  },
+  {
+   "claim": "The ISD records the trigger that starts the exchange and its expected volume and frequency.",
+   "source": "articles/architecture-practice/interface-specification-document.md",
+   "evidence": "the trigger that starts it, and its expected volume and frequency"
+  },
+  {
+   "claim": "The ISD turns each diagram arrow into a contract a developer can build and a tester can verify.",
+   "source": "articles/architecture-practice/interface-specification-document.md",
+   "evidence": "into a contract that a developer can build and a tester can verify"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/interface-specification-document.md",
+   "id": "kt:interface-specification-document",
+   "title": "Interface Specification Document",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "ffffe2dca650662710a0304410dd2e0cda3d6842"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

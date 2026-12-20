@@ -145,11 +145,12 @@
    "title": "External ID Fields",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "8737089105fd447834f5a78f5a4a740452072ba7"
+   "blob": "67dcb2ea314dececa36bcb5211a78831dc09ff5b"
   }
  ],
- "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
  "verified_release": "Winter '27",
  "created": "2026-12-15",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-20"
 }

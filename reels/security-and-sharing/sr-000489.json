@@ -1,0 +1,181 @@
+{
+ "id": "sr-000489",
+ "title": "The freezer full of encrypted traffic",
+ "style": "humor",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "supermarket",
+ "cast": [
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Bolt finds a mystery shopper stuffing the freezer with encrypted traffic.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 25,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "fridge",
+     "x": 72,
+     "scale": 4
+    },
+    {
+     "id": "envelope",
+     "x": 45,
+     "y": 45,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "No quantum computer needed today. Just storage and patience.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 25,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "fridge",
+     "x": 72,
+     "scale": 4,
+     "anim": "pulse"
+    },
+    {
+     "id": "clock",
+     "x": 45,
+     "y": 30
+    }
+   ],
+   "sign": "HARVEST NOW",
+   "sfx": "blip"
+  },
+  {
+   "say": "Someday, a quantum computer could crack the key exchange. Everything thaws.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 25,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "fridge",
+     "x": 72,
+     "scale": 4,
+     "anim": "shake"
+    },
+    {
+     "id": "key",
+     "x": 45,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sign": "DECRYPT LATER",
+   "fx": "dark",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie's fix: post-quantum key establishment. Nothing else truly closes the door.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "bolt",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 47,
+     "y": 45,
+     "anim": "grow"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Bolt relabels the freezer: best before Q-Day.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "fridge",
+     "x": 70,
+     "scale": 4
+    },
+    {
+     "id": "tag",
+     "x": 55,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "sign": "BEST BEFORE Q-DAY",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In harvest now, decrypt later, an adversary intercepts and stores encrypted data today to decrypt it later.",
+   "source": "articles/security-and-sharing/harvest-now-decrypt-later.md",
+   "evidence": "intercepts and stores encrypted data today"
+  },
+  {
+   "claim": "The attacker needs no quantum computer at capture time, only storage and patience.",
+   "source": "articles/security-and-sharing/harvest-now-decrypt-later.md",
+   "evidence": "at the moment of capture, only storage and patience"
+  },
+  {
+   "claim": "A cryptographically relevant quantum computer could break the public-key key exchange that protected the data.",
+   "source": "articles/security-and-sharing/harvest-now-decrypt-later.md",
+   "evidence": "can break the public-key key exchange that protected it"
+  },
+  {
+   "claim": "Post-quantum key establishment is the only fundamental defence against harvest now, decrypt later.",
+   "source": "articles/security-and-sharing/harvest-now-decrypt-later.md",
+   "evidence": "PQC key establishment is the only fundamental defence"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/harvest-now-decrypt-later.md",
+   "id": "kt:harvest-now-decrypt-later",
+   "title": "Harvest Now, Decrypt Later",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "93c8f57507c58b3fbde8ac82dd2a674b7bae33de"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

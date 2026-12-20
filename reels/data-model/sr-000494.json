@@ -1,0 +1,166 @@
+{
+ "id": "sr-000494",
+ "title": "Truncate empties the bin too",
+ "style": "story",
+ "topics": [
+  "data-model"
+ ],
+ "backdrop": "stadium",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Sandbox reset day. Dex wants his custom object empty, fast.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 70,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Ada clicks Truncate. Salesforce makes her type the object's name first.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 15,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 65,
+     "y": 55
+    }
+   ],
+   "sign": "TYPE THE NAME",
+   "sfx": "blip"
+  },
+  {
+   "say": "No undo. It even clears that object's Recycle Bin.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 68,
+     "anim": "shake"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "Field history and attached tasks and notes go too.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 60,
+     "y": 45,
+     "anim": "fly-right"
+    },
+    {
+     "id": "calendar",
+     "x": 75,
+     "y": 35,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The object itself stays. Dex: 'Like new!' Ada sips coffee.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "ada",
+     "x": 65,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 48,
+     "anim": "pulse"
+    },
+    {
+     "id": "coffee",
+     "x": 74,
+     "y": 55
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Before truncating, the admin must type the object's name, a speed bump for an action that cannot be undone.",
+   "source": "articles/data-model/custom-object-truncation.md",
+   "evidence": "a deliberate speed bump for an action that cannot be undone"
+  },
+  {
+   "claim": "Truncation also removes the object's records from the Recycle Bin.",
+   "source": "articles/data-model/custom-object-truncation.md",
+   "evidence": "removes the object's records from the Recycle Bin"
+  },
+  {
+   "claim": "Truncation erases the object's field history and deletes events, tasks, notes and attachments tied to each record.",
+   "source": "articles/data-model/custom-object-truncation.md",
+   "evidence": "erases the object's field history, and deletes the events, tasks, notes"
+  },
+  {
+   "claim": "Truncation keeps the custom object itself and its metadata in place.",
+   "source": "articles/data-model/custom-object-truncation.md",
+   "evidence": "leaves the object itself and its metadata in place"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-model/custom-object-truncation.md",
+   "id": "kt:custom-object-truncation",
+   "title": "Custom Object Truncation",
+   "domain": "data-model",
+   "release": "Winter '27",
+   "blob": "d822835447bf791565ae01f3d33684fdc1fffd22"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}

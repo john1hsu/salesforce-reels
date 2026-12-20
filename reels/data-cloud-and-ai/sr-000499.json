@@ -1,0 +1,165 @@
+{
+ "id": "sr-000499",
+ "title": "mytable and myTable walk into a query",
+ "style": "humor",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "dex",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Dex writes Data 360 SQL. Capital letters everywhere, no quotes.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 68,
+     "y": 55
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Data 360 SQL folds unquoted names to lowercase. Quoted names keep their case.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 70,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50,
+     "scale": 4,
+     "anim": "drop"
+    }
+   ],
+   "sign": "lowercase",
+   "sfx": "zap"
+  },
+  {
+   "say": "So unquoted mytable won't match quoted myTable. Sound the same? Not to SQL.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 55,
+     "y": 40,
+     "anim": "spin"
+    },
+    {
+     "id": "tag",
+     "x": 75,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "mytable != myTable",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: always double-quote table and column names.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 48,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "\"QUOTE IT\"",
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex now quotes everything. Even lunch.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "pizza",
+     "x": 68,
+     "y": 55,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Data 360 SQL, identifiers fold to lowercase unless quoted.",
+   "source": "articles/data-cloud-and-ai/data-360-sql.md",
+   "evidence": "Identifiers fold to lowercase unless quoted"
+  },
+  {
+   "claim": "Quoted identifiers keep their case, so an unquoted mytable won't match a quoted myTable.",
+   "source": "articles/data-cloud-and-ai/data-360-sql.md",
+   "evidence": "Quoted identifiers keep their case"
+  },
+  {
+   "claim": "Salesforce recommends always double-quoting table and column names in Data 360 SQL.",
+   "source": "articles/data-cloud-and-ai/data-360-sql.md",
+   "evidence": "Salesforce recommends always double-quoting table and column names"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-360-sql.md",
+   "id": "kt:data-360-sql",
+   "title": "Data 360 SQL",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "e6786a9e18affa3106e5a949d38e6c788f1ac765"
+  }
+ ],
+ "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "verified_release": "Winter '27",
+ "created": "2026-12-20",
+ "status": "active"
+}
