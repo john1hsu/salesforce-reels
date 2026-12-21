@@ -129,5 +129,6 @@
  "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
  "verified_release": "Winter '27",
  "created": "2026-12-15",
- "status": "active"
+ "status": "retired",
+ "retired_reason": "Source article communication-plan was removed from the knowledge graph"
 }

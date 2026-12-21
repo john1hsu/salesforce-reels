@@ -155,5 +155,6 @@
  "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
  "verified_release": "Winter '27",
  "created": "2026-12-19",
- "status": "active"
+ "status": "retired",
+ "retired_reason": "Source article critical-path-method was removed from the knowledge graph"
 }

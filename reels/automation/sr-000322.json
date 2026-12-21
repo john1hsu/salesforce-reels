@@ -153,11 +153,12 @@
    "title": "Flow Builder",
    "domain": "automation",
    "release": "Winter '27",
-   "blob": "8dae100959873fdc07424265f85367629e05485e"
+   "blob": "3a2b7c814faacb0550800bf9ff0070ed69060f71"
   }
  ],
- "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "source_commit": "911bb33ec75d16f22ecb31d1f03aae3dd4bcd7ce",
  "verified_release": "Winter '27",
  "created": "2026-12-11",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-21"
 }

@@ -155,11 +155,12 @@
    "title": "Business Case",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "590af7b70db5f0433a354a46684b1bb00fecf4d0"
+   "blob": "f9d2cbaaca9a20fa6f234698ecb97373e161eefd"
   }
  ],
- "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "source_commit": "911bb33ec75d16f22ecb31d1f03aae3dd4bcd7ce",
  "verified_release": "Winter '27",
  "created": "2026-12-01",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-21"
 }

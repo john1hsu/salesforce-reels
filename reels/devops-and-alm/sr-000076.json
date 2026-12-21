@@ -135,11 +135,12 @@
    "title": "Application Lifecycle Management",
    "domain": "devops-and-alm",
    "release": "Winter '27",
-   "blob": "2a48e1af828a9b147034e9b12c8bc6b6500671b7"
+   "blob": "c8a14f75f5ac51a547e60bdb0869883490db18e4"
   }
  ],
- "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "source_commit": "911bb33ec75d16f22ecb31d1f03aae3dd4bcd7ce",
  "verified_release": "Winter '27",
  "created": "2026-11-28",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-21"
 }

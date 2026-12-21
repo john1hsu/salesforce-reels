@@ -154,11 +154,12 @@
    "title": "Apex",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "4aca2723593c462a9a996092ec7e673c62356427"
+   "blob": "8f8383a4b41210a9bc12db33cecccb1c6a95be76"
   }
  ],
- "source_commit": "3ea374f6fafb0d8f6a4bcd0233dfc6c97a73c70c",
+ "source_commit": "911bb33ec75d16f22ecb31d1f03aae3dd4bcd7ce",
  "verified_release": "Winter '27",
  "created": "2026-11-26",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-21"
 }

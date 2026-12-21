@@ -151,5 +151,6 @@
  "source_commit": "63894915e206ea19080e5ef02d69e3d32bf06d72",
  "verified_release": "Winter '27",
  "created": "2026-12-13",
- "status": "active"
+ "status": "retired",
+ "retired_reason": "Source article change-order-process was removed from the knowledge graph"
 }

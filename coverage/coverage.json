@@ -1,21 +1,23 @@
 {
- "reels_in_feed": 497,
+ "reels_in_feed": 493,
  "by_status": {
-  "active": 497,
+  "active": 478,
+  "retired": 4,
+  "stale": 15,
   "superseded": 2
  },
- "articles_covered": 493,
+ "articles_covered": 489,
  "by_style": {
-  "fact": 123,
-  "humor": 129,
+  "fact": 122,
+  "humor": 127,
   "myth": 122,
-  "story": 123
+  "story": 122
  },
  "by_topic": {
-  "architecture-practice": 41,
+  "architecture-practice": 38,
   "automation": 42,
   "clouds-and-products": 41,
-  "data-cloud-and-ai": 42,
+  "data-cloud-and-ai": 41,
   "data-model": 42,
   "development": 42,
   "devops-and-alm": 41,
@@ -26,19 +28,19 @@
   "security-and-sharing": 41
  },
  "by_cast": {
-  "ada": 261,
-  "archie": 270,
+  "ada": 259,
+  "archie": 266,
   "bolt": 128,
-  "dex": 329,
+  "dex": 325,
   "gus": 61,
-  "penny": 246
+  "penny": 244
  },
  "by_backdrop": {
-  "airfield": 23,
+  "airfield": 22,
   "ballroom": 30,
   "beach": 30,
   "city-night": 31,
-  "classroom": 30,
+  "classroom": 29,
   "dungeon": 30,
   "forest": 29,
   "hotel-lobby": 8,
@@ -50,9 +52,9 @@
   "server-room": 29,
   "space": 30,
   "stadium": 31,
-  "stage": 31,
+  "stage": 30,
   "supermarket": 7,
-  "wild-west": 30
+  "wild-west": 29
  },
  "by_article": {
   "articles/architecture-practice/agentforce-architecture-patterns.md": 1,
@@ -75,9 +77,6 @@
   "articles/architecture-practice/certified-technical-architect.md": 1,
   "articles/architecture-practice/change-control-board.md": 1,
   "articles/architecture-practice/change-management-and-adoption.md": 1,
-  "articles/architecture-practice/change-order-process.md": 1,
-  "articles/architecture-practice/communication-plan.md": 1,
-  "articles/architecture-practice/critical-path-method.md": 1,
   "articles/architecture-practice/cta-review-board.md": 1,
   "articles/architecture-practice/current-state-assessment.md": 1,
   "articles/architecture-practice/cutover-plan.md": 1,
@@ -200,7 +199,6 @@
   "articles/data-cloud-and-ai/agentforce-testing-center.md": 1,
   "articles/data-cloud-and-ai/agentforce.md": 1,
   "articles/data-cloud-and-ai/ai-models.md": 1,
-  "articles/data-cloud-and-ai/artificial-intelligence.md": 1,
   "articles/data-cloud-and-ai/atlas-reasoning-engine.md": 1,
   "articles/data-cloud-and-ai/calculated-insights.md": 1,
   "articles/data-cloud-and-ai/consent-management-in-data-cloud.md": 1,

@@ -141,11 +141,12 @@
    "title": "Asynchronous Apex",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "b1f2a5fd9a92ca425e18fbb4a889e54973141936"
+   "blob": "541ffb9b330e792396f5f980e29c4e8e03eb3360"
   }
  ],
- "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "source_commit": "911bb33ec75d16f22ecb31d1f03aae3dd4bcd7ce",
  "verified_release": "Winter '27",
  "created": "2026-12-10",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-21"
 }

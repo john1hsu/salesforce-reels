@@ -147,11 +147,12 @@
    "title": "Apex Triggers",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "b1377e97b677b1564b10f0ecfcae55635189ccb7"
+   "blob": "7fccdd078eb34a153921ef0cc98ce4fab214a726"
   }
  ],
- "source_commit": "697aed4feb5578cde746fe7cc5ced1212014f75a",
+ "source_commit": "911bb33ec75d16f22ecb31d1f03aae3dd4bcd7ce",
  "verified_release": "Winter '27",
  "created": "2026-12-10",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-21"
 }

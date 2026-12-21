@@ -136,5 +136,6 @@
  "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
  "verified_release": "Winter '27",
  "created": "2026-12-12",
- "status": "active"
+ "status": "retired",
+ "retired_reason": "Source article artificial-intelligence was removed from the knowledge graph"
 }

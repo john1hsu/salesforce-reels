@@ -130,11 +130,12 @@
    "title": "Content Document Model",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "70414e11128ea19953ef6d35c5125d0617600137"
+   "blob": "dc7d3bbab8d1b1da757206e7df090c03cf03366c"
   }
  ],
- "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "source_commit": "911bb33ec75d16f22ecb31d1f03aae3dd4bcd7ce",
  "verified_release": "Winter '27",
  "created": "2026-11-29",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-21"
 }
