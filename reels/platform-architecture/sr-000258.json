@@ -126,11 +126,12 @@
    "title": "Application Containers",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "0aa231e3431070509e754b5d5296581bff07f9d8"
+   "blob": "56e8d4a6fedd00f4d0d35fc80409e83ebe8a8696"
   }
  ],
- "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-12-08",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-22"
 }

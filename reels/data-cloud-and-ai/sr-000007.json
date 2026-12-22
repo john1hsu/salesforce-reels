@@ -148,11 +148,12 @@
    "title": "Agent Actions",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "00ce543a01a577060273a52f595a0a8bc7c1d80c"
+   "blob": "1a34185491e06702d077f74db20b669d082d6997"
   }
  ],
- "source_commit": "3ea374f6fafb0d8f6a4bcd0233dfc6c97a73c70c",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-11-26",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-22"
 }

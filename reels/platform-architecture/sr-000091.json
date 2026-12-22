@@ -144,11 +144,12 @@
    "title": "CAP Theorem",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "8076583a5d88260ed82c4fb3586690ec80dffd34"
+   "blob": "2f86a1b5d8b5df00b2f7574186485242cf70b7cf"
   }
  ],
- "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-11-29",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-22"
 }

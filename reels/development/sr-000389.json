@@ -145,11 +145,12 @@
    "title": "Batch Apex",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "460a3c4378b5c86feacf3402c1d36695f94ef3ec"
+   "blob": "53b995e37da8ad55606b6ada077b7bb1e2554c09"
   }
  ],
- "source_commit": "93f485a86a5e2d9bf5df96fbca4616b457bf5edc",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-12-14",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-22"
 }

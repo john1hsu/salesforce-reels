@@ -121,11 +121,12 @@
    "title": "External Client Apps",
    "domain": "identity",
    "release": "Winter '27",
-   "blob": "c77b8bfa4441adebbaa66b48d4f691b4e4a0dc96"
+   "blob": "685dd41d3bf5ea945e6e8b359735b18618f9c3b3"
   }
  ],
- "source_commit": "2a3ecc95c7cb7905bf3a06b4a5fc949a6895efa8",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-12-06",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-22"
 }

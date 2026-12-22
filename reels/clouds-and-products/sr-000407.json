@@ -145,11 +145,12 @@
    "title": "Salesforce Knowledge",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "ddbf2100198f23b36c710c436fa0051355d1923a"
+   "blob": "122b647d3c8d3d4a5d60eb05b3c1917c9c78c919"
   }
  ],
- "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-12-15",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-22"
 }

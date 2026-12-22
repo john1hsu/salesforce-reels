@@ -123,11 +123,12 @@
    "title": "Experience Builder",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "41da957a97cfbfc2837ce877483a98c042a7c7cc"
+   "blob": "ff460e0fb06a88dfd44b2dceec9b25934a725ac7"
   }
  ],
- "source_commit": "6d6d26574a11f721f26a66255af8d05fe77ed0bd",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-12-08",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-22"
 }

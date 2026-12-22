@@ -1,0 +1,151 @@
+{
+ "id": "sr-000500",
+ "title": "Three ovens for one launch cake",
+ "style": "fact",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "kitchen",
+ "cast": [
+  "penny",
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Penny bakes the launch cake in one oven. Dex trips on the cord.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 28,
+     "anim": "shake",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "anim": "faint",
+     "emote": "sweat",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "cake",
+     "x": 50,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Hyperforce copies mission-critical services and data across at least three availability zones.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 22,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 52
+    },
+    {
+     "id": "server",
+     "x": 70
+    },
+    {
+     "id": "server",
+     "x": 88
+    }
+   ],
+   "sign": "3+ ZONES",
+   "sfx": "powerup"
+  },
+  {
+   "say": "One zone fails? The others carry on. Ada just sips.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 25,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 55,
+     "anim": "shake"
+    },
+    {
+     "id": "server",
+     "x": 72,
+     "anim": "pulse"
+    },
+    {
+     "id": "server",
+     "x": 89,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Now Penny bakes in three ovens. Dex trips again. The party's still on.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "anim": "faint",
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "cake",
+     "x": 50,
+     "anim": "bob"
+    }
+   ],
+   "fx": "confetti",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Hyperforce replicates mission-critical services and data across at least three availability zones.",
+   "source": "articles/platform-architecture/hyperforce.md",
+   "evidence": "Mission-critical services and data are replicated across at least three availability zones"
+  },
+  {
+   "claim": "A failure in one Hyperforce availability zone doesn't affect the others.",
+   "source": "articles/platform-architecture/hyperforce.md",
+   "evidence": "a failure in one zone doesn't affect the others"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/hyperforce.md",
+   "id": "kt:hyperforce",
+   "title": "Hyperforce",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "6fa11fcf97e6573d8521bdcfa2818bd0dd6142ce"
+  }
+ ],
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
+ "verified_release": "Winter '27",
+ "created": "2026-12-22",
+ "status": "active",
+ "supersedes": "sr-000272"
+}

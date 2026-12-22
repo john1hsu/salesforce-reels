@@ -125,12 +125,12 @@
    "title": "Agentforce",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "e5b33a4de1a707e159cbcd05df33eb0df041b2b1"
+   "blob": "cdb47043a3b37b6d1a9aa4eb5811e5480ba7110c"
   }
  ],
- "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-11-27",
  "status": "active",
- "verified": "2026-11-29"
+ "verified": "2026-12-22"
 }

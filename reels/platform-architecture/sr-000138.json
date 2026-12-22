@@ -157,11 +157,12 @@
    "title": "Cloud Computing",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "c757fdb28ca4f5efa57f2c5907ab1131fcd45927"
+   "blob": "cd31938bdd32e17751e6d769668c4b7dac5d6647"
   }
  ],
- "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-12-01",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-22"
 }

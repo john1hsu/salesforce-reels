@@ -144,11 +144,12 @@
    "title": "Aura Components",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "20caef8cc05aa70eaa5e35af9d13814353bd2c76"
+   "blob": "52c09256ab616fa99b85669a68ce377c88bb4d23"
   }
  ],
- "source_commit": "06d0376c3241562270c0e4b93509bb1147dc2355",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-12-12",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-22"
 }

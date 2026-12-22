@@ -140,11 +140,12 @@
    "title": "Domain Name System",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "a7eb370021480733ad714f5daea72b76b3b5eda9"
+   "blob": "9a8806ff7c8a17a9d6c55372bbf567ea3a9f396a"
   }
  ],
- "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-12-15",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-22"
 }

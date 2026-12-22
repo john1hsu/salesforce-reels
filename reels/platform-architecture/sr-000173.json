@@ -157,11 +157,12 @@
    "title": "Content Delivery Network",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "66090945d7018bbaa04a635d754b557c04d15995"
+   "blob": "6acb2aa14cd085ed2c10a2f64d1341da23f0b963"
   }
  ],
- "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-12-03",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-22"
 }

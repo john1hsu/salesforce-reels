@@ -153,11 +153,12 @@
    "title": "Agent Development Lifecycle",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "8958a9628b7291db48db5c3761b1d9222cc10983"
+   "blob": "78b776617d51062a06f5a59da3a9b43f8b618cd7"
   }
  ],
- "source_commit": "bd93276dae33764cd7a749280630e0960e16dea1",
+ "source_commit": "c8d9e0095dac93c26a16930a4e3a2309ea2f4781",
  "verified_release": "Winter '27",
  "created": "2026-11-26",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-22"
 }
