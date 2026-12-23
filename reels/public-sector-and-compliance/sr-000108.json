@@ -160,11 +160,12 @@
    "title": "COSO Internal Control Framework",
    "domain": "public-sector-and-compliance",
    "release": "Winter '27",
-   "blob": "860137b0a8400e2f930b91206808f192a6c41a25"
+   "blob": "199929bc91948c1ff0ec6afe8312de42bbd03d29"
   }
  ],
- "source_commit": "bc9a63c7e83f7c0d73620382ebd9884870765047",
+ "source_commit": "3f2556a0d53827116b01b992c15ac4c299b249fb",
  "verified_release": "Winter '27",
  "created": "2026-11-30",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-23"
 }

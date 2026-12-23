@@ -155,11 +155,12 @@
    "title": "Government Cloud Plus",
    "domain": "public-sector-and-compliance",
    "release": "Winter '27",
-   "blob": "56635ca54604be79423eea27c3a9d885f5f7049b"
+   "blob": "4e365db446e8d233397b75f187ee01df717f0fd4"
   }
  ],
- "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "source_commit": "3f2556a0d53827116b01b992c15ac4c299b249fb",
  "verified_release": "Winter '27",
  "created": "2026-12-16",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

@@ -120,11 +120,12 @@
    "title": "Dev Hub",
    "domain": "devops-and-alm",
    "release": "Winter '27",
-   "blob": "d8d5beadf6c19032ec0611dfc4c80094d3eb1d22"
+   "blob": "daa0b2fce7deae756e24b32bde22804e05679503"
   }
  ],
- "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "source_commit": "3f2556a0d53827116b01b992c15ac4c299b249fb",
  "verified_release": "Winter '27",
  "created": "2026-12-07",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

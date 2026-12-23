@@ -170,11 +170,12 @@
    "title": "Access Control Models",
    "domain": "security-and-sharing",
    "release": "Winter '27",
-   "blob": "411a6fea8305687d7293b27398e0b23d4283ef95"
+   "blob": "6abe9a63988d96afa44a7e2e2ad4c82a0a462256"
   }
  ],
- "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "source_commit": "3f2556a0d53827116b01b992c15ac4c299b249fb",
  "verified_release": "Winter '27",
  "created": "2026-12-01",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-23"
 }

@@ -151,11 +151,12 @@
    "title": "Governance, Risk and Compliance",
    "domain": "public-sector-and-compliance",
    "release": "Winter '27",
-   "blob": "27945bad22681889ba1b640d505afb296babb7ea"
+   "blob": "a7da8e3405d347b1ec9ddf5e1978539b94df0187"
   }
  ],
- "source_commit": "0fb6b951708e15d79836eb2de35e2116da2b1aaa",
+ "source_commit": "3f2556a0d53827116b01b992c15ac4c299b249fb",
  "verified_release": "Winter '27",
  "created": "2026-12-15",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-23"
 }

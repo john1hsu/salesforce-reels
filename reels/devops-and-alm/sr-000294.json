@@ -130,11 +130,12 @@
    "title": "DevOps Center",
    "domain": "devops-and-alm",
    "release": "Winter '27",
-   "blob": "ed05756cb12d28086b0ed52b831f9736cb942614"
+   "blob": "fa3823d41bf45e8f2197aefc14bb7a86be90c902"
   }
  ],
- "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "source_commit": "3f2556a0d53827116b01b992c15ac4c299b249fb",
  "verified_release": "Winter '27",
  "created": "2026-12-09",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

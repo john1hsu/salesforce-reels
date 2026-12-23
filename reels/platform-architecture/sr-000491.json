@@ -151,11 +151,12 @@
    "title": "ISO/IEC 25010",
    "domain": "platform-architecture",
    "release": "Winter '27",
-   "blob": "5102d1ff99fee4e812a807a592e6974d8cec5403"
+   "blob": "19498e4f24a9d8578e18a603cebdf9d534623d21"
   }
  ],
- "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "source_commit": "3f2556a0d53827116b01b992c15ac4c299b249fb",
  "verified_release": "Winter '27",
  "created": "2026-12-20",
- "status": "stale"
+ "status": "active",
+ "verified": "2026-12-23"
 }

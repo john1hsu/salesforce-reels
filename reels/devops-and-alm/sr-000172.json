@@ -153,11 +153,12 @@
    "title": "Salesforce Code Analyzer",
    "domain": "devops-and-alm",
    "release": "Winter '27",
-   "blob": "477e152de68a69d93a3dbf3fcfe0bb146695b8c5"
+   "blob": "f36d11b99bace22f33c5577e5cf22427749e61d3"
   }
  ],
- "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "source_commit": "3f2556a0d53827116b01b992c15ac4c299b249fb",
  "verified_release": "Winter '27",
  "created": "2026-12-03",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

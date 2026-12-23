@@ -136,11 +136,12 @@
    "title": "Bulk API 2.0",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "459ea9ca158f7b5b11ff7265f013487dbef864bc"
+   "blob": "a3e8403d661f87971e54f04f4b873dfe8c9aad78"
   }
  ],
- "source_commit": "b2ee0bf498402d8c96dc4ea9f7492888a8236614",
+ "source_commit": "3f2556a0d53827116b01b992c15ac4c299b249fb",
  "verified_release": "Winter '27",
  "created": "2026-12-02",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

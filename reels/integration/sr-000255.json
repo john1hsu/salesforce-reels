@@ -134,12 +134,12 @@
    "title": "Change Data Capture",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "26830b6e8c70e707c77e679a6fd87cbedf907058"
+   "blob": "58893761a44cacce17c5769640c56b0c8ae0c98e"
   }
  ],
- "source_commit": "3bd46aaa72f9f7fffa83771a2c7ebbd29ad88a1d",
+ "source_commit": "3f2556a0d53827116b01b992c15ac4c299b249fb",
  "verified_release": "Winter '27",
  "created": "2026-12-07",
  "status": "active",
- "verified": "2026-12-20"
+ "verified": "2026-12-23"
 }

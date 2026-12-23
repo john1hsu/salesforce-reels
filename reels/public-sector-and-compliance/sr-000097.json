@@ -142,5 +142,6 @@
  "source_commit": "d4c006be5a0e6b084dda75bb48cf8167816e6ffc",
  "verified_release": "Winter '27",
  "created": "2026-11-29",
- "status": "stale"
+ "status": "retired",
+ "retired_reason": "source article corporate-governance.md was removed from the knowledge graph"
 }

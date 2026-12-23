@@ -142,11 +142,12 @@
    "title": "Field-Level Security",
    "domain": "security-and-sharing",
    "release": "Winter '27",
-   "blob": "3210d62a2d22a4659f94ad378f4f294f38635fb3"
+   "blob": "5be84cbec4817c0f47f44663774cf8c1fbf6a06c"
   }
  ],
- "source_commit": "d8bde841e128ae0bef2ac89a301c9d6e33dbedc4",
+ "source_commit": "3f2556a0d53827116b01b992c15ac4c299b249fb",
  "verified_release": "Winter '27",
  "created": "2026-12-16",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-23"
 }

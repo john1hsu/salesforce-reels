@@ -1,0 +1,168 @@
+{
+ "id": "sr-000501",
+ "title": "Dex studied the future",
+ "style": "fact",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "museum",
+ "cast": [
+  "dex",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex crams for the Agentforce Financial Services accreditation.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 70,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "AP-208",
+   "sfx": "blip"
+  },
+  {
+   "say": "He memorizes every new Agentforce skill for banking and loans.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "nod",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "computer",
+     "x": 70
+    },
+    {
+     "id": "coin",
+     "x": 80,
+     "y": 40,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Archie taps the exam guide. Its questions align to Summer twenty-four.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "anim": "enter-right",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    }
+   ],
+   "sign": "SUMMER '24",
+   "sfx": "boing"
+  },
+  {
+   "say": "So features added since then may not be tested at all.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 68,
+     "anim": "talk",
+     "flip": true
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 50,
+     "y": 40,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Dex: I studied the future. Ada sips.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk"
+    },
+    {
+     "id": "ada",
+     "x": 70,
+     "anim": "idle",
+     "flip": true,
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 60,
+     "y": 55
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The AP-208 credential is the Accredited Professional exam for Agentforce Financial Services implementers.",
+   "source": "articles/architecture-practice/agentforce-financial-services-accredited-professional.md",
+   "evidence": "Accredited Professional (AP) credential, exam code AP-208"
+  },
+  {
+   "claim": "The exam guide says its questions align to the Summer '24 release.",
+   "source": "articles/architecture-practice/agentforce-financial-services-accredited-professional.md",
+   "evidence": "the guide says its questions align to the Summer '24 release"
+  },
+  {
+   "claim": "Features added since Summer '24, such as Agentforce skills for banking and loans, may not be tested.",
+   "source": "articles/architecture-practice/agentforce-financial-services-accredited-professional.md",
+   "evidence": "may not be tested even though they now ship with the product"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/agentforce-financial-services-accredited-professional.md",
+   "id": "kt:agentforce-financial-services-accredited-professional",
+   "title": "Salesforce Accredited Agentforce Financial Services Professional",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "5064242c730041c0b95b28794f2b713adb98414c"
+  }
+ ],
+ "source_commit": "3f2556a0d53827116b01b992c15ac4c299b249fb",
+ "verified_release": "Winter '27",
+ "created": "2026-12-23",
+ "status": "active"
+}
