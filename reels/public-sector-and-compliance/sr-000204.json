@@ -129,11 +129,12 @@
    "title": "DoD Cloud Computing Security Requirements Guide",
    "domain": "public-sector-and-compliance",
    "release": "Winter '27",
-   "blob": "2c2acefbede6db30e257a462648b23d3ca787910"
+   "blob": "783a3d771d06abe70a488167f3e4e96cf1cae4d8"
   }
  ],
- "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
  "verified_release": "Winter '27",
  "created": "2026-12-05",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

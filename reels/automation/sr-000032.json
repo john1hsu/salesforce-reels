@@ -138,12 +138,12 @@
    "title": "Approval Processes",
    "domain": "automation",
    "release": "Winter '27",
-   "blob": "554d20a54c6d1f3628ee60c0ee57912c57eda14c"
+   "blob": "102ab0582b3ae381e3877119d396afcbaa339a0a"
   }
  ],
- "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
  "verified_release": "Winter '27",
  "created": "2026-11-26",
  "status": "active",
- "verified": "2026-12-09"
+ "verified": "2026-12-24"
 }

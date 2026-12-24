@@ -1227,6 +1227,30 @@
     "kgggggggggggk",
     "kkkkkkkkkkkkk"
    ]
+  },
+  {
+   "id": "ghost",
+   "description": "Friendly little ghost with a wavy hem",
+   "palette": {
+    "k": "#1a1c2c",
+    "w": "#eef2ff",
+    "s": "#b8c4e8",
+    "b": "#3b3f8c"
+   },
+   "rows": [
+    "...kkkkkk...",
+    "..kwwwwwwk..",
+    ".kwwwwwwwsk.",
+    ".kwbbwwbbsk.",
+    ".kwbbwwbbsk.",
+    ".kwwwwwwwsk.",
+    ".kwwwbbwwsk.",
+    ".kwwwwwwwsk.",
+    ".kwwwwwwwsk.",
+    ".kwwwwwwwsk.",
+    ".kwwkwwkwsk.",
+    ".kk..kk..kk."
+   ]
   }
  ]
 }

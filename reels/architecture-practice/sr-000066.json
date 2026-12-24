@@ -150,11 +150,12 @@
    "title": "Archiving Strategy",
    "domain": "architecture-practice",
    "release": "Winter '27",
-   "blob": "eb04e3d628c2b4b779c73a4765402b25edf9c476"
+   "blob": "04acf3c79e1d5784a441962dafdc18a96a3454d1"
   }
  ],
- "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
  "verified_release": "Winter '27",
  "created": "2026-11-28",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

@@ -1,0 +1,157 @@
+{
+ "id": "sr-000508",
+ "title": "Swap the license, lose the extras",
+ "style": "myth",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "supermarket",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "myth": "You can pick any user license now and switch it later with no side effects.",
+ "beats": [
+  {
+   "say": "Dex says: pick any license now. Switching later is harmless.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "cart",
+     "x": 68
+    },
+    {
+     "id": "tag",
+     "x": 68,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "blip"
+  },
+  {
+   "say": "He swaps Penny's user license. Click.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 50,
+     "y": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "sfx": "zap"
+  },
+  {
+   "say": "Her permission sets vanish. Her permission set licenses too.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 60,
+     "flip": true,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 35,
+     "y": 45,
+     "anim": "fly-left"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Busted. Changing a user license removes the assigned permission sets and permission set licenses.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 55
+    }
+   ],
+   "sign": "BUSTED",
+   "sfx": "rimshot"
+  },
+  {
+   "say": "Ada sips. Get the first choice right.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 60,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "sfx": "blip"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Changing a user license removes the user's assigned permission sets and permission set licenses.",
+   "source": "articles/architecture-practice/licensing-strategy.md",
+   "evidence": "It removes the user's assigned permission sets and permission set licenses"
+  },
+  {
+   "claim": "Because changing a user license is disruptive, the initial license choice should be right.",
+   "source": "articles/architecture-practice/licensing-strategy.md",
+   "evidence": "so get the initial choice right"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/licensing-strategy.md",
+   "id": "kt:licensing-strategy",
+   "title": "Licensing Strategy",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "5ea9b4eed26c99a8b3cbe64bf076ded73462ec40"
+  }
+ ],
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
+ "verified_release": "Winter '27",
+ "created": "2026-12-24",
+ "status": "active"
+}

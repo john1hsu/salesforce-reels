@@ -1,0 +1,144 @@
+{
+ "id": "sr-000507",
+ "title": "IL5 is a federal-only party",
+ "style": "fact",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "ballroom",
+ "cast": [
+  "archie",
+  "penny",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Impact Level four versus five. The real difference? Who shares your building.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68
+    }
+   ],
+   "sign": "IL4 VS IL5",
+   "sfx": "blip"
+  },
+  {
+   "say": "At IL4, a cloud may share hardware with other customers, given strong virtual separation.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "dex",
+     "x": 70,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 50
+    }
+   ],
+   "sign": "IL4: SHARED OK",
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "At IL5, only the federal government community gets on the guest list.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 50,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 72,
+     "anim": "pulse"
+    },
+    {
+     "id": "door",
+     "x": 25
+    }
+   ],
+   "sign": "IL5: FEDS ONLY",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Everyone else, even state and local governments, gets physically separated.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "exit-right",
+     "emote": "..."
+    },
+    {
+     "id": "archie",
+     "x": 30
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 50,
+     "anim": "drop"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The practical difference between IL4 and IL5 is tenancy.",
+   "source": "articles/public-sector-and-compliance/il4-and-il5.md",
+   "evidence": "The practical difference between IL4 and IL5 is tenancy"
+  },
+  {
+   "claim": "At IL4 a provider may share hardware with other customers if it demonstrates strong virtual separation.",
+   "source": "articles/public-sector-and-compliance/il4-and-il5.md",
+   "evidence": "may share hardware with other customers if it demonstrates strong virtual separation"
+  },
+  {
+   "claim": "At IL5 only the federal government community is eligible.",
+   "source": "articles/public-sector-and-compliance/il4-and-il5.md",
+   "evidence": "only the federal government community is eligible"
+  },
+  {
+   "claim": "IL5 requires physical separation from non-DoD and non-federal tenants such as state and local governments.",
+   "source": "articles/public-sector-and-compliance/il4-and-il5.md",
+   "evidence": "physical separation from non-DoD and non-federal tenants such as state and local governments"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/il4-and-il5.md",
+   "id": "kt:il4-and-il5",
+   "title": "DoD Impact Levels 4 and 5",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "fe8f833761b8c5fbf6a5393895a8d3dabe8e75fe"
+  }
+ ],
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
+ "verified_release": "Winter '27",
+ "created": "2026-12-24",
+ "status": "active"
+}

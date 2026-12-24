@@ -125,11 +125,12 @@
    "title": "Agentforce Testing Center",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "66ace15978af5be4acbc1e5692e19471af078432"
+   "blob": "104297729bf5d7ccb99a849fc7a4374c71e4459c"
   }
  ],
- "source_commit": "989755783879bd5a3ec5687faa53da4d0cef5d69",
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
  "verified_release": "Winter '27",
  "created": "2026-12-07",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

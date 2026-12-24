@@ -1,0 +1,164 @@
+{
+ "id": "sr-000509",
+ "title": "Ghosts in the incremental cache",
+ "style": "story",
+ "topics": [
+  "data-cloud-and-ai"
+ ],
+ "backdrop": "forest",
+ "cast": [
+  "dex",
+  "penny",
+  "archie",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex turns on Data 360 caching: a local copy of partner data.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "database",
+     "x": 66
+    },
+    {
+     "id": "campfire",
+     "x": 50
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "The partner deletes old contacts.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "recycle-bin",
+     "x": 66,
+     "anim": "shake"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Next incremental refresh? The deleted contacts are still haunting the cache.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "ghost",
+     "x": 62,
+     "y": 45,
+     "anim": "bob"
+    },
+    {
+     "id": "ghost",
+     "x": 78,
+     "y": 38,
+     "anim": "bob"
+    },
+    {
+     "id": "campfire",
+     "x": 48
+    }
+   ],
+   "fx": "dark",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: incremental refresh only upserts. Deletes linger until a full refresh.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "ghost",
+     "x": 70,
+     "y": 42,
+     "anim": "bob"
+    }
+   ],
+   "sign": "UPSERT ONLY",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada runs a full refresh. The ghosts move out.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "ghost",
+     "x": 66,
+     "y": 40,
+     "anim": "fly-right"
+    },
+    {
+     "id": "coffee",
+     "x": 44,
+     "y": 50,
+     "scale": 2
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "fanfare"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Data 360 caching keeps a local copy of federated data refreshed between every 15 minutes and every 7 days.",
+   "source": "articles/data-cloud-and-ai/data-cloud.md",
+   "evidence": "keeps a local copy refreshed between every 15 minutes and every 7 days"
+  },
+  {
+   "claim": "Incremental cache refresh only upserts.",
+   "source": "articles/data-cloud-and-ai/data-cloud.md",
+   "evidence": "Incremental cache refresh only upserts"
+  },
+  {
+   "claim": "Deleted records stay in the cache until a full refresh.",
+   "source": "articles/data-cloud-and-ai/data-cloud.md",
+   "evidence": "deleted records stay in the cache until a full refresh"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/data-cloud-and-ai/data-cloud.md",
+   "id": "kt:data-cloud",
+   "title": "Data 360",
+   "domain": "data-cloud-and-ai",
+   "release": "Winter '27",
+   "blob": "38ac99380638e2bd808dcf2f5005b2cca98e1a66"
+  }
+ ],
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
+ "verified_release": "Winter '27",
+ "created": "2026-12-24",
+ "status": "active"
+}

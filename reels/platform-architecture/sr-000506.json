@@ -1,0 +1,160 @@
+{
+ "id": "sr-000506",
+ "title": "Buildpack auditions",
+ "style": "humor",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "stage",
+ "cast": [
+  "dex",
+  "bolt"
+ ],
+ "beats": [
+  {
+   "say": "Dex hands over his source code. No Dockerfile.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "enter-left",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 65,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Cloud Native Buildpacks hold auditions. Each one asks: is this code mine?",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 70,
+     "flip": true,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 40,
+     "y": 50,
+     "anim": "bob"
+    },
+    {
+     "id": "scroll",
+     "x": 40
+    }
+   ],
+   "sign": "DETECT",
+   "sfx": "blip"
+  },
+  {
+   "say": "The Python buildpack spots its dependency file. You're in!",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 50,
+     "anim": "jump",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "ticket",
+     "x": 72,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "coin"
+  },
+  {
+   "say": "The ones that passed do the build. Out comes a runnable container image.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 30,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "gear",
+     "x": 55,
+     "y": 45,
+     "anim": "spin"
+    },
+    {
+     "id": "box",
+     "x": 72,
+     "anim": "drop"
+    }
+   ],
+   "sign": "BUILD",
+   "fx": "confetti",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Dex takes a bow anyway.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 50,
+     "anim": "nod",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "trophy",
+     "x": 72
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Cloud Native Buildpacks turn source code into a runnable OCI container image without the developer writing a Dockerfile.",
+   "source": "articles/platform-architecture/cloud-native-buildpacks.md",
+   "evidence": "into a runnable OCI container image, without the developer writing a Dockerfile"
+  },
+  {
+   "claim": "In the detect step, a buildpack decides whether it applies to the source.",
+   "source": "articles/platform-architecture/cloud-native-buildpacks.md",
+   "evidence": "In the detect step it decides whether it applies to the source"
+  },
+  {
+   "claim": "A Python buildpack, for example, looks for its dependency file during detection.",
+   "source": "articles/platform-architecture/cloud-native-buildpacks.md",
+   "evidence": "a Python buildpack, for example, looks for its dependency file"
+  },
+  {
+   "claim": "A builder runs detection for every buildpack in order, then the build step for those that passed.",
+   "source": "articles/platform-architecture/cloud-native-buildpacks.md",
+   "evidence": "then the build step for those that passed"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/cloud-native-buildpacks.md",
+   "id": "kt:cloud-native-buildpacks",
+   "title": "Cloud Native Buildpacks",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "00aca4ada3dc7d0f80715ca4d20abfaebf513734"
+  }
+ ],
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
+ "verified_release": "Winter '27",
+ "created": "2026-12-24",
+ "status": "active"
+}

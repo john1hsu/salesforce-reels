@@ -1,0 +1,165 @@
+{
+ "id": "sr-000502",
+ "title": "The key taped to the lid",
+ "style": "myth",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "museum",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "myth": "Stolen customer data that was encrypted never needs a breach report under GLBA.",
+ "beats": [
+  {
+   "say": "A thief swipes Dex's chest of customer records.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 70,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Dex shrugs. It's encrypted, so there's nothing to report.",
+   "speaker": "dex",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "talk",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 70,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sign": "MYTH",
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada sips. The key was taped to the lid.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "key",
+     "x": 50,
+     "y": 52,
+     "anim": "spin"
+    }
+   ],
+   "sfx": "boing"
+  },
+  {
+   "say": "Busted. If the key is compromised too, encrypted data counts as unencrypted.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    },
+    {
+     "id": "dex",
+     "x": 72,
+     "flip": true,
+     "anim": "faint"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 50,
+     "anim": "shake"
+    }
+   ],
+   "sign": "BUSTED",
+   "fx": "shake",
+   "sfx": "error"
+  },
+  {
+   "say": "Five hundred consumers or more? Tell the FTC within thirty days.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 70,
+     "anim": "fly-right"
+    },
+    {
+     "id": "calendar",
+     "x": 70,
+     "y": 40,
+     "scale": 2
+    }
+   ],
+   "sign": "500+ = 30 DAYS",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Under the GLBA Safeguards Rule, encrypted data counts as unencrypted if the encryption key was also compromised.",
+   "source": "articles/public-sector-and-compliance/gramm-leach-bliley-act.md",
+   "evidence": "Encrypted data counts as unencrypted if the key was also compromised"
+  },
+  {
+   "claim": "A notification event is unauthorized acquisition of unencrypted information about at least 500 consumers.",
+   "source": "articles/public-sector-and-compliance/gramm-leach-bliley-act.md",
+   "evidence": "unauthorized acquisition of unencrypted information about at least 500 consumers"
+  },
+  {
+   "claim": "A notification event must be reported to the FTC within 30 days of discovery.",
+   "source": "articles/public-sector-and-compliance/gramm-leach-bliley-act.md",
+   "evidence": "must be reported to the FTC within 30 days of discovery"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/gramm-leach-bliley-act.md",
+   "id": "kt:gramm-leach-bliley-act",
+   "title": "Gramm-Leach-Bliley Act",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "a3181d64760de249930bfc6241a83c4ea043a02e"
+  }
+ ],
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
+ "verified_release": "Winter '27",
+ "created": "2026-12-24",
+ "status": "active"
+}

@@ -122,11 +122,12 @@
    "title": "Autolaunched Flow",
    "domain": "automation",
    "release": "Winter '27",
-   "blob": "ea98172e34e148609a13fd8ba0047c706771f289"
+   "blob": "c53b1bab81ce300810abe7044042bcb27cd94f2a"
   }
  ],
- "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
  "verified_release": "Winter '27",
  "created": "2026-11-28",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

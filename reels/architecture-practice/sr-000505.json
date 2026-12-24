@@ -1,0 +1,151 @@
+{
+ "id": "sr-000505",
+ "title": "The column that says stop starting",
+ "style": "humor",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "penny",
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "Penny slaps another card onto In Progress. Just a quick one!",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk",
+     "emote": "idea"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 68
+    },
+    {
+     "id": "tag",
+     "x": 68,
+     "y": 48,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "jump"
+  },
+  {
+   "say": "Ada taps the sign. The work in progress limit is already hit.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 30,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 50
+    },
+    {
+     "id": "stop",
+     "x": 50,
+     "y": 40,
+     "scale": 2,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "WIP LIMIT HIT",
+   "sfx": "error"
+  },
+  {
+   "say": "So nobody starts more. The team swarms to unblock the stuck card.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "run"
+    },
+    {
+     "id": "ada",
+     "x": 50
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "cheer"
+    }
+   ],
+   "props": [
+    {
+     "id": "bug",
+     "x": 50,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "zap"
+  },
+  {
+   "say": "No WIP limits? Then it's just a to-do list with columns.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 54,
+     "y": 50,
+     "scale": 2
+    },
+    {
+     "id": "scroll",
+     "x": 72
+    }
+   ],
+   "sign": "NO LIMIT = TO-DO",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "In Kanban each workflow state has a WIP maximum, and when it is hit the team swarms to unblock work instead of starting more.",
+   "source": "articles/architecture-practice/kanban.md",
+   "evidence": "when it is hit the team swarms to unblock work instead of starting more"
+  },
+  {
+   "claim": "Without enforced WIP limits, inefficiency stays hidden and a Kanban board degrades into a to-do list.",
+   "source": "articles/architecture-practice/kanban.md",
+   "evidence": "the board degrades into a to-do list"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/kanban.md",
+   "id": "kt:kanban",
+   "title": "Kanban",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "76dc4a6da609a0b8defd1f42a04a30e22023aeb2"
+  }
+ ],
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
+ "verified_release": "Winter '27",
+ "created": "2026-12-24",
+ "status": "active"
+}

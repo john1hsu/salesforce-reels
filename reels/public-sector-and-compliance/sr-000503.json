@@ -1,0 +1,176 @@
+{
+ "id": "sr-000503",
+ "title": "The addendum that only knows names",
+ "style": "story",
+ "topics": [
+  "public-sector-and-compliance"
+ ],
+ "backdrop": "hotel-lobby",
+ "cast": [
+  "penny",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Penny's clinic signs a Business Associate Addendum for Health Cloud.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "heart"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 68,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "BAA: HEALTH CLOUD",
+   "sfx": "fanfare"
+  },
+  {
+   "say": "Next, just a quick one: patient data in Tableau Server.",
+   "speaker": "penny",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "talk"
+    },
+    {
+     "id": "archie",
+     "x": 72,
+     "flip": true,
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "server",
+     "x": 52
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Archie checks the list. Tableau Server and Tableau Bridge are excluded.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 35,
+     "anim": "nod"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 55,
+     "y": 50,
+     "anim": "bob"
+    },
+    {
+     "id": "stop",
+     "x": 55
+    }
+   ],
+   "sign": "EXCLUDED",
+   "fx": "flash",
+   "sfx": "error"
+  },
+  {
+   "say": "The signed addendum must name each specific service.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 66
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "So every cloud in the design gets checked by name.",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 30,
+     "anim": "cheer"
+    },
+    {
+     "id": "penny",
+     "x": 72,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cloud",
+     "x": 45,
+     "y": 30,
+     "anim": "bob"
+    },
+    {
+     "id": "cloud",
+     "x": 60,
+     "y": 22,
+     "anim": "bob"
+    }
+   ],
+   "sign": "NAME EACH ONE",
+   "fx": "sparkle",
+   "sfx": "coin"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Health Cloud is among the services Salesforce lists as covered under its HIPAA Business Associate Addendum.",
+   "source": "articles/public-sector-and-compliance/hipaa.md",
+   "evidence": "Health Cloud, Life Sciences Cloud, Salesforce Shield"
+  },
+  {
+   "claim": "The BAA Restrictions article explicitly excludes on-premises deployments, Tableau Server and Tableau Bridge.",
+   "source": "articles/public-sector-and-compliance/hipaa.md",
+   "evidence": "It explicitly excludes on-premises deployments, Tableau Server and Tableau Bridge"
+  },
+  {
+   "claim": "HIPAA coverage requires the signed BAA to name the specific service.",
+   "source": "articles/public-sector-and-compliance/hipaa.md",
+   "evidence": "the signed BAA must name the specific service"
+  },
+  {
+   "claim": "Architects should check every cloud, add-on and integration in a design against the current restrictions list.",
+   "source": "articles/public-sector-and-compliance/hipaa.md",
+   "evidence": "Check every cloud, add-on and integration in the design against the current restrictions list"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/public-sector-and-compliance/hipaa.md",
+   "id": "kt:hipaa",
+   "title": "HIPAA",
+   "domain": "public-sector-and-compliance",
+   "release": "Winter '27",
+   "blob": "31d3b95bdfbd431ff484ffd485e794cea228cdaf"
+  }
+ ],
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
+ "verified_release": "Winter '27",
+ "created": "2026-12-24",
+ "status": "active"
+}

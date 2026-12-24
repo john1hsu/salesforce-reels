@@ -132,11 +132,12 @@
    "title": "API-led Connectivity",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "233bbeccdf04d1c3ff31b83a78c1a80956397e3e"
+   "blob": "21e7bc9f77b287fb88b08bb397bd1a2306970d43"
   }
  ],
- "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
  "verified_release": "Winter '27",
  "created": "2026-11-28",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

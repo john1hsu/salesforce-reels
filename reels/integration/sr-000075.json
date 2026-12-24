@@ -127,11 +127,12 @@
    "title": "API Request Limits",
    "domain": "integration",
    "release": "Winter '27",
-   "blob": "4849d188a3db62e42dbe85acfe19c0ccf936d09e"
+   "blob": "01da411228bcea3e90ae7374d2403b2856cfb13f"
   }
  ],
- "source_commit": "fe41e922a10ebcac352317abcdaf53000f728bf6",
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
  "verified_release": "Winter '27",
  "created": "2026-11-28",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

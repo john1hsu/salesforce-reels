@@ -149,11 +149,12 @@
    "title": "Agent Script",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "632cf4846d5d87932a9607fd55b440b4c0ae58cc"
+   "blob": "3a26f69009b6d3ed32744c8945f5d777ba3dc905"
   }
  ],
- "source_commit": "bd93276dae33764cd7a749280630e0960e16dea1",
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
  "verified_release": "Winter '27",
  "created": "2026-11-26",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }

@@ -129,11 +129,12 @@
    "title": "Agentforce Studio",
    "domain": "data-cloud-and-ai",
    "release": "Winter '27",
-   "blob": "cacb396d0c5d5df50a9a9b5c3035f62cfd31dfee"
+   "blob": "4a13991a2dd7f58afa53d9d1e0aabc884e5860b9"
   }
  ],
- "source_commit": "e5924b915672d317ff38b614cf4f9fa42921dc9a",
+ "source_commit": "7713d4987ae0aab69c74d6a63d5f9602227bc809",
  "verified_release": "Winter '27",
  "created": "2026-12-05",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-24"
 }
