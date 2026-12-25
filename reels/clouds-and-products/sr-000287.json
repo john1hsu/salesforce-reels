@@ -139,11 +139,12 @@
    "title": "Field Service",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "9c504b73a034a7406de77d5f1817634a84547349"
+   "blob": "d5bedeb1b68ded7ff1ec3afb45347a6f2bcc99a3"
   }
  ],
- "source_commit": "533bb9610edcf75b8eb2401a03fa618eef90ab57",
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
  "verified_release": "Winter '27",
  "created": "2026-12-09",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }

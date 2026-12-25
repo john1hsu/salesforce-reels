@@ -1,0 +1,173 @@
+{
+ "id": "sr-000517",
+ "title": "Launch four fails, launches one to three stay up",
+ "style": "story",
+ "topics": [
+  "integration"
+ ],
+ "backdrop": "space",
+ "cast": [
+  "dex",
+  "archie",
+  "penny"
+ ],
+ "beats": [
+  {
+   "say": "Dex syncs a thousand orders with all-or-none on. Safe, he thinks.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 68,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "ALL OR NONE: ON",
+   "sfx": "powerup"
+  },
+  {
+   "say": "But his client sends five calls of two hundred.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 50,
+     "scale": 2,
+     "anim": "rise"
+    },
+    {
+     "id": "rocket",
+     "x": 75,
+     "scale": 2,
+     "anim": "rise"
+    }
+   ],
+   "sign": "5 x 200",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Call four fails. Calls one to three? Already committed.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "shake",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 68,
+     "anim": "shake"
+    },
+    {
+     "id": "flame",
+     "x": 68,
+     "y": 70
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Archie: all-or-none covers one call. Each call commits alone.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 62,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 85,
+     "scale": 3
+    }
+   ],
+   "sign": "1 CALL = 1 TXN",
+   "sfx": "blip"
+  },
+  {
+   "say": "Penny gets a partial sync anyway.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 65,
+     "flip": true,
+     "anim": "idle",
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "rocket",
+     "x": 48,
+     "y": 25,
+     "scale": 2,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "All-or-none covers one call.",
+   "source": "articles/integration/allornone-header.md",
+   "evidence": "All-or-none covers one call"
+  },
+  {
+   "claim": "Splitting 1,000 records into five 200-record calls gives five separate transactions.",
+   "source": "articles/integration/allornone-header.md",
+   "evidence": "splits 1,000 records into five 200-record calls gets five separate transactions"
+  },
+  {
+   "claim": "So a failure in call four does not undo calls one to three.",
+   "source": "articles/integration/allornone-header.md",
+   "evidence": "so a failure in call four does not undo calls one to three"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/integration/allornone-header.md",
+   "id": "kt:allornone-header",
+   "title": "AllOrNoneHeader",
+   "domain": "integration",
+   "release": "Winter '27",
+   "blob": "c990affe8efca7d561c869ff23cff989be81cdb2"
+  }
+ ],
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

@@ -159,11 +159,12 @@
    "title": "CRM Analytics",
    "domain": "clouds-and-products",
    "release": "Winter '27",
-   "blob": "774110a50514fe326b8a9eb004d9ef011b3b2934"
+   "blob": "c3c9e7c2be9ee08dddb0622e929e487f63d66153"
   }
  ],
- "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
  "verified_release": "Winter '27",
  "created": "2026-12-03",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }

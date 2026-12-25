@@ -1,0 +1,146 @@
+{
+ "id": "sr-000516",
+ "title": "The urgent tab that forgot it was urgent",
+ "style": "fact",
+ "topics": [
+  "clouds-and-products"
+ ],
+ "backdrop": "supermarket",
+ "cast": [
+  "ada",
+  "dex"
+ ],
+ "beats": [
+  {
+   "say": "In the Service Console, records open as workspace tabs, related records as subtabs.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 30,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "cart",
+     "x": 62
+    },
+    {
+     "id": "box",
+     "x": 62,
+     "y": 58,
+     "scale": 2,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Dex highlights an urgent tab with the Workspace API. Bright. Very urgent.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "cheer",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 68,
+     "y": 50,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "URGENT!",
+   "fx": "flash",
+   "sfx": "powerup"
+  },
+  {
+   "say": "Then the rep reloads the page. The highlight is gone.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 68,
+     "y": 50,
+     "anim": "fly-right"
+    }
+   ],
+   "fx": "dark",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Tab highlights don't survive a reload. Dex highlights it again. And again.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 40,
+     "anim": "shake",
+     "emote": "anger"
+    },
+    {
+     "id": "ada",
+     "x": 75,
+     "flip": true,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "tag",
+     "x": 58,
+     "y": 48,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "RELOAD = RESET",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The Lightning Service Console uses workspace tabs, subtabs, split view and a utility bar.",
+   "source": "articles/clouds-and-products/lightning-service-console.md",
+   "evidence": "using workspace tabs, subtabs, split view and a utility bar"
+  },
+  {
+   "claim": "In a Lightning console app, related records open as subtabs under the record's workspace tab.",
+   "source": "articles/clouds-and-products/lightning-service-console.md",
+   "evidence": "related records open as subtabs under them"
+  },
+  {
+   "claim": "The Workspace API can open, focus, label, highlight and close workspace tabs and subtabs.",
+   "source": "articles/clouds-and-products/lightning-service-console.md",
+   "evidence": "open, focus, label, highlight and close workspace tabs and subtabs"
+  },
+  {
+   "claim": "A tab highlight set with setTabHighlighted does not survive a page reload.",
+   "source": "articles/clouds-and-products/lightning-service-console.md",
+   "evidence": "does not survive a page reload"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/clouds-and-products/lightning-service-console.md",
+   "id": "kt:lightning-service-console",
+   "title": "Lightning Service Console",
+   "domain": "clouds-and-products",
+   "release": "Winter '27",
+   "blob": "9d254022ac432060a49c6329b285a0353aae3236"
+  }
+ ],
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

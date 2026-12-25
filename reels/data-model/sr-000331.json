@@ -165,11 +165,12 @@
    "title": "Divisions",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "6980ce9920150bb5bcc9629ce3edbbe9f3cd1af4"
+   "blob": "e8c0a17abe588e063ef686ec8011ff442c87f29d"
   }
  ],
- "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
  "verified_release": "Winter '27",
  "created": "2026-12-11",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }

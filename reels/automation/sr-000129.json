@@ -156,11 +156,12 @@
    "title": "Custom Flow Screen Components",
    "domain": "automation",
    "release": "Winter '27",
-   "blob": "99b8bf04a55ddbd25e2e23dccbb83331b00c1848"
+   "blob": "f5aec1087490529b665f51d763bccf2b2ae709c7"
   }
  ],
- "source_commit": "e209396ae3bee72268639ee0eaea70676ad41301",
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
  "verified_release": "Winter '27",
  "created": "2026-12-01",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }

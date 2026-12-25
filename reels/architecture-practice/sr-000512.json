@@ -1,0 +1,135 @@
+{
+ "id": "sr-000512",
+ "title": "Bolt meets the exam guide that argues with itself",
+ "style": "fact",
+ "topics": [
+  "architecture-practice"
+ ],
+ "backdrop": "classroom",
+ "cast": [
+  "bolt",
+  "archie"
+ ],
+ "beats": [
+  {
+   "say": "Bolt preps for the CRM Analytics consultant exam. Announcing: I will memorise the weights.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "talk",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "scroll",
+     "x": 68,
+     "y": 55,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "powerup"
+  },
+  {
+   "say": "Admin and configuration, seventeen percent. Further down the same page? Nine.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 35,
+     "anim": "shake",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "chart",
+     "x": 70,
+     "y": 50
+    }
+   ],
+   "sign": "17%? 9%?",
+   "sfx": "boing"
+  },
+  {
+   "say": "The prep module disagrees with itself. Bolt starts smoking.",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 40,
+     "anim": "faint",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "flame",
+     "x": 40,
+     "y": 48,
+     "anim": "pulse"
+    }
+   ],
+   "fx": "shake",
+   "sfx": "zap"
+  },
+  {
+   "say": "Archie: it depends. Use the weights to plan study time, not as a blueprint.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "bolt",
+     "x": 25,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 84,
+     "scale": 3
+    }
+   ],
+   "sign": "STUDY GUIDE",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "The CRM Analytics consultant prep module's own pages disagree on two section weights.",
+   "source": "articles/architecture-practice/crm-analytics-and-einstein-discovery-consultant-certification.md",
+   "evidence": "Its own pages disagree on two weights"
+  },
+  {
+   "claim": "Admin / Configuration is weighted 17% in the prep module, and 9% elsewhere on the same page.",
+   "source": "articles/architecture-practice/crm-analytics-and-einstein-discovery-consultant-certification.md",
+   "evidence": "Admin / Configuration | 17% | 9%"
+  },
+  {
+   "claim": "The weights are best treated as a guide to study time rather than an exact blueprint.",
+   "source": "articles/architecture-practice/crm-analytics-and-einstein-discovery-consultant-certification.md",
+   "evidence": "treat the numbers as a guide to study time rather than an exact blueprint"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/architecture-practice/crm-analytics-and-einstein-discovery-consultant-certification.md",
+   "id": "kt:crm-analytics-and-einstein-discovery-consultant-certification",
+   "title": "CRM Analytics and Einstein Discovery Consultant Certification",
+   "domain": "architecture-practice",
+   "release": "Winter '27",
+   "blob": "0e79a6114e20703911bbd365c587121c5544a370"
+  }
+ ],
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

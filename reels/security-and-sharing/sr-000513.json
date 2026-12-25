@@ -1,0 +1,140 @@
+{
+ "id": "sr-000513",
+ "title": "The account nobody shared with Dex",
+ "style": "story",
+ "topics": [
+  "security-and-sharing"
+ ],
+ "backdrop": "museum",
+ "cast": [
+  "dex",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Accounts are Private. Still, Dex can open an account nobody shared with him.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 35,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "chest",
+     "x": 68,
+     "anim": "pulse"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Ada checks for sharing rules. None. Manual shares? None.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 55,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 72,
+     "y": 50,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "whoosh"
+  },
+  {
+   "say": "The clue: Dex can see one of its cases.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 60,
+     "flip": true,
+     "anim": "nod",
+     "emote": "idea"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 42,
+     "anim": "drop"
+    }
+   ],
+   "sign": "CHILD CASE",
+   "sfx": "coin"
+  },
+  {
+   "say": "Parent implicit sharing gives him read-only access to the account. Built in. No off switch.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 60,
+     "flip": true,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 42,
+     "y": 45,
+     "anim": "shake"
+    }
+   ],
+   "sign": "READ ONLY",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A user who can see a child case, contact or opportunity automatically gets read-only access to the parent account.",
+   "source": "articles/security-and-sharing/implicit-sharing.md",
+   "evidence": "automatically gets read-only access to the parent account"
+  },
+  {
+   "claim": "Implicit sharing is built in, so it cannot be switched on or off.",
+   "source": "articles/security-and-sharing/implicit-sharing.md",
+   "evidence": "it cannot be switched on or off"
+  },
+  {
+   "claim": "Unexplained account access is often parent implicit sharing from a child record the user can see.",
+   "source": "articles/security-and-sharing/implicit-sharing.md",
+   "evidence": "is often parent implicit sharing from a child they can see"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/security-and-sharing/implicit-sharing.md",
+   "id": "kt:implicit-sharing",
+   "title": "Implicit Sharing",
+   "domain": "security-and-sharing",
+   "release": "Winter '27",
+   "blob": "7f567f4534f0753c6c5d957f035d3c5c62cfd9bd"
+  }
+ ],
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

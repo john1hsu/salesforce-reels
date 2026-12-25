@@ -1,0 +1,143 @@
+{
+ "id": "sr-000511",
+ "title": "Chatter notes only key holders can read",
+ "style": "myth",
+ "topics": [
+  "platform-architecture"
+ ],
+ "backdrop": "hotel-lobby",
+ "cast": [
+  "penny",
+  "archie",
+  "dex"
+ ],
+ "myth": "A Chatter post on a record is visible to everyone in the company.",
+ "beats": [
+  {
+   "say": "Penny fears her Chatter post on a big deal is visible company-wide.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 35,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "phone",
+     "x": 65,
+     "y": 55,
+     "anim": "pulse"
+    }
+   ],
+   "sign": "MYTH: ALL SEE IT",
+   "sfx": "boing"
+  },
+  {
+   "say": "Archie: a record post shows only to people who can access the record.",
+   "speaker": "archie",
+   "actors": [
+    {
+     "id": "archie",
+     "x": 60,
+     "flip": true,
+     "anim": "talk",
+     "emote": "idea"
+    },
+    {
+     "id": "penny",
+     "x": 25,
+     "anim": "idle",
+     "emote": "?"
+    }
+   ],
+   "props": [
+    {
+     "id": "whiteboard",
+     "x": 82,
+     "scale": 3
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Like a note in a hotel room. No key, no reading.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "sulk",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "door",
+     "x": 65
+    },
+    {
+     "id": "key",
+     "x": 80,
+     "y": 45,
+     "anim": "spin"
+    }
+   ],
+   "sign": "FACT: KEYS ONLY",
+   "sfx": "error"
+  },
+  {
+   "say": "The sharing model holds the keys. Chatter just reads the room.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 30,
+     "anim": "cheer",
+     "emote": "heart"
+    },
+    {
+     "id": "archie",
+     "x": 65,
+     "flip": true,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "lock",
+     "x": 50,
+     "y": 40,
+     "anim": "bob"
+    }
+   ],
+   "fx": "sparkle",
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A post on a record is visible to everyone with access to that record.",
+   "source": "articles/platform-architecture/chatter.md",
+   "evidence": "A post on a record is visible to everyone with access to that record"
+  },
+  {
+   "claim": "The sharing model, not Chatter, decides who reads record conversations.",
+   "source": "articles/platform-architecture/chatter.md",
+   "evidence": "the sharing model, not Chatter, decides who reads record conversations"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/platform-architecture/chatter.md",
+   "id": "kt:chatter",
+   "title": "Chatter",
+   "domain": "platform-architecture",
+   "release": "Winter '27",
+   "blob": "f49ad58e78a58b360b1167123d9d498277c9ae0e"
+  }
+ ],
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

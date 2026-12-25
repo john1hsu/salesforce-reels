@@ -143,11 +143,12 @@
    "title": "Custom Metadata Types",
    "domain": "development",
    "release": "Winter '27",
-   "blob": "43e9dd729532ceb6dd4c12dd073b6aa499f84e3b"
+   "blob": "4ad1a8a9eef473e9d8a75ac9337383524de8debc"
   }
  ],
- "source_commit": "b1a88368e12d97299466d82dff9a94f9ab65457c",
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
  "verified_release": "Winter '27",
  "created": "2026-12-18",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }

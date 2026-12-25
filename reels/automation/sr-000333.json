@@ -156,11 +156,12 @@
    "title": "Flow Builder Free-Form Canvas",
    "domain": "automation",
    "release": "Winter '27",
-   "blob": "915847eaafc8f7904fcda4213dfcb662cc0d36ad"
+   "blob": "00b38f620bd0e5fc57ccb6737eb4c6b825f28488"
   }
  ],
- "source_commit": "1303a57356e0b086ce82743eeffd9766f4a635be",
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
  "verified_release": "Winter '27",
  "created": "2026-12-11",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }

@@ -141,11 +141,12 @@
    "title": "Flow Fault Handling",
    "domain": "automation",
    "release": "Winter '27",
-   "blob": "1de2bfc5dfa04f103c68d9432c54447ad92a01c5"
+   "blob": "b295bc3e178468cea391f02198457cca28f069f9"
   }
  ],
- "source_commit": "03b855433fd52372eb0ba2c44e601e36b748097a",
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
  "verified_release": "Winter '27",
  "created": "2026-12-19",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }

@@ -145,11 +145,12 @@
    "title": "Data Loader",
    "domain": "data-model",
    "release": "Winter '27",
-   "blob": "112e99c69eddab151e11fec179baeae639aece43"
+   "blob": "fd52cebc9232e43be6bd2a1ed62639f4519a90a2"
   }
  ],
- "source_commit": "e2fb92da131af0bbda1b1b590b399e970117c515",
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
  "verified_release": "Winter '27",
  "created": "2026-12-03",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }

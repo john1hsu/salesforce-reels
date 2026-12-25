@@ -158,11 +158,12 @@
    "title": "Agentforce for Flow",
    "domain": "automation",
    "release": "Winter '27",
-   "blob": "faa75c367969bffe7677aae8e25c7d7a13f9ef43"
+   "blob": "99350782dd31251cc4fcb1c999d71c3785172573"
   }
  ],
- "source_commit": "3ea374f6fafb0d8f6a4bcd0233dfc6c97a73c70c",
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
  "verified_release": "Winter '27",
  "created": "2026-11-26",
- "status": "active"
+ "status": "active",
+ "verified": "2026-12-25"
 }

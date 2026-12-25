@@ -1,0 +1,176 @@
+{
+ "id": "sr-000510",
+ "title": "Rebuilding the plane mid-flight",
+ "style": "humor",
+ "topics": [
+  "devops-and-alm"
+ ],
+ "backdrop": "airfield",
+ "cast": [
+  "dex",
+  "penny",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex edits a validation rule right in production. Bold.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 70,
+     "y": 40,
+     "anim": "fly-left"
+    },
+    {
+     "id": "computer",
+     "x": 30,
+     "y": 60
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Production changes reach every user instantly. No dress rehearsal.",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "idle",
+     "emote": "!"
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 65,
+     "y": 35,
+     "anim": "bob"
+    }
+   ],
+   "sign": "LIVE NOW",
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "His rule now blocks every record save. Penny's team freezes.",
+   "actors": [
+    {
+     "id": "penny",
+     "x": 70,
+     "flip": true,
+     "anim": "shake",
+     "emote": "anger"
+    },
+    {
+     "id": "dex",
+     "x": 28,
+     "anim": "sulk",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "stop",
+     "x": 50
+    }
+   ],
+   "fx": "alarm",
+   "sfx": "error"
+  },
+  {
+   "say": "Ada sips coffee. Build in a sandbox, deploy the tested change.",
+   "speaker": "ada",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 45,
+     "anim": "talk"
+    },
+    {
+     "id": "dex",
+     "x": 20,
+     "anim": "nod"
+    }
+   ],
+   "props": [
+    {
+     "id": "box",
+     "x": 75,
+     "anim": "fly-right"
+    }
+   ],
+   "sign": "SANDBOX FIRST",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "Managing users there is fine. Rebuilding the plane mid-flight isn't.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 35,
+     "anim": "idle",
+     "emote": "..."
+    }
+   ],
+   "props": [
+    {
+     "id": "plane",
+     "x": 72,
+     "y": 30,
+     "anim": "shake"
+    },
+    {
+     "id": "gear",
+     "x": 60,
+     "y": 45,
+     "anim": "drop"
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "Changes made directly in production take effect for users at once.",
+   "source": "articles/devops-and-alm/changes-made-directly-in-production.md",
+   "evidence": "Changes made in production take effect for users at once"
+  },
+  {
+   "claim": "One real failure mode of production changes is a validation rule that blocks record saves.",
+   "source": "articles/devops-and-alm/changes-made-directly-in-production.md",
+   "evidence": "a validation rule that blocks record saves"
+  },
+  {
+   "claim": "The recommended path is developing in a sandbox or scratch org and deploying a tested change.",
+   "source": "articles/devops-and-alm/changes-made-directly-in-production.md",
+   "evidence": "developing in a sandbox or scratch org and deploying a tested change"
+  },
+  {
+   "claim": "Routine administrative tasks such as managing users are the accepted exception.",
+   "source": "articles/devops-and-alm/changes-made-directly-in-production.md",
+   "evidence": "Routine administrative tasks such as managing users are the accepted exception"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/devops-and-alm/changes-made-directly-in-production.md",
+   "id": "kt:changes-made-directly-in-production",
+   "title": "Changes Made Directly in Production",
+   "domain": "devops-and-alm",
+   "release": "Winter '27",
+   "blob": "8516c6716131d01f33eeb3888e489b65adc1a6d0"
+  }
+ ],
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}

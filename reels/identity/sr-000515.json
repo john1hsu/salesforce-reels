@@ -1,0 +1,140 @@
+{
+ "id": "sr-000515",
+ "title": "A JWT is a postcard, not a sealed letter",
+ "style": "humor",
+ "topics": [
+  "identity"
+ ],
+ "backdrop": "mailroom",
+ "cast": [
+  "dex",
+  "bolt",
+  "ada"
+ ],
+ "beats": [
+  {
+   "say": "Dex hides a secret in a JWT. It's signed, so it's safe?",
+   "actors": [
+    {
+     "id": "dex",
+     "x": 30,
+     "anim": "nod",
+     "emote": "star"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 65,
+     "y": 55,
+     "anim": "bob"
+    }
+   ],
+   "sfx": "blip"
+  },
+  {
+   "say": "Bolt opens it. Announcing: reading your secret aloud.",
+   "speaker": "bolt",
+   "actors": [
+    {
+     "id": "bolt",
+     "x": 65,
+     "flip": true,
+     "anim": "talk",
+     "emote": "!"
+    },
+    {
+     "id": "dex",
+     "x": 25,
+     "anim": "shake",
+     "emote": "sweat"
+    }
+   ],
+   "props": [
+    {
+     "id": "envelope",
+     "x": 47,
+     "y": 50,
+     "anim": "spin"
+    }
+   ],
+   "fx": "flash",
+   "sfx": "zap"
+  },
+  {
+   "say": "A JWT is signed, not encrypted, by default. Anyone holding it can decode the claims.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "talk"
+    }
+   ],
+   "props": [
+    {
+     "id": "magnifier",
+     "x": 70,
+     "y": 50
+    }
+   ],
+   "sign": "SIGNED, NOT SECRET",
+   "sfx": "whoosh"
+  },
+  {
+   "say": "A JWT is a postcard, not a sealed letter. Keep secrets out.",
+   "actors": [
+    {
+     "id": "ada",
+     "x": 40,
+     "anim": "idle",
+     "emote": "..."
+    },
+    {
+     "id": "dex",
+     "x": 75,
+     "flip": true,
+     "anim": "sulk"
+    }
+   ],
+   "props": [
+    {
+     "id": "coffee",
+     "x": 52,
+     "y": 58
+    }
+   ],
+   "sfx": "rimshot"
+  }
+ ],
+ "facts": [
+  {
+   "claim": "A JWT is signed, not encrypted, by default.",
+   "source": "articles/identity/json-web-token.md",
+   "evidence": "A JWT is signed, not encrypted, by default"
+  },
+  {
+   "claim": "Anyone holding a JWT can decode its claims.",
+   "source": "articles/identity/json-web-token.md",
+   "evidence": "anyone holding it can decode the claims"
+  },
+  {
+   "claim": "Keep sensitive data out of a JWT, or use encryption plus TLS.",
+   "source": "articles/identity/json-web-token.md",
+   "evidence": "keep sensitive data out or use encryption plus TLS"
+  }
+ ],
+ "sources": [
+  {
+   "path": "articles/identity/json-web-token.md",
+   "id": "kt:json-web-token",
+   "title": "JSON Web Token",
+   "domain": "identity",
+   "release": "Winter '27",
+   "blob": "554c41fdd1bac12ec77ff57af10d940fd8b53696"
+  }
+ ],
+ "source_commit": "27776d7ebd3f01dcfb8949ffd4b6a04ca09f8002",
+ "verified_release": "Winter '27",
+ "created": "2026-12-25",
+ "status": "active"
+}
